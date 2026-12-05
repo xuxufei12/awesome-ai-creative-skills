@@ -358,7 +358,7 @@ Lemo-Opuscar 已更新到 **59 种影片风格**，新增 **8 种剪辑与纪实
 
 ## 找到喜欢的效果，开始制作
 
-**收录概览** · **518** 项目 · **847** Skills · **1875** 提示词／风格文本 · **2204** 案例
+**收录概览** · **519** 项目 · **847** Skills · **1875** 提示词／风格文本 · **2204** 案例
 
 | 入口 | 内容 |
 |---|---|
@@ -399,7 +399,7 @@ Lemo-Opuscar 已更新到 **59 种影片风格**，新增 **8 种剪辑与纪实
 | [剪辑字幕与数字人](catalog/editing.md) | 94 |
 | [叙事动画与音乐视频](catalog/storytelling.md) | 44 |
 | [视频框架与程序化成片](catalog/video-frameworks.md) | 88 |
-| [广告与产品演示](catalog/product-videos.md) | 69 |
+| [广告与产品演示](catalog/product-videos.md) | 70 |
 | [SVG 与动态图形](catalog/motion-graphics.md) | 30 |
 | [提示词与导演方法](catalog/directing.md) | 26 |
 | [Blender 与三维建模](catalog/blender.md) | 11 |

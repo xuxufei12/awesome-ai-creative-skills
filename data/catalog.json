@@ -19260,6 +19260,59 @@
       ]
     },
     {
+      "id": "snapsnap-llc--awesome-gpt-6-2-sol-videos",
+      "repo": "SnapSnap-LLC/awesome-gpt-6-2-sol-videos",
+      "title": "Launchry Cold Start 产品演示 / Editable product demo",
+      "url": "https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos",
+      "summary": "将一个软件操作与可见结果组织成可编辑的 HTML 演示片。 / Turn one software action and its visible result into an editable HTML product demo.",
+      "category": "广告与产品演示",
+      "type": "Agent Skill / product demo video",
+      "hosts": [
+        "Codex",
+        "Claude Code"
+      ],
+      "status": "已核对固定 Skill、源码许可与公开样片 / Pinned Skill, license and public example checked",
+      "curated": true,
+      "requirements": "Codex 或 Claude Code；输入功能说明或获授权的录屏。 / Use a coding agent with an authorized software brief or recording. See the pinned README and Skill for setup.",
+      "limits": "Dayfold 是上游公开示例，未重现原影片，生成模型未核实。 / The Dayfold film is an upstream example. The film was not reproduced and its generation model is unverified. Third-party reference assets have separate notices.",
+      "license": "Apache-2.0",
+      "archived": false,
+      "stars": 2,
+      "commit": "562c508093b535804fa30d75c0f8e01d63c8e3ce",
+      "checked_at": "2026-12-05T16:20:34+00:00",
+      "runtime_tested": false,
+      "aliases": [
+        "SnapSnap-LLC/awesome-gpt-6-2-sol-videos"
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/blob/562c508093b535804fa30d75c0f8e01d63c8e3ce/README.md",
+          "type": "Repository README"
+        },
+        {
+          "url": "https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/blob/562c508093b535804fa30d75c0f8e01d63c8e3ce/skills/launchry-cold-start/SKILL.md",
+          "type": "Complete upstream Skill text"
+        },
+        {
+          "url": "https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/blob/562c508093b535804fa30d75c0f8e01d63c8e3ce/data/videos.json",
+          "type": "Upstream video manifest"
+        },
+        {
+          "url": "https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/blob/562c508093b535804fa30d75c0f8e01d63c8e3ce/LICENSE",
+          "type": "License"
+        }
+      ],
+      "preview_assets": [
+        {
+          "type": "page",
+          "url": "https://launchry.dev/skills/launchry-cold-start",
+          "label": "Dayfold product demo (Launchry)"
+        }
+      ],
+      "upstream_created_at": "2026-11-11T08:32:04Z",
+      "upstream_pushed_at": "2026-11-26T06:46:23Z"
+    },
+    {
       "repo": "SpaceZephyr/map-motion",
       "title": "map-motion",
       "url": "https://github.com/SpaceZephyr/map-motion",

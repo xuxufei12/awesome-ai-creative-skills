@@ -10,6 +10,7 @@
 | [eternityspring/shuohao-skills](../projects/eternityspring--shuohao-skills.md) | AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 &#124; Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex. | 7 | 0 |
 | [jerelvelarde/demo-skills](../projects/jerelvelarde--demo-skills.md) | 发布片、应用交互动画、Slack 风格演示。 | 3 | 0 |
 | [op7418/guizang-product-video-skill](../projects/op7418--guizang-product-video-skill.md) | 面向产品展示和宣传片的专门技能。 | 1 | 0 |
+| [SnapSnap-LLC/awesome-gpt-6-2-sol-videos](../projects/snapsnap-llc--awesome-gpt-6-2-sol-videos.md) | 将一个软件操作与可见结果组织成可编辑的 HTML 演示片。 / Turn one software action and its visible result into an editable HTML product demo. | 0 | 0 |
 | [AbubakrChan/product-launch-motion](../projects/abubakrchan--product-launch-motion.md) | Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5. | 0 | 0 |
 | [alentodorov/create-promo-video](../projects/alentodorov--create-promo-video.md) | This is a **Claude** skill that helps you automatically generate promotional short videos for your software projects using Remotion. | 1 | 0 |
 | [AmazingAng/ccvideo](../projects/amazingang--ccvideo.md) | Claude-style promo videos from ground-truth captures — a Claude Code skill (Remotion) | 0 | 0 |

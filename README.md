@@ -359,7 +359,7 @@ The creator’s example keeps the Swiss grid, beat and typography, turning flat 
 
 ## Found an effect you like? Start creating
 
-**In the collection** · **518** projects · **847** Skills · **1875** prompt / style texts · **2204** cases
+**In the collection** · **519** projects · **847** Skills · **1875** prompt / style texts · **2204** cases
 
 | Entry | Contents |
 |---|---|
@@ -400,7 +400,7 @@ The creator’s example keeps the Swiss grid, beat and typography, turning flat 
 | [Editing, captions & avatars](catalog/editing.md) | 94 |
 | [Storytelling, animation & music videos](catalog/storytelling.md) | 44 |
 | [Video frameworks & code rendering](catalog/video-frameworks.md) | 88 |
-| [Ads & product demos](catalog/product-videos.md) | 69 |
+| [Ads & product demos](catalog/product-videos.md) | 70 |
 | [SVG & motion graphics](catalog/motion-graphics.md) | 30 |
 | [Prompts & directing](catalog/directing.md) | 26 |
 | [Blender & 3D modelling](catalog/blender.md) | 11 |

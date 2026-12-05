@@ -2,16 +2,16 @@
 
 [Home / 首页](../README.md)
 
-Checked / 检查时间: 2026-11-18T07:04:08.792657+00:00
+Checked / 检查时间: 2026-12-05T16:20:59.491341+00:00
 
-- Local navigation links checked / 已检查本地链接: **44173**
+- Local navigation links checked / 已检查本地链接: **44177**
 - PDF main entries / PDF 正文条目: **45**
 - Appendix prompt files / 附录提示词文件: **18**
 - Structural / link / publication-hygiene errors: **0**
 
 | Record type | Count |
 |---|---:|
-| projects | 518 |
+| projects | 519 |
 | skills | 847 |
 | prompts | 1875 |
 | cases | 2204 |
