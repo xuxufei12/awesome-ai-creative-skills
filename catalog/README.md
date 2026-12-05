@@ -6,7 +6,7 @@
 - [Editing, captions & avatars / 剪辑字幕与数字人](editing.md) — 94
 - [Storytelling, animation & music videos / 叙事动画与音乐视频](storytelling.md) — 44
 - [Video frameworks & code rendering / 视频框架与程序化成片](video-frameworks.md) — 88
-- [Ads & product demos / 广告与产品演示](product-videos.md) — 69
+- [Ads & product demos / 广告与产品演示](product-videos.md) — 70
 - [SVG & motion graphics / SVG 与动态图形](motion-graphics.md) — 30
 - [Prompts & directing / 提示词与导演方法](directing.md) — 26
 - [Blender & 3D modelling / Blender 与三维建模](blender.md) — 11
