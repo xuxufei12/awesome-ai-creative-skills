@@ -391,6 +391,7 @@ The creator’s example keeps the Swiss grid, beat and typography, turning flat 
 | [yihui-dev/awesome-opus5-5-videos](projects/yihui-dev--awesome-opus5-5-videos.md) | Prompts & directing |
 | [joeseesun/opus-video-prompts](projects/joeseesun--opus-video-prompts.md) | Prompts & directing |
 | [Vincentwei1021/mg-styles-15](projects/vincentwei1021--mg-styles-15.md) | Prompts & directing |
+- [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) - MIT-licensed AI agent skills for building Three.js 3D scenes & games, paired with 8,573+ free CC0 1.0 GLB models (`https://mint.gg/free-3d-models`) and Mint MCP (`https://mcp.mint.gg/mcp`).
 
 ## Browse by category
 
