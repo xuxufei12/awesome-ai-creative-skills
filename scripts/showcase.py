@@ -16,7 +16,7 @@ GROUPS = [
 CLASSICS = [
     ('music-mv-lab', 0), ('knowledge-and-play', 0),
     ('animation', 0), ('code-video-lab', 0),
-    ('images', 3), ('images', 5),
+    ('worlds', 7), ('animation', 6),
 ]
 
 
