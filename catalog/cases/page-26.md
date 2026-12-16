@@ -4,6 +4,14 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [十五秒动态设计作品集](../../cases/a36757734d12c74a.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [十五秒动态设计演示](../../cases/109ade90ee9e2116.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [单次指令生成的动画实验](../../cases/7d12c484ae693b1f.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [单页 HTML 折纸发布短片](../../cases/1cafc8871b3c0b75.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [卡片入场动效与缓动曲线校正](../../cases/2f5e6a09194ea602.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [印地文字的图形化演绎](../../cases/ea22fc323fa29fdf.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [危险权限开关的卡通特技片](../../cases/a464d40a8043e55c.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [参考影片视觉节奏程序化复现](../../cases/bc6dba795d33cf9c.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [可以给你百分之十的我吗](../../cases/b634df1dfec5c978.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [同一动效任务的无品牌与品牌版](../../cases/54f899a3e75b8fa6.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [同一动效作品集指令的双模型试验](../../cases/f2bbe911b4cac3c3.md) | 短动效 | guanmo-ai/awesome-ai-motion |
@@ -76,13 +84,5 @@
 | [纸上小人的循环动画](../../cases/d138ea14de9b3849.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [线稿曝光与分层合成测试](../../cases/1fa73695e0eb88c9.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [茶杯、花朵与纸片动画](../../cases/3490139b9216e1fc.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [蓝色小球穿过热气球世界](../../cases/4c4d993eacb871f7.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [虚构企业的三维片尾标志](../../cases/f319e00c122a34c2.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [虚构游戏主机的开机标志](../../cases/064b46f58f4e0991.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [蚂蚁群落的代码动画](../../cases/0e43c92c11258c4f.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [衬线字体的动态标本展示](../../cases/f8ee441d362f8c75.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [让海报冲破自己的边框](../../cases/a123e87c16f9db3d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [让登月演讲脱离轨道](../../cases/c9c800a9d6b26b55.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [让网页长满花朵](../../cases/1f47d6b27c558600.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

@@ -7,6 +7,7 @@
 | [ahnafnafee/tracing-video-to-animated-svg](../projects/ahnafnafee--tracing-video-to-animated-svg.md) | 测量、描摹、分层、绑定及对照，重建动画 SVG。 | 1 | 0 |
 | [iart-ai/motion-skills](../projects/iart-ai--motion-skills.md) | 为字效、数据可视化、解说片和社交短片提供细分技能。 | 0 | 0 |
 | [molauu/svg-character-animator](../projects/molauu--svg-character-animator.md) | 基于矢量角色结构组织动画。 | 1 | 0 |
+| [OrenFang/orencut](../projects/orenfang--orencut.md) | 在预览墙上挑编号，替换标题、数值和图片，导出静音动效。 Pick a numbered motion study, edit the copy and values and export a silent clip. | 1 | 1 |
 | [whaleyxbt/claude-motion](../projects/whaleyxbt--claude-motion.md) | 结合视觉规则、抽帧检查、声音及网页模拟录制。 | 4 | 0 |
 | [acelera-agency/html-animation](../projects/acelera-agency--html-animation.md) | Motion graphics as code. An agent skill for building frame-exact animated logos, kinetic typography and brand videos as a single HTML file, then exporting them to MP4 in 1:1, 4:5 and 9:16. | 0 | 0 |
 | [AgriciDaniel/claude-gif](../projects/agricidaniel--claude-gif.md) | Ultimate GIF creator skill for Claude Code. 6 generation pipelines: Remotion, Veo 3.1, SVG-to-transparent-GIF, FFmpeg, image sequences, AI frames. Palette optimization, perfect loops, platform sizing. | 0 | 0 |

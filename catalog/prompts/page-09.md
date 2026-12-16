@@ -4,6 +4,14 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Cinematic 2D Anime Character Art Style](../../prompts/15d4d35fa8a5c3d1.md) | character-art | ych-chen/awesome-nano-banana-prompts |
+| [Cinematic Graphic Realism Engraved Portrait](../../prompts/322219ebf51b995d.md) | character-art | ych-chen/awesome-nano-banana-prompts |
+| [Cosplay Character at Convention](../../prompts/e524b720913ceecf.md) | character-art | ych-chen/awesome-nano-banana-prompts |
+| [Cyber-Atoll Jinx Anime Illustration](../../prompts/939415dde3573793.md) | character-art | ych-chen/awesome-nano-banana-prompts |
+| [Digital Tear: Girl Ripping Telegram Profile](../../prompts/19a5bd4fa041c1b1.md) | character-art | ych-chen/awesome-nano-banana-prompts |
+| [Dreamy Chibi Collage Portrait](../../prompts/f75e71304f502522.md) | character-art | ych-chen/awesome-nano-banana-prompts |
+| [Engraving-Style Semi-Realistic Digital Painting](../../prompts/53d74cff57b5f00c.md) | character-art | ych-chen/awesome-nano-banana-prompts |
+| [Expressive Oil Portrait with Bold Brushwork](../../prompts/4afc381883b788aa.md) | character-art | ych-chen/awesome-nano-banana-prompts |
 | [Fire and Ice: Forged Power](../../prompts/278032ef547de9f8.md) | character-art | ych-chen/awesome-nano-banana-prompts |
 | [Grace in a Cobblestone Alley](../../prompts/3c002d09c3712973.md) | character-art | ych-chen/awesome-nano-banana-prompts |
 | [Half-Peeled Banana Sauropod Plushie](../../prompts/c1d2527f552ef0fb.md) | character-art | ych-chen/awesome-nano-banana-prompts |
@@ -76,13 +84,5 @@
 | [Smiling woman enjoying three scoops of ice cream](../../prompts/ba45304468bcc730.md) | food-drink | ych-chen/awesome-nano-banana-prompts |
 | [Strawberry Fashion Bloom](../../prompts/53459df88541a1aa.md) | food-drink | ych-chen/awesome-nano-banana-prompts |
 | [Watermelon Universe: A Slice of Imagination](../../prompts/0572c3a942c3f7b2.md) | food-drink | ych-chen/awesome-nano-banana-prompts |
-| [1990s Indie Bedroom Film Portrait](../../prompts/a76c74748e64791d.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [A K-pop idol awaits a special gift](../../prompts/c679d0f6b7dacbdf.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [After Shower Glow with Water Droplets](../../prompts/5e40acfc0006035a.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Alice in Wonderland Fashion Portrait](../../prompts/8efc5d40098084f7.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Alt Girl Portrait with Celebrity Inspiration](../../prompts/4331e7be46ab918d.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Angelic Gaze: Sadie Sink in Icy Blue](../../prompts/48b5277ee5c028cc.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Architectural Ink Dissolution Portrait](../../prompts/780fc00ab01636be.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Atelier-Style Digital Oil Portrait](../../prompts/e4f05760c54b897a.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

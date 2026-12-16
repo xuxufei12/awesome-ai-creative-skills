@@ -4,6 +4,7 @@
 
 | Project / 项目 | Description / 简介 | Skills | Prompts |
 |---|---|---:|---:|
+| [ABelcaid/GeoMotion](../projects/abelcaid--geomotion.md) | 用地形、路线和标签回答一个地理问题。先用富士山静音示例熟悉运镜。 Use terrain, paths and labels to answer a geography question. Start with the silent Fuji example. | 1 | 1 |
 | [adithya-s-k/manim_skill](../projects/adithya-s-k--manim_skill.md) | 将概念转为可执行的数学／科学动画技能。 | 3 | 0 |
 | [albertobarnabo/manim-craft](../projects/albertobarnabo--manim-craft.md) | 将教学表达和 Manim 制作拆为配套工作，并提供比较方法。 | 1 | 0 |
 | [alchaincyf/huashu-art-motion](../projects/alchaincyf--huashu-art-motion.md) | 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。 | 1 | 0 |
@@ -12,6 +13,7 @@
 | [AuroraBarista/vibe-knowledge-skill](../projects/aurorabarista--vibe-knowledge-skill.md) | 明确提供 Claude Code 与 Codex 入口，强调前五秒、事实核对、关键帧和最终 MP4 检查；动画场景由代理编写。 / A traffic-jam hook for an explainer | 1 | 1 |
 | [av-simi2/claude-manim-skill](../projects/av-simi2--claude-manim-skill.md) | 围绕 manimgl 的模板、参考和示例。 | 1 | 0 |
 | [Azure12355/weilanx-claude-videos](../projects/azure12355--weilanx-claude-videos.md) | Hand-drawn and pixel-art explainer videos written entirely in code — Remotion + React + SVG, procedural music & SFX, subtitle-driven timing | 8 | 0 |
+| [doorlessai/explainer-video](../projects/doorlessai--explainer-video.md) | 用地球连线、剖面或几何演示表达空间关系，把解说拆成逐镜可渲染的片段。 Break an explanation into renderable scenes using a globe, cross sections or geometric diagrams. | 1 | 0 |
 | [Everett406/code-explainer-video](../projects/everett406--code-explainer-video.md) | 规定知识讲解的策划、编码、检查和 MP4 交付流程；仓库有媒体检查脚本，尚未发现成品样片。 / Code explainers with Kimi | 1 | 0 |
 | [GuanLi22/vibe-knowledge-video-skill](../projects/guanli22--vibe-knowledge-video-skill.md) | 以 Remotion 时间轴组织代码动画，附节拍检测、声音合成、质检脚本和十三秒开场源码。 / Butterfly particles and folding paper | 1 | 0 |
 | [gui-lin/vibe-knowledge-studio](../projects/gui-lin--vibe-knowledge-studio.md) | 用 Canvas 绘制概率试验与曲线，film.js 组织字幕、镜头和事件音；附生日悖论工程。 / Animate the birthday paradox | 1 | 1 |

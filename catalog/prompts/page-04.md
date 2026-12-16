@@ -4,6 +4,12 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [interactive · @BrenBuilds · 386902](../../prompts/b96273a6326d9966.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [interactive · @BuildFastWithAI · 582551](../../prompts/4c141069372acf70.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [interactive · @CurieuxExplorer · 519730](../../prompts/1a0cf48093bf3561.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [interactive · @CurieuxExplorer · 772215](../../prompts/644e4689c23c1983.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [interactive · @HelloVyom · 800659](../../prompts/bbed22dbb3f00ad4.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [interactive · @JaneLoic · 905802](../../prompts/acc4aa95a3691132.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [interactive · @KenjiPhang · 750512](../../prompts/0a2ba0eb475dc468.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [interactive · @LexnLin · 241739](../../prompts/b1a3cb421207f2d8.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [interactive · @MandelDuck · 768972](../../prompts/e3c5785005abfab0.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
@@ -78,11 +84,5 @@
 | [motion · @Gdgtify · 929495](../../prompts/3144ef442387f903.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [motion · @Goldiez2599 · 685869](../../prompts/1944506d3c10d489.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [motion · @GonzaloMacagno · 344202](../../prompts/a0d3eae355bff8d0.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [motion · @GroundControl · 230877](../../prompts/cfdefa70ee2a8c23.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [motion · @HO_BA · 761062](../../prompts/d309a30bdf8a8e72.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [motion · @HowDevelop · 733090](../../prompts/0dfbfe7fb95f7680.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [motion · @Iamshankhadeep · 506266](../../prompts/65bd3c8a5f1a7cc9.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [motion · @Ishaaqahamed · 107563](../../prompts/9f60aa0dc42c3756.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [motion · @Javi_llofriu · 059888](../../prompts/eb8eec36a1da192e.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

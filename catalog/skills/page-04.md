@@ -4,7 +4,43 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [lyric-led-pixel-mv](../../skills/e6ce3d3909bcbee5.md) | 叙事动画与音乐视频 | qspang/music-mv |
+| [lyric-led-sticker-mv](../../skills/9731d34b34a93fcb.md) | 叙事动画与音乐视频 | qspang/music-mv |
+| [make-the-film](../../skills/656267f17a0f71fe.md) | 叙事动画与音乐视频 | JamesDimachkie/make-the-film |
+| [motion-graphics-music-video](../../skills/b29b9ca9eb7b9a8c.md) | 叙事动画与音乐视频 | makevoid/motion-graphics-music-video-skill |
+| [music-video](../../skills/67d3920cd9619c40.md) | 叙事动画与音乐视频 | sagearbor/claude-music-video-skill |
+| [music-video](../../skills/57f5133533ecd5b6.md) | 叙事动画与音乐视频 | Boom-Vitt/bbn-video-studio |
+| [music-video](../../skills/11d900566d671f33.md) | 叙事动画与音乐视频 | obie/slopcore |
+| [music-video-reimagined](../../skills/5e8069257511d6c5.md) | 叙事动画与音乐视频 | am-will/music-video-reimagined |
+| [mv-director (skill.md / Claude command)](../../skills/18d10ee9c9731e94.md) | 叙事动画与音乐视频 | guigulaoshi/music-video-director-skill |
+| [paper-vinyl](../../skills/6a50dbc3e67c8737.md) | 叙事动画与音乐视频 | Rain-dust/paper-vinyl |
+| [pixel-mv-director](../../skills/f196c973226362fb.md) | 叙事动画与音乐视频 | Zhxsnd/pixel-mv-director |
+| [pixel-song-mv](../../skills/3f7a5b0627d64090.md) | 叙事动画与音乐视频 | leeween/pixel-song-mv |
+| [procedural-blender-animation](../../skills/b2a47cae035ad56f.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-body-animation](../../skills/48824355bcd06ec5.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-finishing](../../skills/85b2e3e0e0e268bc.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-hands-contacts](../../skills/dfdc34c1d860b29c.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-lookdev](../../skills/910e4cf284b69ddb.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-mise-en-scene](../../skills/5b22e9b04fc15fd2.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-modeling](../../skills/9b1f8a0c15880fe6.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-quality-review](../../skills/93e9f08256799625.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-rigging](../../skills/7efdea31c01e16f6.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [three-d-staging](../../skills/077b1042cae0063b.md) | 叙事动画与音乐视频 | remi-kailli/blender-procedural-animation-skill |
+| [varg-music-video](../../skills/ce8eff3618f2e056.md) | 叙事动画与音乐视频 | vargHQ/skills |
+| [algorithmic-art](../../skills/3bc4092c09804853.md) | 合集与创作案例 | anthropics/skills |
+| [canvas-design](../../skills/a1f288079624402f.md) | 合集与创作案例 | anthropics/skills |
+| [dsh-topic-curator](../../skills/6fd918f22685502a.md) | 合集与创作案例 | cccakeee/awesome-dsh-plugins |
+| [frontend-design](../../skills/d91970639e9f5c37.md) | 合集与创作案例 | anthropics/skills |
+| [gpt-6-3-astra-cases](../../skills/be5a8e7a190820fe.md) | 合集与创作案例 | flowith-ai/awesome-gpt-6.3-astra |
+| [imagegen](../../skills/826d05b806d51fa8.md) | 合集与创作案例 | openai/skills |
+| [lemo-opuscar](../../skills/2c226ea9fca29dce.md) | 合集与创作案例 | lemomo-ai/lemo-opuscar |
+| [lemo-opuscar](../../skills/28a62250bbac6221.md) | 合集与创作案例 | lemomo-ai/lemo-opuscar |
+| [slack-gif-creator](../../skills/2efca615ce55a3ed.md) | 合集与创作案例 | anthropics/skills |
+| [speech](../../skills/d6120efc03ea0e80.md) | 合集与创作案例 | openai/skills |
+| [theme-factory](../../skills/c35893e221e28895.md) | 合集与创作案例 | anthropics/skills |
 | [transcribe](../../skills/f530021da9f37736.md) | 合集与创作案例 | openai/skills |
+| [banana-relight-card](../../skills/96c66a1d0561d6c6.md) | 图像生成与商业视觉 | BlacksoilShi/banana-relight-card |
+| [banana3-3d-poster](../../skills/2493e7ebde79c7c4.md) | 图像生成与商业视觉 | maobao-ai/banana3-3d-poster |
 | [baoyu-article-illustrator](../../skills/ce1c7bfe9b93e5af.md) | 图像生成与商业视觉 | JimLiu/baoyu-skills |
 | [baoyu-comic](../../skills/98d5de8650a3401c.md) | 图像生成与商业视觉 | JimLiu/baoyu-skills |
 | [baoyu-compress-image](../../skills/b14b2ac50b798aa7.md) | 图像生成与商业视觉 | JimLiu/baoyu-skills |
@@ -48,41 +84,5 @@
 | [fal-regenerate-3d](../../skills/e9716e331cc0d811.md) | 图像生成与商业视觉 | fal-ai-community/skills |
 | [fal-regenerate-3d](../../skills/499327014edb502d.md) | 图像生成与商业视觉 | lovisdotio/skills-fal-ai |
 | [fal-workflow](../../skills/a079894cc2c31b16.md) | 图像生成与商业视觉 | fal-ai-community/skills |
-| [fan-cam](../../skills/d7d62c369e3f57a6.md) | 图像生成与商业视觉 | fal-ai-community/skills |
-| [game-art-direction](../../skills/79aada543bbc876e.md) | 图像生成与商业视觉 | zmm863-commits/dsh-agnes-studio |
-| [game-build](../../skills/a3b01dfc8dff5cb0.md) | 图像生成与商业视觉 | zmm863-commits/dsh-agnes-studio |
-| [game-concept](../../skills/fd07b5f61f440888.md) | 图像生成与商业视觉 | zmm863-commits/dsh-agnes-studio |
-| [game-qa](../../skills/03bebbe8f6179a40.md) | 图像生成与商业视觉 | zmm863-commits/dsh-agnes-studio |
-| [game-world-design](../../skills/3d83f142305906af.md) | 图像生成与商业视觉 | zmm863-commits/dsh-agnes-studio |
-| [gemini-web-research](../../skills/845b503d2bf0368e.md) | 图像生成与商业视觉 | zazencodes/skills |
-| [genmedia](../../skills/2e982b5d6a169761.md) | 图像生成与商业视觉 | fal-ai-community/skills |
-| [genmedia-workflow](../../skills/450e1d49500917ee.md) | 图像生成与商业视觉 | fal-ai-community/skills |
-| [git-commit-conventions](../../skills/c7a39e174234f421.md) | 图像生成与商业视觉 | zazencodes/skills |
-| [gpt-image-realism-engine](../../skills/6ce608535788fdd7.md) | 图像生成与商业视觉 | Lortbyron/gpt-image-realism-engine |
-| [higgsfield-brandkit](../../skills/fc227dfc1545cb60.md) | 图像生成与商业视觉 | higgsfield-ai/skills |
-| [higgsfield-generate](../../skills/68bed3a080231a41.md) | 图像生成与商业视觉 | higgsfield-ai/skills |
-| [higgsfield-marketplace-cards](../../skills/48438ff34990e8a7.md) | 图像生成与商业视觉 | higgsfield-ai/skills |
-| [higgsfield-product-photoshoot](../../skills/dc67bd308bb4c854.md) | 图像生成与商业视觉 | higgsfield-ai/skills |
-| [higgsfield-soul-id](../../skills/c0a99f4f36f45846.md) | 图像生成与商业视觉 | higgsfield-ai/skills |
-| [higgsfield-video-explainer](../../skills/86d90d67362512c6.md) | 图像生成与商业视觉 | higgsfield-ai/skills |
-| [higgsfield-websites](../../skills/87dba01806deaab2.md) | 图像生成与商业视觉 | higgsfield-ai/skills |
-| [higgsfield-youtube-thumbnail](../../skills/07b6ca9bcdeec702.md) | 图像生成与商业视觉 | higgsfield-ai/skills |
-| [image](../../skills/6d574e0b524bf808.md) | 图像生成与商业视觉 | smixs/visual-skills |
-| [imagegen2](../../skills/d7fbcea32743e233.md) | 图像生成与商业视觉 | zeveck/imagegen2 |
-| [imagegen2](../../skills/0ffa874a0cd8e31e.md) | 图像生成与商业视觉 | zeveck/imagegen2 |
-| [imagegen2](../../skills/9ab5a2715fecc95a.md) | 图像生成与商业视觉 | zeveck/imagegen2 |
-| [init-agents-md](../../skills/f72f24dddc7df8f4.md) | 图像生成与商业视觉 | zazencodes/skills |
-| [kairo-design](../../skills/39b73d32a63737ab.md) | 图像生成与商业视觉 | byKairo/kairo-design |
-| [marketing](../../skills/18d5f0e69cdef6e4.md) | 图像生成与商业视觉 | fal-ai-community/skills |
-| [minimax-h3-image-prompts](../../skills/48e367a5a075be70.md) | 图像生成与商业视觉 | AI-KSK/minimax-h3-image-prompts |
-| [model-routing](../../skills/6d3f6b555d37e758.md) | 图像生成与商业视觉 | fal-ai-community/skills |
-| [novel-game-analyze](../../skills/193253249ebcf75e.md) | 图像生成与商业视觉 | zmm863-commits/dsh-agnes-studio |
-| [novel-to-game](../../skills/12c82429d8bfeff5.md) | 图像生成与商业视觉 | zmm863-commits/dsh-agnes-studio |
-| [qiaomu-codex-imagegen](../../skills/6a2a57557e8120f1.md) | 图像生成与商业视觉 | joeseesun/qiaomu-codex-imagegen |
-| [random-number-generator](../../skills/546dd0e60dc2473f.md) | 图像生成与商业视觉 | zazencodes/skills |
-| [release-skills](../../skills/f320492bbc9ced7d.md) | 图像生成与商业视觉 | JimLiu/baoyu-design |
-| [sansheng-image](../../skills/e7e4bf72e3c048d3.md) | 图像生成与商业视觉 | sanshengai/sansheng-image |
-| [schautafel](../../skills/222d58fc8ae516a5.md) | 图像生成与商业视觉 | aibex-aios/skill-schautafel |
-| [short-drama](../../skills/a8efa0cc1f73a4cb.md) | 图像生成与商业视觉 | zmm863-commits/dsh-agnes-studio |
 
-[Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md)
+[Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md)

@@ -4,10 +4,13 @@
 
 | Project / 项目 | Description / 简介 | Skills | Prompts |
 |---|---|---:|---:|
+| [51bodila/chatgpt-launch-video](../projects/51bodila--chatgpt-launch-video.md) | 从真实网页抓取界面，给关键交互安排节拍，合成为二十秒产品片。 Capture a real interface and time its key interactions for a twenty-second launch film. | 1 | 1 |
 | [alchaincyf/huashu-motion](../projects/alchaincyf--huashu-motion.md) | 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it. | 1 | 0 |
+| [alucardiox/astra-motion-studio](../projects/alucardiox--astra-motion-studio.md) | 把卖点、受众和素材写进简报，再选择导演分镜或首轮粗剪。 Fill in the audience, promise and source material, then choose a storyboard or a first cut. | 1 | 1 |
 | [cth9191/animate](../projects/cth9191--animate.md) | Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real prod | 1 | 0 |
 | [diggerhq/shipvideo](../projects/diggerhq--shipvideo.md) | Paste a URL or a prompt, get a launch video. Opus 5.5 writes HTML, an OpenComputer serverless agent renders it. | 0 | 0 |
 | [eternityspring/shuohao-skills](../projects/eternityspring--shuohao-skills.md) | AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 &#124; Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex. | 7 | 0 |
+| [Fangx-AI/fx-promo](../projects/fangx-ai--fx-promo.md) | 用门店素材剪第一版，再对照分镜调整冰块、咖啡液和杯身特写的时长。 Cut a first pass from shop footage, then retime ice, pour and cup close-ups. | 1 | 1 |
 | [jerelvelarde/demo-skills](../projects/jerelvelarde--demo-skills.md) | 发布片、应用交互动画、Slack 风格演示。 | 3 | 0 |
 | [op7418/guizang-product-video-skill](../projects/op7418--guizang-product-video-skill.md) | 面向产品展示和宣传片的专门技能。 | 1 | 0 |
 | [AbubakrChan/product-launch-motion](../projects/abubakrchan--product-launch-motion.md) | Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5. | 0 | 0 |

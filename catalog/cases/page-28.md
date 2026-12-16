@@ -4,6 +4,16 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [代码合成的说唱单曲影像](../../cases/daf681df65484946.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [代码构成的机器人歌曲 MV](../../cases/13bf63805ff5e7bd.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [以 Tibo 之名：额度焦虑的木偶之歌](../../cases/be5587d1c0ad8c73.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [会听音乐的机械魔眼](../../cases/7ab72af7e1269a0a.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [像素都市中的音乐视频](../../cases/2b145f5fadbfbd55.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [功能性情绪论文歌曲影像](../../cases/7833418ad63a6c1a.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [动画乐队的音乐片段](../../cases/48e77e42beeedb13.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [十三分钟乐队歌曲影像](../../cases/80287017716ae51b.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [单图驱动的复古电视音乐影像](../../cases/ab19b7c04d32151f.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
+| [卡农的手绘程序化音乐影像](../../cases/ba1d06a19c6c9e2b.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [卡拉 OK 字幕与卡通音乐 MV](../../cases/3d36d89053ca7bfe.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [卡通 IP 与歌曲的竖屏动效](../../cases/e4fc188ee6539e06.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [卡通角色与动态歌词 MV](../../cases/69ab99fd865fc824.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |

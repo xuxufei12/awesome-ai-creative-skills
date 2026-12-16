@@ -4,6 +4,14 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Rooftop Sunset with Tom and Jerry](../../prompts/a6e286cc1a7a63cb.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
+| [Sci-Fi UFO Invasion Theme Park Selfie Portrait](../../prompts/9866045bfb646187.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
+| [Snow Leopard in Melting Spring Landscape](../../prompts/f73c3cd6c22473e3.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
+| [Stranded on a Desert Highway](../../prompts/2169fa5d6ec7e168.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
+| [Subtle Gradient Wallpaper with Natural Negative Space](../../prompts/6f41cf1fb2b2b69c.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
+| [Supercar on the Moon](../../prompts/31417ded743b4be3.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
+| [30 秒产品动效简报](../../prompts/901176172bc6b3a0.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
+| [Claude 帮助小镇居民的发布动画](../../prompts/f4f2fdf6976ec400.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [Hoplite 功能发布动效](../../prompts/1020116b61e557cc.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [MakerMap 的连续产品旅程](../../prompts/408e6be8c37b03b3.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [Moonshoot 产品发布片](../../prompts/26b57fa8ffe10305.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
@@ -76,13 +84,5 @@
 | [white-model](../../prompts/60e787d2b5d41e2b.md) | 代码动画风格配方 | lemomo-ai/lemo-opuscar |
 | [whiteboard](../../prompts/da2af79a89865153.md) | 代码动画风格配方 | lemomo-ai/lemo-opuscar |
 | [woodcut](../../prompts/05d912bfba386cc2.md) | 代码动画风格配方 | lemomo-ai/lemo-opuscar |
-| [AITuber 系统：直播与讲解原型](../../prompts/fbb222f1d4c8cba2.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
-| [复古电脑演示场景](../../prompts/047a47bbde999bc6.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
-| [夜色像素风音乐演示](../../prompts/10e750429b71db2b.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
-| [基于 Claude Code 的视频自动化剪辑指南(交付清单式指令)](../../prompts/19906e953784d3c7.md) | 剪辑字幕与数字人 | PDF / community |
-| [大气环流科普（带 TTS 旁白与双语字幕）](../../prompts/702d32c634e11fcd.md) | 剪辑字幕与数字人 | joeseesun/opus-video-prompts |
-| [AI 歌手、多镜头与逐字视觉设计 · 作者调用/方向示例](../../prompts/a48e68b19d811fb3.md) | 叙事动画与音乐视频 | obie/slopcore |
-| [caption-news](../../prompts/d2d98bb775f1ded5.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
-| [city-symphony](../../prompts/6a22542ef7e65065.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

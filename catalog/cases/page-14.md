@@ -4,6 +4,10 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [新项目介绍短视频](../../cases/ccc2eddc961b9e2e.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
+| [旁白驱动的 AE 广告](../../cases/0207b6540e952995.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
+| [无好即好：一分钟播客宣传试片](../../cases/61eee7db5f10f3e1.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
+| [日文产品广告的双版本合集](../../cases/a4e1cbdf9784b05c.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [早茶店的 HyperFrames 宣传片](../../cases/0967e9d11edc4b54.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [晨昏线：日报产品的代码动画](../../cases/fee359bf5c003192.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [暗场电脑的三维概念片](../../cases/d117aaadbe4720e3.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
@@ -80,9 +84,5 @@
 | [INKBOUND 墨精游戏的两种画风](../../cases/5b22e5aac4acb753.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
 | [Inkrunner：画出通关路径](../../cases/1a91c30303ea058a.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
 | [Luminous Gatekeeper：虚构主播片段](../../cases/d01f00d0bb9d2d8a.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
-| [Minecraft 体素角色：同题模型对照](../../cases/c3e9ae3cc2123b32.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
-| [Minecraft 北斗七星的光束演出](../../cases/150ec76f3f822cb5.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
-| [Minecraft 方块角色动画](../../cases/abf907153fb10604.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
-| [Minecraft 木星超级光束](../../cases/4244f2a6d519b865.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

@@ -4,6 +4,10 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [金色巨龙与模型吉祥物](../../cases/64c51116b2f14fcd.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
+| [铃兰小岛上的野餐与炊烟](../../cases/58dc5a03e592ac0f.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
+| [阿拉伯文与卡通角色的竖屏动效](../../cases/b5e3382903b1febc.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
+| [院子里的 JavaScript 卡通狗](../../cases/780f0695b331db1c.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
 | [雨夜像素岛](../../cases/6141d5cc95532caf.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
 | [非人形角色的绑骨与动画实验](../../cases/c13f5734981fbdb0.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
 | [鹈鹕骑车的 Haiku 与 Luna 对照](../../cases/cad22ec119c9066c.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
@@ -80,9 +84,5 @@
 | [镜头演变的未来感动效](../../cases/f6d9a9408f1cfa24.md) | 动效与片头 | chuspeeism/awesome-opus-5-5-videos |
 | [风格化动态图形视频](../../cases/8903ef35c54a8887.md) | 动效与片头 | chuspeeism/awesome-opus-5-5-videos |
 | [12 分钟生成的成片](../../cases/8cb74d777f01a717.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
-| [40 秒竖屏视频自动剪辑](../../cases/0f3f93dba1809bbc.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
-| [60秒自主动画电影](../../cases/d48c7e640b74f2f8.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
-| [78秒单文件动画电影](../../cases/33289ab879d29f06.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
-| [AFK AI 音乐视频](../../cases/a70716b1e3cc4ef4.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

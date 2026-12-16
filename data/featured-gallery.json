@@ -1,5 +1,116 @@
 [
   {
+    "slug": "astra-studio",
+    "title_zh": "从草图到银幕",
+    "title_en": "From sketch to screen",
+    "edition": "2026-12-16-creative-3d-video",
+    "items": [
+      {
+        "kind": "project",
+        "project_id": "nyxera0x--blueprint",
+        "title_zh": "从草图搭出一座庭院",
+        "title_en": "A courtyard from a sketch",
+        "media_url": "https://raw.githubusercontent.com/Nyxera0x/blueprint/2d3463e42de902bef64157fdfb0dc1d09790b740/docs/hero.gif",
+        "width": 440
+      },
+      {
+        "kind": "project",
+        "project_id": "michaelrubloff--splat-walkthrough",
+        "title_zh": "让街景亮起霓虹",
+        "title_en": "A waterfront after dark",
+        "media_url": "https://raw.githubusercontent.com/michaelrubloff/splat-walkthrough/1525ce04a767dcb2955840fe4653924f2565d5f2/media/effect-night.gif",
+        "width": 440
+      },
+      {
+        "kind": "project",
+        "project_id": "violet-go--mineral-peaks",
+        "title_zh": "山河初照 · 矿彩山水",
+        "title_en": "Mountains in mineral pigments",
+        "media_url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/panorama.jpg",
+        "width": 440,
+        "prompt_id": "71cfd3eb05390df1"
+      },
+      {
+        "kind": "project",
+        "project_id": "zl0070047--cinematic-video-skills",
+        "title_zh": "虹桥机场的第一束光",
+        "title_en": "Sunrise at Hongqiao",
+        "media_url": "https://raw.githubusercontent.com/zl0070047/Cinematic-Video-Skills/de0bbe89deface0e13a440292ef5434d9d571894/docs/images/r10-hero.png",
+        "width": 440,
+        "prompt_id": "fe06de80de3cf62d"
+      },
+      {
+        "kind": "project",
+        "project_id": "starknightt--storm-run",
+        "title_zh": "穿过雷暴，驶向灯塔",
+        "title_en": "A boat in the storm",
+        "media_url": "https://raw.githubusercontent.com/StarKnightt/storm-run/162601ab8455cb142fb33d2ae0601d6d311b0e8f/checks/round-4/hero.jpg",
+        "width": 440,
+        "prompt_id": "723188703556f351"
+      },
+      {
+        "kind": "project",
+        "project_id": "elcronos--perth-synthetic-reality",
+        "title_zh": "从黄昏飞到入夜",
+        "title_en": "Perth from dusk to dark",
+        "media_url": "https://raw.githubusercontent.com/elcronos/perth-synthetic-reality/6ce2c86cae85772dccbfe506d787943fdc86a80c/docs/images/quay-sunset.jpg",
+        "width": 440,
+        "prompt_id": "5c80e5370393530f"
+      },
+      {
+        "kind": "project",
+        "project_id": "w1379--edinburgh-through-the-lens",
+        "title_zh": "雨后的爱丁堡",
+        "title_en": "Edinburgh after the rain",
+        "media_url": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/1bc516634d71f6487d7174be3d831fadf5babc07/docs/gallery/14-princes-street.webp",
+        "width": 440,
+        "prompt_id": "52895c9e0436ec63"
+      },
+      {
+        "kind": "project",
+        "project_id": "rain-dust--paper-vinyl",
+        "title_zh": "唱片上的微缩世界",
+        "title_en": "A world on vinyl",
+        "media_url": "https://raw.githubusercontent.com/Rain-dust/paper-vinyl/dde15fae2e0020906c1ea0ae70e1de31609d87df/docs/control-room.jpg",
+        "width": 440,
+        "prompt_id": "37a2b3041ee17c90"
+      },
+      {
+        "kind": "project",
+        "project_id": "51bodila--chatgpt-launch-video",
+        "title_zh": "网页变产品发布片",
+        "title_en": "A product film from a URL",
+        "media_url": "https://raw.githubusercontent.com/51bodila/chatgpt-launch-video/9e5305b44759b9c155f92771217dbfbe2ca64d93/media/studio-poster.jpg",
+        "width": 440,
+        "prompt_id": "c3c6fadaf4c55e02"
+      },
+      {
+        "kind": "project",
+        "project_id": "doorlessai--explainer-video",
+        "title_zh": "用地球仪讲清空间关系",
+        "title_en": "Connections across the globe",
+        "media_url": "https://raw.githubusercontent.com/doorlessai/explainer-video/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/docs/cards/3d-globe-network.webp",
+        "width": 440
+      },
+      {
+        "kind": "project",
+        "project_id": "tes-90--cinematic-3d-skill",
+        "title_zh": "月光穿过老宅",
+        "title_en": "Moonlight in the mansion",
+        "media_url": "https://raw.githubusercontent.com/Tes-90/Cinematic-3D-Skill/88ecaec87cb011ef41916a96a7a5c50585fb8485/docs/media/ashcroft-moonlight.gif",
+        "width": 440
+      },
+      {
+        "kind": "project",
+        "project_id": "remi-kailli--blender-procedural-animation-skill",
+        "title_zh": "用 Python 导演角色短片",
+        "title_en": "Direct a character in Python",
+        "media_url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/frames/4.jpg",
+        "width": 440
+      }
+    ]
+  },
+  {
     "slug": "music-mv-lab",
     "title_zh": "让歌曲变成有故事的 MV",
     "title_en": "Turn a song into a story-driven music video",

@@ -4,6 +4,14 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [单个光子从太阳走向地球](../../cases/18b8d8129d6f0343.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [印度尼西亚八十一年历史速览](../../cases/e666bf950f74e9ef.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [历史主题讲解视频合成](../../cases/6f283fc61ab09ce6.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [双机械臂协作装配](../../cases/6eb19cd4fa7cf35a.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [双角色讲解视频的初次练习](../../cases/5269f64534186731.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [变分自编码器数学讲解](../../cases/fe498ed6291bcfeb.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [可拆解的 Raptor 3 火箭发动机](../../cases/bed455be158d2ef6.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [可拆解的三维机械表](../../cases/3b5fe0f6543ab6de.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [吉萨金字塔的三维导览](../../cases/5d4c9bf6ed704a44.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [吊桥施工过程示意动画](../../cases/9160ef8a695be0f4.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [同一提示词为何需要不同视觉风格](../../cases/018feeb7c9ae0ece.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
@@ -76,13 +84,5 @@
 | [灯塔扇形照明的动态几何演示](../../cases/328c6c3e5f09f50a.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [物理竞赛题动画讲解](../../cases/8ee06fe54309d8d3.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [狗狗如何找到菌子](../../cases/1d9e0c5af9dd13b3.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [独立开发流程的等距信息图](../../cases/17892982646be799.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [狮子岩：斯里兰卡历史故事动画](../../cases/32f52daab941ccc0.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [猛禽 2 发动机：等轴测线框图解](../../cases/9d2d596460ace737.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [球形建筑演进时间线](../../cases/f35ca650fa9dcd30.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [甘特图关键路径讲解](../../cases/b9f58965f7b6c46e.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [用 3D 动画解释 AI 量化](../../cases/7596238c71972a44.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [用 HTML 解释缓存 PR](../../cases/8fcdbec5f290c459.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [用 Manim 解释指针和地址](../../cases/b63c194847652354.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

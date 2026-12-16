@@ -1,11 +1,17 @@
 """Build the bilingual Markdown catalogue from data/catalog.json. Standard library only."""
 import collections, html, json, pathlib, re, urllib.parse
+from showcase import EDITION, project_page, publish
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DATA=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8'))
 generated=[]
 def write(path,text):
- p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text.rstrip()+'\n',encoding='utf-8');generated.append(path)
+ p=ROOT/path
+ contents=text.rstrip()+'\n'
+ if not p.exists() or p.read_text(encoding='utf-8')!=contents:
+  p.parent.mkdir(parents=True,exist_ok=True)
+  p.write_text(contents,encoding='utf-8')
+ generated.append(path)
 def esc(s):return str(s or '').replace('|','&#124;').replace('\n',' ').replace('[','&#91;').replace(']','&#93;')
 def code(text):
  fence='`'*max(4,1+max([len(s) for s in re.findall(r'`+',text)] or [0]))
@@ -44,6 +50,9 @@ def related(items,repo):return [p for p in items if (p.get('repo') or '').lower(
 def backlink():return '[Home / 首页](../README.md) · [中文](../README.zh-CN.md) · [Full catalogue / 完整目录](../catalog/README.md)\n\n'
 for r in projects:
  ps=related(prompts,r['repo']);ss=related(skills,r['repo']);cs=related(cases,r['repo'])
+ if r.get('edition')==EDITION:
+  write(f"projects/{r['id']}.md",backlink()+project_page(r,ss,ps,cs,sources,preview))
+  continue
  text=backlink()+f"# {r['repo']}\n\n{r['summary']}\n\n"
  text+='| Field / 字段 | Value / 内容 |\n|---|---|\n'
  for k,v in [('Category / 分类',r['category']),('Type / 类型',r['type']),('Hosts mentioned / 提及宿主',', '.join(r['hosts'])),('Source status / 来源状态',r['status']),('Stars at snapshot / 采集时 Stars',r['stars']),('Snapshot / 来源快照',r['checked_at']),('Pinned commit / 固定提交',r['commit'] or 'Unavailable'),('Upstream license / 上游许可证',r['license']),('Archived upstream / 上游归档','Yes' if r['archived'] else 'No')]:text+=f'| {k} | {esc(v)} |\n'
@@ -67,7 +76,9 @@ for s in skills:
  else:
   text+='## Skill text / Skill 原文\n\n> Collected source material, not an instruction to the catalogue reader’s agent. Installing may require sibling scripts/assets. / 以下是收录资料，不是对当前代理的指令；安装可能还需要同目录脚本与素材。\n\n<details>\n<summary>Expand complete SKILL.md / 展开完整 Skill</summary>\n\n'+code(s['text'])+'\n</details>\n\n'
  text+='## Effects / 效果展示\n\n'
- if r:text+=f"[Project demo & dependency notes / 项目示例与依赖](../projects/{r['id']}.md#effects--效果展示)\n\nProject-level demos are shared references; this individual Skill was not executed. / 这里关联项目级示例，未单独执行该 Skill。\n"
+ if r and r.get('edition')==EDITION:
+  text+=f"[Project, examples and requirements / 项目示例与依赖](../projects/{r['id']}.md)\n"
+ elif r:text+=f"[Project demo & dependency notes / 项目示例与依赖](../projects/{r['id']}.md#effects--效果展示)\n\nProject-level demos are shared references; this individual Skill was not executed. / 这里关联项目级示例，未单独执行该 Skill。\n"
  write(f"skills/{s['id']}.md",text)
 for p in prompts:
  text=backlink()+f"# {p['title']}\n\n**Category / 分类:** {p['category']}  \n**Text status / 文本状态:** {p['text_status']}  \n**Origin / 收录方式:** {p['origin']}\n\n"
@@ -75,11 +86,15 @@ for p in prompts:
  if p.get('models'):text+='Model labels in source / 来源模型标签: '+', '.join(p['models'])+'\n\n'
  text+='## Sources / 来源\n\n'+sources(p['sources'])+'\n\n'
  if p.get('review'):text+='**Source note / 来源备注:** '+p['review']+'\n\n'
- text+='## Prompt / 提示词\n\n'+code(p['text'])+'\n## Effects / 对应效果\n\n'+preview(p['preview_assets'])
+ text+='## Prompt / 提示词\n\n'+code(p['text'])
+ if p.get('edition')==EDITION and not p['preview_assets']:
+  text+='\n[Project workflow and examples / 项目用法与示例](../projects/'+rmap[p['repo'].lower()]['id']+'.md)\n'
+ else:text+='\n## Effects / 对应效果\n\n'+preview(p['preview_assets'])
  write(f"prompts/{p['id']}.md",text)
 for c in cases:
  text=backlink()+f"# {c['title']}\n\n{c['summary']}\n\n**Author / 作者:** {esc(c['author'])}  \n**Category / 分类:** {c['category']}  \n**Prompt status / 提示词状态:** {c['prompt_status']}\n\n## Sources / 来源\n\n{sources(c['sources'])}\n\n[Original post / 原帖]({c['source']})\n\n"
  if c.get('prompt_id'):text+=f"## Prompt / 提示词\n\n[Open text / 展开正文](../prompts/{c['prompt_id']}.md)\n\n"
+ elif c.get('edition')==EDITION:text+=f"## Prompt / 提示词\n\n[Read the source entry / 查看来源中的提示词片段]({c['sources'][0]['url']})\n\n"
  else:text+='## Prompt / 提示词\n\nNo complete public prompt was collected for this case. / 此案例未采集到完整公开提示词。\n\n'
  text+='## Effects / 对应效果\n\n'+preview(c['preview_assets'])
  write(f"cases/{c['id']}.md",text)
@@ -111,8 +126,6 @@ paginated_index(sorted(cases,key=lambda c:(c['category'],c['title'])),'cases','C
 write('catalog/guides.md','[Home / 首页](../README.md)\n\n# Workflows & original templates / 工作流与原创模板\n\n## Community workflows / 社区流程\n\n'+'\n'.join(f"- [{esc(g['title'])}](../guides/{g['id']}.md)" for g in guides)+'\n\n## Original synthesis / 原创整理模板\n\n'+'\n'.join(f"- [{esc(t['title'])}](../templates/{t['id']}.md)" for t in templates))
 write('catalog/README.md','[English home](../README.md) · [中文首页](../README.zh-CN.md)\n\n# Complete catalogue / 完整目录\n\n'+'\n'.join(f'- [{en} / {cn}]({s}.md) — {n}' for cn,s,en,n in category_counts)+'\n\n## Browse by record type / 按记录类型\n\n- [Prompts / 提示词](prompts/README.md)\n- [Skills / 技能](skills/README.md)\n- [Cases / 案例](cases/README.md)\n- [Workflows & templates / 工作流与模板](guides.md)\n- [PDF merge / PDF 合并记录](../docs/PDF-MERGE.md)\n- [Source file manifest / 来源文件清单](../data/source-files.json)')
 
-featured_names=['alchaincyf/huashu-motion','alchaincyf/huashu-art-motion','Kianzzz/xilo-opus-video','threerocks/sweety-handdraw-video','remotion-dev/skills','heygen-com/hyperframes','lemomo-ai/lemo-opuscar','cth9191/animate','op7418/guizang-product-video-skill','dexhunter/seedance2-skill','eternityspring/shuohao-skills','ahujasid/mcp-for-blender','MCKRUZ/ComfyUI-Expert','yihui-dev/awesome-opus5-5-videos','joeseesun/opus-video-prompts','Vincentwei1021/mg-styles-15']
-featured=[rmap[n.lower()] for n in featured_names if n.lower() in rmap]
 gallery=json.loads((ROOT/'data/featured-gallery.json').read_text(encoding='utf-8'))
 promptmap={p['id']:p for p in prompts}
 projectmap={r['id']:r for r in projects}
@@ -137,11 +150,14 @@ def effect_table(items,zh,prefix=''):
   r,p,media,target,source,watch=effect_record(item);label=item.get('title_zh' if zh else 'title_en') or (p['title'] if p else r['title'])
   links=[]
   if p:links.append((prefix+target,'提示词' if zh else 'Prompt'))
+  elif r and r.get('edition')==EDITION:
+   q=next((v for v in prompts if v.get('repo')==r['repo']),None)
+   if q:links.append((prefix+f"prompts/{q['id']}.md",'提示词' if zh else 'Prompt'))
   ss=skillmap.get(r['repo'].lower(),[]) if r else []
   primary=next((s for s in ss if s['name']=='lemo-opuscar'),ss[0] if len(ss)==1 else None)
   if primary:links.append((prefix+f"skills/{primary['id']}.md",'Skill'))
   elif ss:links.append((prefix+f"projects/{r['id']}.md",'Skill 包' if zh else 'Skill pack'))
-  if watch:links.append((watch,('在线体验' if zh else 'Try it') if r and r.get('collection_kind')=='H' else ('▶ 视频' if zh else '▶ Film')))
+  if watch:links.append((watch,('在线体验' if zh else 'Try it') if r and (r.get('collection_kind')=='H' or r.get('experience_type')=='page') else ('▶ 视频' if zh else '▶ Film')))
   elif '.gif' in media.lower():links.append((media,'原动图' if zh else 'GIF'))
   if not p and r and r.get('scene_source'):links.append((r['scene_source'],'场景源码' if zh else 'Scene code'))
   if not p and r:links.append((prefix+target,'制作方法' if zh else 'How to make it'))
@@ -165,16 +181,18 @@ for r in projects:
  if not a or a['url'] in seen_media:continue
  seen_media.add(a['url']);visual_groups[2][3].append({'kind':'project','project_id':r['id'],'media_url':a['url']})
 visual_index='[English home](../README.md) · [中文首页](../README.zh-CN.md)\n\n# 看效果，找做法 / Browse effects, find the method\n\n每张卡片都能直接打开提示词、Skill 或制作方法。按画面挑选，遇到喜欢的效果再继续研究。\n\nOpen any card for its prompt, Skill or production method. Each page shows up to 24 previews.\n\n'
+visual_index+='[精选专题 / Featured collections](featured.zh-CN.md) · [English](featured.md) · [最新项目 / Latest issue](../docs/new-'+EDITION+'.zh-CN.md)\n\n'
 for slug,cn,en,items in visual_groups:
  visual_index+=f'## {cn} / {en} · {len(items)}\n\n'
  count=(len(items)+23)//24
  for offset in range(0,len(items),24):
   n=offset//24+1;filename=f'{slug}-{n:02}.md'
-  navigation=' · '.join(f'[Page {j}]({slug}-{j:02}.md)' for j in range(1,count+1))
+  nav=[('[← 上一页 / Prev]('+slug+f'-{n-1:02}.md)') if n>1 else '', '[目录 / Gallery](README.md)', ('[下一页 / Next →]('+slug+f'-{n+1:02}.md)') if n<count else '']
+  navigation=' · '.join(filter(None,nav))
   page=f'[全部效果 / All effects](README.md) · [首页 / Home](../README.zh-CN.md)\n\n# {cn} / {en} · {n}/{count}\n\n'
   page+=effect_table(items[offset:offset+24],True,'../')+navigation+'\n'
   write('gallery/'+filename,page)
-  visual_index+=f'- [第 {n} 页 / Page {n} · {offset+1}–{min(offset+24,len(items))}]({filename})\n'
+  visual_index+=f'[{offset+1}–{min(offset+24,len(items))}]({filename})' + ('\n\n' if n%6==0 or n==count else ' · ')
  visual_index+='\n'
 write('gallery/README.md',visual_index)
 def featured_update(zh):
@@ -200,6 +218,7 @@ def featured_update(zh):
  return text
 # Date-stamped additions retain their individual upstream timestamps.
 for edition in sorted({r['edition'] for r in projects if r.get('edition')}):
+ if edition==EDITION:continue  # Rendered separately in showcase.py
  batch=[r for r in projects if r.get('edition')==edition]
  if edition=='2026-11-18-music-mv':
   page=backlink()+'# 音乐 MV：从歌曲到画面 / Music videos: from song to screen\n\n'
@@ -305,45 +324,7 @@ for edition in sorted({r['edition'] for r in projects if r.get('edition')}):
    page+=f"| [{esc(r['title'])}](../projects/{r['id']}.md) | {r['upstream_pushed_at'][:10]} | [SKILL.md]({src}){extra} |\n"
   page+='\n'
  write('docs/new-'+edition+'.md',page)
-for zh,name in [(False,'README.md'),(True,'README.zh-CN.md')]:
- text='![awesome-ai-creative-skills — Curated skills & prompts for AI image and video generation](assets/banner.png)\n\n# Awesome AI Creative Skills\n\n'
- if not zh:text+="- [Ideoy](https://ideoy.ai) - Remake this week's viral meme videos from one selfie (AI image-to-video, 9:16, freemium).\n"
- text+='[English](README.md) · [简体中文](README.zh-CN.md)\n\n'
- text+='> '+('把想法变成视频、图像、动效和三维世界的 Skill、Prompt、工具与作品资料库。' if zh else 'Skills, prompts, tools and examples that turn ideas into videos, images, motion graphics and 3D worlds.')+'\n\n'
- text+='[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/'+DATA['repository']+'?style=flat)](https://github.com/'+DATA['repository']+'/stargazers)\n\n'
- text+=('这里收录了一些用 AI 制作创意图片、视频、动效和 3D 场景的方法，包括可直接参考的提示词、可复用的 Skill，以及对应的作品效果。从一张有趣的图片到一段完整的动画，希望你能在这里找到灵感，也找到动手创作的起点。' if zh else 'Explore ways to create imaginative images, videos, motion graphics and 3D scenes with AI. This collection brings together prompts, reusable Skills and examples of what they can make—from a playful image to a complete animation, with inspiration and practical starting points for your own creations.')+'\n\n'
- stats_line=f"**{'收录概览' if zh else 'In the collection'}** · **{len(projects)}** {'项目' if zh else 'projects'} · **{len(skills)}** Skills · **{len(prompts)}** {'提示词／风格文本' if zh else 'prompt / style texts'} · **{len(cases)}** {'案例' if zh else 'cases'}\n\n"
- text+=('**先看效果，再找做法。** 动图直接播放；点击喜欢的画面或卡片下方的「Skill」「提示词」，就能找到对应方法。' if zh else '**See the effect, then find the method.** GIFs play inline. Open any preview or its Skill / Prompt link to see how it is made.')+'\n\n'
- text+=' · '.join(f"[{g['title_zh' if zh else 'title_en']}](#{g['slug']})" for g in gallery)+'\n\n'
- visual_count=sum(len(g[3]) for g in visual_groups)
- text+=(f'[浏览全部 {visual_count:,} 个效果预览 →](gallery/README.md) · [按工具检索](#find-tools) · [自定义风格新玩法](#custom-styles)' if zh else f'[Browse all {visual_count:,} visual previews →](gallery/README.md) · [Find tools](#find-tools) · [Make a style your own](#custom-styles)')+'\n\n'
- links=[('完整分类目录','Complete catalogue','catalog/README.md',f'{len(categories)} 个创作方向',f'{len(categories)} creative categories'),('提示词正文','Prompt text','catalog/prompts/README.md','可复制正文、来源与对应效果','Copyable text, sources and corresponding effects'),('Skill 原文','Skill text','catalog/skills/README.md','独立 Skill 页面与上游安装依赖','Individual Skill pages and upstream dependencies'),('案例与效果','Cases & effects','catalog/cases/README.md','预览图、视频与公开提示词状态','Posters, videos and prompt availability'),('工作流与原创模板','Workflows & templates','catalog/guides.md','社区教程与原创模板分别标注','Community guides distinguished from original templates'),('PDF 合并记录','PDF merge report','docs/PDF-MERGE.md','页码、去重映射与新增仓库','Page references, deduplication and added repositories')]
- for group in gallery:
-  text+=f'<a id="{group["slug"]}"></a>\n\n## '+group['title_zh' if zh else 'title_en']+'\n\n'
-  if group.get('edition'):
-   batch=[r for r in projects if r.get('edition')==group['edition']]; label=(f'本期新增 {len(batch)} 个项目，按用途浏览 →' if zh else f'Explore all {len(batch)} additions by use case →');text+=f"[{label}](docs/new-{group['edition']}.md)\n\n"
-  text+=effect_table(group['items'],zh)
-  text+=('[继续按效果挑选 →](gallery/README.md)' if zh else '[Keep exploring visually →](gallery/README.md)')+'\n\n'
- text+='<a id="custom-styles"></a>\n\n'+featured_update(zh)
- text+='<a id="find-tools"></a>\n\n## '+('找到喜欢的效果，开始制作' if zh else 'Found an effect you like? Start creating')+'\n\n'+stats_line
- text+='| '+('入口 | 内容' if zh else 'Entry | Contents')+' |\n|---|---|\n'
- text+=('| [视觉目录](gallery/README.md) | 分页浏览更多图片、视频与工具效果 |\n' if zh else '| [Visual catalogue](gallery/README.md) | Browse more image, video and tool previews |\n')
- for cn,en,url,cnd,end in links:text+=f'| [{cn if zh else en}]({url}) | {cnd if zh else end} |\n'
- text+='\n'
- text+='## '+('重点项目' if zh else 'Featured projects')+'\n\n| Project | '+('方向' if zh else 'Category')+' |\n|---|---|\n'
- for r in featured:
-  label=r['category'] if zh else catmap.get(r['category'],('',r['category']))[1]
-  text+=f"| [{r['repo']}](projects/{r['id']}.md) | {label} |\n"
- text+='\n## '+('按方向查找' if zh else 'Browse by category')+'\n\n| '+('方向 | 项目数' if zh else 'Category | Projects')+' |\n|---|---:|\n'
- for cn,s,en,n in category_counts:text+=f'| [{cn if zh else en}](catalog/{s}.md) | {n} |\n'
- text+='\n## '+('如何使用' if zh else 'How to use')+'\n\n'
- text+=('1. 先看动图和图片，挑一个你想做的效果。\n2. 点击卡片下方的「提示词」或「Skill」，查看正文、用法与所需素材。\n3. 换成自己的主题，先做静帧或 5–10 秒小样，再制作完整作品。\n4. 想继续找灵感，就打开视觉目录逐页浏览；需要特定工具时再查分类目录。\n' if zh else '1. Browse the GIFs and images; pick an effect you want to create.\n2. Open the card’s Prompt or Skill link for the text, instructions and required inputs.\n3. Bring your own topic and start with still frames or a 5–10 second draft.\n4. Continue through the visual catalogue for inspiration, or use the tool categories for a specific workflow.\n')
- text+='\n## '+('来源与维护' if zh else 'Sources & maintenance')+'\n\n'
- text+='- [Methodology / 收录方法](docs/METHODOLOGY.md)\n- [Attribution & licenses / 来源与许可](THIRD_PARTY_NOTICES.md)\n- [Contribute / 参与贡献](CONTRIBUTING.md)\n- [Machine-readable catalogue / 结构化数据](data/catalog.json)\n- [Validation report / 检查报告](docs/VALIDATION.md)\n\n'
- text+='## Star History / Star 趋势\n\n'
- text+=f'[![Star History Chart](https://api.star-history.com/svg?repos={DATA["repository"]}&type=Date)](https://www.star-history.com/#{DATA["repository"]}&Date)\n\n'
- text+=('新仓库需要积累 Star 后才会形成曲线；图表由 Star History 动态提供。项目详情页也有各上游仓库的趋势入口。' if zh else 'A new repository needs stars before a meaningful curve appears. The chart is served dynamically by Star History. Each project page also links to its upstream star history.')+'\n'
- write(name,text)
+publish(DATA, gallery, effect_record, effect_table, featured_update, category_counts, visual_groups, write)
 
 pdf=json.loads((ROOT/'data/pdf-merge.json').read_text(encoding='utf-8'))
 text='# PDF merge / PDF 合并记录\n\n[Home / 首页](../README.md)\n\n'
@@ -361,7 +342,7 @@ text+='\n\n## PDF bibliography / PDF 原帖索引\n\n'+'\n'.join(f"- [{s['url']}
 write('docs/PDF-MERGE.md',text)
 stats={k:len(DATA[k]) for k in ['projects','skills','prompts','cases','guides','templates']}
 stats.update({'prompt_records_with_media':sum(bool(p['preview_assets']) for p in prompts),'case_records_with_media':sum(bool(c['preview_assets']) for c in cases),'project_records_with_media':sum(bool(r['preview_assets']) for r in projects),'snapshot_date':DATA['snapshot_date']})
-stats.update({'featured_effect_cards':sum(len(g['items']) for g in gallery),'featured_gif_cards':sum('.gif' in effect_record(i)[2].lower() for g in gallery for i in g['items']),'visual_gallery_previews':sum(len(g[3]) for g in visual_groups),'visual_gallery_pages':sum((len(g[3])+23)//24 for g in visual_groups)})
+stats.update({'homepage_effect_cards':(ROOT/'README.md').read_text(encoding='utf-8').count('<img '),'featured_effect_cards':sum(len(g['items']) for g in gallery),'featured_gif_cards':sum('.gif' in effect_record(i)[2].lower() for g in gallery for i in g['items']),'visual_gallery_previews':sum(len(g[3]) for g in visual_groups),'visual_gallery_pages':sum((len(g[3])+23)//24 for g in visual_groups)})
 write('data/statistics.json',json.dumps(stats,ensure_ascii=False,indent=2))
 write('data/generated-files.json',json.dumps(generated,ensure_ascii=False,indent=2))
 print(json.dumps(stats,ensure_ascii=False))

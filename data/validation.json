@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-11-18T07:04:08.792657+00:00",
+  "checked_at": "2026-12-16T06:52:50.847146+00:00",
   "counts": {
-    "projects": 518,
-    "skills": 847,
-    "prompts": 1875,
-    "cases": 2204,
+    "projects": 550,
+    "skills": 896,
+    "prompts": 1896,
+    "cases": 2214,
     "guides": 12,
-    "templates": 20
+    "templates": 25
   },
-  "local_links_checked": 44173,
+  "local_links_checked": 42781,
   "pdf_main_entries": 45,
   "pdf_appendix_files": 18,
   "errors": [],

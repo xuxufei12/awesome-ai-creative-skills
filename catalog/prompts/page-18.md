@@ -4,6 +4,19 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [例 54: 动漫雕像放入现实（by @riddi0908）](../../prompts/9cb6eae656324f10.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 55: 痛车制作（by @riddi0908）](../../prompts/53c24b19ede5a734.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 57: 漫画风格转换（by @nobisiro_2023）](../../prompts/ee8deabc3cc22f71.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 58: 等距全息投影图（by @tetumemo）](../../prompts/0f3e0e58f03d9251.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 59: Minecraft 风格场景生成（by @tetumemo）](../../prompts/33c12f45a9b725a4.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 5: 不同时代自己的照片（by @AmirMushich）](../../prompts/bf2c8e1067685165.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 5: 根据文章制作PPT（by @op7418）](../../prompts/72d0c2c709e01bea.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 60: 材质球赋予材质（by @ZHO_ZHO_ZHO）](../../prompts/ea532c77f9b6a827.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 61: 平面图3D渲染（by @op7418）](../../prompts/20f42aa2518d1b99.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 62: 重置相机参数（by @hckinz）](../../prompts/fb1ff21e9c0f3086.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 63: 制作证件照（by @songguoxiansen）](../../prompts/d82ce65523cdda79.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 64: 场景 A6 折叠卡（by @Gdgtify）](../../prompts/be582a407b096da6.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 65: 设计国际象棋（by @Gdgtify）](../../prompts/76d3a0251fa9b4bd.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 | [例 66: 分割对照样式照片（by @fofrAI）](../../prompts/dc62514fb463d763.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 | [例 67: 珠宝首饰设计（by @Gdgtify）](../../prompts/1a07faae742878a4.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 | [例 68: 周边设计（by @0xFramer）](../../prompts/9e0b7c85cb2ffd5e.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
@@ -71,18 +84,5 @@
 | [案例 2：3D Q版人物立体相框 (by @dotey)](../../prompts/db171c3aff124ebf.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
 | [案例 30：35mm 胶片风格飞岛 (by @dotey)](../../prompts/6cfa6ebbdfdccf37.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
 | [案例 31：动漫贴纸集合 (by @richardchang)](../../prompts/29606265bf23fa3f.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 32：折叠式纸雕立体绘本 (by @dotey)](../../prompts/fb71a8cf7f8bcd9b.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 33：全家福婚纱照 (by @balconychy)](../../prompts/4f3d2c45b527d948.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 34：手绘信息图卡片 (by @dotey)](../../prompts/c8da7deaa4ee7de6.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 35：毛茸茸南瓜灯 (by gizakdag)](../../prompts/e0c4a57c65c183fc.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 37：柔和风格3D广告 (by @aziz4ai)](../../prompts/4b3740ae3a9719af.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 38：手绘信息图卡片 (by @dotey)](../../prompts/8d5d4ca9e746d6dd.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 39：奇幻卡通插画 (by @dotey)](../../prompts/d544b160b89dbea6.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 3：复古宣传海报 (by @dotey)](../../prompts/957a855e687d419c.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 40：日系双格漫画 (少女总统红温了) (by @hellokaton)](../../prompts/7b75050e8a80d425.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 41：微型立体场景 (孙悟空三打白骨精) (by @dotey)](../../prompts/529507b791d18d17.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 42：3D Q版情侣水晶球 (by @balconychy)](../../prompts/16699b0783a97978.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 43：Q版可爱俄罗斯套娃 (戴珍珠耳环的少女) (by @ZHO_ZHO_ZHO)](../../prompts/ff19285c948cd649.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
-| [案例 44：RPG 风格角色卡片制作 (by @berryxia_ai)](../../prompts/520bb5fdecef80a8.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

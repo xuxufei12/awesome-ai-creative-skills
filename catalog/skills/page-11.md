@@ -4,6 +4,53 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [remotion-studio](../../skills/10f6c2c0bccf1186.md) | 视频框架与程序化成片 | remotion-dev/claude-code-plugin |
+| [remotion-to-hyperframes](../../skills/6cf906c4491b9a32.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [remotion-to-hyperframes](../../skills/b0ca685894ce06df.md) | 视频框架与程序化成片 | heygen-com/hyperframes |
+| [remotion-to-hyperframes](../../skills/dadbc7d7775b80e3.md) | 视频框架与程序化成片 | STARDUSTLC666/dsh-hyperframes |
+| [remotion-upgrade](../../skills/4839f7d851364d1b.md) | 视频框架与程序化成片 | remotion-dev/skills |
+| [remotion-upgrade](../../skills/0445e0d1a1355dd3.md) | 视频框架与程序化成片 | remotion-dev/claude-code-plugin |
+| [render-and-qc](../../skills/cf6a71aa318eeef0.md) | 视频框架与程序化成片 | zl0070047/Cinematic-Video-Skills |
+| [runpod](../../skills/a61ea498acd0f2c8.md) | 视频框架与程序化成片 | digitalsamba/claude-code-video-toolkit |
+| [scriptwriting](../../skills/ef1e8ea98f6c10d0.md) | 视频框架与程序化成片 | salomonMuriel/media-production-skills |
+| [seam-craft](../../skills/c5aa27c6d6c088fa.md) | 视频框架与程序化成片 | heygen-com/hyperframes |
+| [seedance-2-0](../../skills/cec29922243503d9.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [seedance-2-5](../../skills/64742d7acd63d1fa.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [setup-api-key](../../skills/92f00a9f71f2812b.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [showtime](../../skills/709dfc36d05bc869.md) | 视频框架与程序化成片 | FavioVazquez/showtime |
+| [sk-render](../../skills/d8260b7eac0f06fa.md) | 视频框架与程序化成片 | howznguyen/shorts-kit |
+| [slideshow](../../skills/4525f1a0d468f919.md) | 视频框架与程序化成片 | heygen-com/hyperframes |
+| [slideshow](../../skills/ca93daf7a53781b4.md) | 视频框架与程序化成片 | STARDUSTLC666/dsh-hyperframes |
+| [sound-design](../../skills/7626d4527e5b468d.md) | 视频框架与程序化成片 | salomonMuriel/media-production-skills |
+| [sound-effects](../../skills/9da7f48812a55a65.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [speech-to-text](../../skills/e8f86292bcd42e1e.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [stickman-shorts](../../skills/50af05b2ef94f71c.md) | 视频框架与程序化成片 | SyedBahjat/claude-stickman-shorts |
+| [story-short-generator](../../skills/713d6e6a4f0a3d13.md) | 视频框架与程序化成片 | fengyungithub/dsh-short-video-studio |
+| [svg-character-animation](../../skills/b6c51f692d0afe54.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [synthetic-screen-recording](../../skills/352bcc1435ef931b.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [synthetic-ui-demo](../../skills/b0367b10ad78f599.md) | 视频框架与程序化成片 | digitalsamba/claude-code-video-toolkit |
+| [tailwind-design-system](../../skills/434ed435d76fb6bc.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [talking-explainer](../../skills/1178f2b0fe6ee9e3.md) | 视频框架与程序化成片 | brewed-ops/talking-explainer |
+| [talking-head-recut](../../skills/a3b6084b4be1e23b.md) | 视频框架与程序化成片 | STARDUSTLC666/dsh-hyperframes |
+| [text-to-speech](../../skills/e9a061a762a13632.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-animation](../../skills/b24dc96c7a854ab9.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-fundamentals](../../skills/eb66d52f53f48906.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-geometry](../../skills/8337bcf86621411f.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-interaction](../../skills/1bb23f0388d39863.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-lighting](../../skills/777875f7d6a75219.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-loaders](../../skills/03e0d7319692bb7e.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-materials](../../skills/d5846d1b8254b903.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-postprocessing](../../skills/570b86434c30ad9b.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-shaders](../../skills/6702267bd3ee70d4.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-textures](../../skills/2a90ce70931e9b17.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [threejs-world-generation](../../skills/e968e59d528ef57d.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [vercel-composition-patterns](../../skills/6f228aa8c71048a2.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [vercel-react-best-practices](../../skills/97c8b0404aa9f667.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
+| [vibe-science-video](../../skills/cbc2a5275018a2d2.md) | 视频框架与程序化成片 | S-Fan-ZJU/vibe-science-video |
+| [video-char-mv](../../skills/91cf182c9bce029b.md) | 视频框架与程序化成片 | xdis/opus-video-studio |
+| [video-compositing](../../skills/3d7c23c03e515b84.md) | 视频框架与程序化成片 | zl0070047/Cinematic-Video-Skills |
+| [video-director](../../skills/d40365e2d0297f67.md) | 视频框架与程序化成片 | salomonMuriel/media-production-skills |
+| [video-download](../../skills/350159d5cd3f36b8.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
 | [video-edit](../../skills/25a8a985c4ecc4ad.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
 | [video-explainer](../../skills/be1e2308a3012dd2.md) | 视频框架与程序化成片 | xdis/opus-video-studio |
 | [video-floorplan](../../skills/81ccce5cfe121998.md) | 视频框架与程序化成片 | xdis/opus-video-studio |
@@ -17,6 +64,7 @@
 | [video-translate](../../skills/3114c2b5e23e40e2.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
 | [video-understand](../../skills/3ae2a42d7eaec84b.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
 | [video_toolkit](../../skills/645cb0620cb5cb2a.md) | 视频框架与程序化成片 | digitalsamba/claude-code-video-toolkit |
+| [visual-art-direction](../../skills/886f77e81d2644c0.md) | 视频框架与程序化成片 | zl0070047/Cinematic-Video-Skills |
 | [visual-style](../../skills/4d6b51fa9b4e6111.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
 | [voice-direction](../../skills/61b5eac96e9c6c94.md) | 视频框架与程序化成片 | salomonMuriel/media-production-skills |
 | [web-design-guidelines](../../skills/f4647ca866a3accf.md) | 视频框架与程序化成片 | calesthio/OpenMontage |
@@ -36,20 +84,5 @@
 | [3dgs-visualizer](../../skills/f7c25df73987b7c6.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
 | [awesome-gaussian-skills](../../skills/feb3b4e943782899.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
 | [cad-mesh-3dgs](../../skills/8997dc34a7efcce8.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
-| [cg-paper-writing](../../skills/499921f470fe5478.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
-| [deepstream-run-mv3dt](../../skills/59bcaeffec5f8e25.md) | 高斯泼溅与仿真 | NVIDIA/skills |
-| [nerf-to-3dgs-migrator](../../skills/258481ad6707a54d.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
-| [omniverse-cad-to-simready](../../skills/a7f60b0452e3324d.md) | 高斯泼溅与仿真 | NVIDIA/skills |
-| [omniverse-realtime-viewer](../../skills/19ffbd179e7a5873.md) | 高斯泼溅与仿真 | NVIDIA/skills |
-| [omniverse-usd-performance-tuning](../../skills/8510299d8ec9b9a9.md) | 高斯泼溅与仿真 | NVIDIA/skills |
-| [ontology](../../skills/7dde5049cb1e74bb.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
-| [paidf-cosmos-predict](../../skills/3df325c66066bda0.md) | 高斯泼溅与仿真 | NVIDIA/skills |
-| [patent-software-ip](../../skills/6ca42e672d5a6d99.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
-| [research-expert-team](../../skills/e40eea81aa6183bf.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
-| [super-agent](../../skills/80cf2500d2d0cec8.md) | 高斯泼溅与仿真 | jaccen/Awesome-Gaussian-Skills |
-| [tao-finetune-cosmos-embed](../../skills/20a1d6cbe4d4e1cb.md) | 高斯泼溅与仿真 | NVIDIA/skills |
-| [tao-finetune-cosmos-reason](../../skills/eed10c7a33e033c6.md) | 高斯泼溅与仿真 | NVIDIA/skills |
-| [tao-run-deft-aoi-cosmos3](../../skills/faa153ae3e516879.md) | 高斯泼溅与仿真 | NVIDIA/skills |
-| [tao-train-nvpanoptix3d](../../skills/a2b5d7a6919c7b35.md) | 高斯泼溅与仿真 | NVIDIA/skills |
 
-[Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md)
+[Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md)

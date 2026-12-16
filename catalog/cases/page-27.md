@@ -4,6 +4,14 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [蓝色小球穿过热气球世界](../../cases/4c4d993eacb871f7.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [虚构企业的三维片尾标志](../../cases/f319e00c122a34c2.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [虚构游戏主机的开机标志](../../cases/064b46f58f4e0991.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [蚂蚁群落的代码动画](../../cases/0e43c92c11258c4f.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [衬线字体的动态标本展示](../../cases/f8ee441d362f8c75.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [让海报冲破自己的边框](../../cases/a123e87c16f9db3d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [让登月演讲脱离轨道](../../cases/c9c800a9d6b26b55.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [让网页长满花朵](../../cases/1f47d6b27c558600.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [设计与代码错位的等距动画](../../cases/84f9d28439d24e1b.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [逐笔生长的水墨宣纸](../../cases/f6db959f081e00cd.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [酒吧故事：竖屏动态文字](../../cases/919d18533f9517b1.md) | 短动效 | guanmo-ai/awesome-ai-motion |
@@ -28,9 +36,11 @@
 | [Opus 做动效 + Runway MCP 出画面](../../cases/e53f3a7163346192.md) | 视频框架与程序化成片 | PDF / community |
 | [Opus 家族史(Remotion,一句话)](../../cases/b68e9f92cf4059b5.md) | 视频框架与程序化成片 | PDF / community |
 | [huashu-motion skill + Grok Bot 做 DeepSeek 宣传片(0 花销)](../../cases/0e4d5211b9cd5fa1.md) | 视频框架与程序化成片 | PDF / community |
+| [三十秒程序化短片 / A procedural film with sound](../../cases/4b8fe79b6e59ee16.md) | 视频框架与程序化成片 | flowith-ai/awesome-gpt-6.3-astra |
 | [中华五千年历史(线稿风)](../../cases/71a0dfa2306204cb.md) | 视频框架与程序化成片 | PDF / community |
 | [仿 Ray Dalio《经济机器》风格讲关系型数据库(5-10 分钟)](../../cases/2466c6d322bb2624.md) | 视频框架与程序化成片 | PDF / community |
 | [你问 AI 一句话之后的 3 秒钟(公众号作者实战)](../../cases/03de604c48e171d0.md) | 视频框架与程序化成片 | PDF / community |
+| [四十秒林间行车 / A drive through sparse woodland](../../cases/f27daeda3adf7562.md) | 视频框架与程序化成片 | flowith-ai/awesome-gpt-6.3-astra |
 | [把 Opus 5.5 的 Skill 交给 DeepSeek Harness 跑](../../cases/8a0be61e5cfc8ed4.md) | 视频框架与程序化成片 | PDF / community |
 | [硬约束补丁(防止编数字)](../../cases/91796e442e729368.md) | 视频框架与程序化成片 | PDF / community |
 | [讲解任意主题(线稿 + Canvas + Playwright/ffmpeg)](../../cases/576fda4a12bcfb2b.md) | 视频框架与程序化成片 | PDF / community |
@@ -74,15 +84,5 @@
 | [Word Is Bond：威尼斯商人音乐改编](../../cases/d604d824b2541d6d.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [二十秒音乐短片](../../cases/3e983189e653b93f.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 | [从中文情歌到六幕 JS 动画](../../cases/5297ebace08a526e.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [代码合成的说唱单曲影像](../../cases/daf681df65484946.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [代码构成的机器人歌曲 MV](../../cases/13bf63805ff5e7bd.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [以 Tibo 之名：额度焦虑的木偶之歌](../../cases/be5587d1c0ad8c73.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [会听音乐的机械魔眼](../../cases/7ab72af7e1269a0a.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [像素都市中的音乐视频](../../cases/2b145f5fadbfbd55.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [功能性情绪论文歌曲影像](../../cases/7833418ad63a6c1a.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [动画乐队的音乐片段](../../cases/48e77e42beeedb13.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [十三分钟乐队歌曲影像](../../cases/80287017716ae51b.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [单图驱动的复古电视音乐影像](../../cases/ab19b7c04d32151f.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
-| [卡农的手绘程序化音乐影像](../../cases/ba1d06a19c6c9e2b.md) | 音乐与歌词 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

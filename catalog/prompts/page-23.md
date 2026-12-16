@@ -4,6 +4,24 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Glass Serum Unbox](../../prompts/9e48b2db21541e7c.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
+| [Glow-Up Transformation Whip](../../prompts/a6285f02a92dc19e.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
+| [Green-Screen Spec Reveal](../../prompts/6caa047f37b5f58a.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
+| [Gymnast Balance Beam Routine Video](../../prompts/c89ac4dd3752e7a6.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Halloween Gothic Fashion Video](../../prompts/03534fdc221764b4.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Heart-Shaped Candy Floor Renovation](../../prompts/a3752bc9c0cccf1d.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Helicopter Trampoline Jump Video Prompt](../../prompts/c46728d2134fcb9b.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [High-Fashion Football Shoe Ad Video Prompt](../../prompts/5069d728e7350088.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Honey Drizzle On Toast](../../prompts/8a83031c80f9e964.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
+| [Hydraulic Press Egg Crush](../../prompts/ee95bf9017c186b7.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [IGNITE Energy Drink Commercial Script](../../prompts/1bbefcbebfa16256.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Ice Monster Attack in Ski Lodge](../../prompts/772223798257635c.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Injured Dancer Studio Moment](../../prompts/ab2066cda2041b5d.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Ink Wash Style Wuxia Video Prompt](../../prompts/c8a2a2f115b7575e.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Jelly Bean Candy Terrazzo Floor](../../prompts/f5fe40f12c8cb09f.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [K-Pop Micro MV Subway Window Reflection](../../prompts/5d6fbd8f0207b5ec.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Keys Floor Renovation Time-lapse](../../prompts/5e4dc54b48628957.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
+| [Kid Animation Cloud Scene](../../prompts/6a9276dc44b29ec9.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Knitted Wool Creature Rainy Rooftop](../../prompts/aaf145b82f627d9d.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Knitting Night Sky Transformation](../../prompts/5c50e3ce876fb51b.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Korean Coastal Village Vlog Prompt](../../prompts/b83d2e06504caa5f.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
@@ -66,23 +84,5 @@
 | [Spider-Man Dad Baby Heartwarming Animation](../../prompts/078215f8bfa2751f.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Sunrise Pour-Over Ritual](../../prompts/25b333a7f3a2f755.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
 | [Superhuman Subway Fight Scene](../../prompts/af7eb795aeb2ebf1.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Supernatural Basketball Gym Action Scene](../../prompts/b63f88f1a5e4b2a8.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Surreal Blue Window Art Video](../../prompts/43a829a86ec63f72.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Tactical Woman Crowd Fight Video](../../prompts/eadf22e759693790.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Thermal Data Overlay: Smart Mug](../../prompts/c426fcd56a85222c.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [This Or That Sneaker Split](../../prompts/ea7b374c2359a553.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Tiny Runner Miniature Adventure](../../prompts/da4285a5baf3749a.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Tired Korean Office Woman Day](../../prompts/355e3b56146f27d0.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Tokyo Night City Lifestyle Video](../../prompts/ffad7c62fe5ce0a5.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Tokyo Night Travel Vlog Video Prompt](../../prompts/534525035235628b.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Try-On Eyewear Street Spin](../../prompts/b7e7274fc69cc658.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Turtle Shell Epoxy Floor Renovation Video](../../prompts/7ab13384bda9c039.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Urban Street Skating Speed](../../prompts/1766f46485d4966d.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Variable Speed Push-in Cinematic Prompt](../../prompts/4de5ba6f372f1fe1.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Watch Drawer Slide](../../prompts/8ec5882c05903015.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [White Robe Swordsman Dragon Battle Scene](../../prompts/8d4e69395669c0fe.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [X-Ray Energy Return: Running Midsole](../../prompts/2dfe9370879223c8.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Xianxia Comedy Video Prompt for Seedance 2.0](../../prompts/e345240a5afaf28b.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Zoo Lion Attack Cinematic Video](../../prompts/a42bdc889a2b8d00.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

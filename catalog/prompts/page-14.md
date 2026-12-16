@@ -4,6 +4,19 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [No. 118: Game Asset - Manga Desktop Diorama Model Kit](../../prompts/060ee2b98a81cedc.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 119: E-commerce Main Image - Rhode Lip Treatment Comparison Ad](../../prompts/486cce7e89490b78.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 119: Game Asset - Ethereal Floral Portrait](../../prompts/2b42f7ef3e1ce86f.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 11: Profile / Avatar - Purple Blouse and Black Shorts Outfit Prompt](../../prompts/95bf65b4e9f785d4.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 11: Profile / Avatar - Studio portrait identity preservation](../../prompts/8fa09b0914e3ed11.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 120: E-commerce Main Image - Realistic Room Promotion Render from Sketch](../../prompts/b604828909fdef24.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 120: Game Asset - Punk Style Split-Dye Anime Woman](../../prompts/cda12c682082a617.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 12: Profile / Avatar - Escalator Dreaming Bride in Osaka Station](../../prompts/6b9e83278da05a9c.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 12: Profile / Avatar - Retro Japanese Swimsuit Portrait](../../prompts/9e0f137b3b116744.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 13: Profile / Avatar - Halloween Spiderweb Lace Dress Prompt](../../prompts/b64f507912be4585.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 13: Profile / Avatar - Identity-Preserving Satin Dress Portrait](../../prompts/0b018065f7c01845.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 14: Profile / Avatar - Japanese Magazine Style Portrait with Foggy Purple Grey Tone](../../prompts/11389cdd80fd7af2.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 14: Profile / Avatar - Photorealistic Sunset Portrait with Reference Face](../../prompts/6728747c3c3200bb.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 | [No. 15: Profile / Avatar - Overhead Shot of Person Sleeping on Sofa](../../prompts/07483c8b800cba4f.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
 | [No. 15: Profile / Avatar - Realistic Portrait of South Asian Man at Twilight](../../prompts/2843467f96936231.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 | [No. 16: Profile / Avatar - Japanese Woman Model Comparison Prompt](../../prompts/56946fc516d3d407.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
@@ -71,18 +84,5 @@
 | [No. 41: Infographic / Edu Visual - European Hamster Wildlife Photography](../../prompts/2e78fe1932973bc5.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 | [No. 41: Infographic / Edu Visual - Haiku About Neglected Wine Cellar](../../prompts/bd23316c41e785f5.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
 | [No. 42: Infographic / Edu Visual - Chainsaw Man Makima Character Design Sheet](../../prompts/8e16abd7db77dbfd.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 42: Infographic / Edu Visual - Realistic Dodo Bird Illustration](../../prompts/ade28192a901cb2a.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 43: Infographic / Edu Visual - Point Nemo Infographic](../../prompts/52096bd242d8b2de.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 43: YouTube Thumbnail - 90s Action Heroine Noir Prompt](../../prompts/5c8e7e300317549f.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 44: Infographic / Edu Visual - Thermal Imaging Photo of Person](../../prompts/3f49b8589797400c.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 44: YouTube Thumbnail - Sci-Fi Movie Still with Reference Images](../../prompts/391489c2bd08187c.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 45: Infographic / Edu Visual - Tsing Hua Arts Festival Poster Design](../../prompts/cc94c5ce54bcc233.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 45: YouTube Thumbnail - Antarctic Expedition Historical Realism Comparison](../../prompts/b0bd1e34b4e46c71.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 46: Infographic / Edu Visual - Japanese Game Dev Banner](../../prompts/f2f906e344006304.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 46: YouTube Thumbnail - Hooded Assassin on Temple Rooftop Fantasy Art](../../prompts/bede8b2580f02a33.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 47: Infographic / Edu Visual - Cute Focus Desk Flat Lay and Kawaii Illustration](../../prompts/4c6ead7956418f58.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 47: YouTube Thumbnail - YouTube Thumbnail Design Prompt with Text Overlay](../../prompts/1489a072906ec234.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 48: Infographic / Edu Visual - Manga Infographic: AI Prompt Engineering](../../prompts/4658d3cf417804bf.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 48: YouTube Thumbnail - Steam Locomotive Collapsing Bridge Storm](../../prompts/b8d337329bfa4df4.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

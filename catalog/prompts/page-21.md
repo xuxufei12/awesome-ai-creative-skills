@@ -4,6 +4,23 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [explainer · @LinearUncle · 971663](../../prompts/b292b91e4a7841cf.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @Miguel07Code · 091611](../../prompts/6dfb43090e9b4cc2.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @NathanWilbanks_ · 981110](../../prompts/9403d9dae6d74686.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @ParkerRex · 701462](../../prompts/6e252381a097dee8.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @Rakhsh_Tech · 544921](../../prompts/4ea25de241ddc215.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @RetropunkAI · 277590](../../prompts/1157ece32eb9f095.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @StefanoStraus · 971191](../../prompts/03be21dd4417b75e.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @StephanFerraro · 224281](../../prompts/9579b9d1a4db7355.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @TimGuignard · 623571](../../prompts/398143da388dad4e.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @TomAndrieu96707 · 875264](../../prompts/e2276514f3c82d57.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @Voxyz_ai · 345550](../../prompts/c41bc19a18d001f9.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @_Tony_TT_ · 872147](../../prompts/0fc9d84bcf60efbc.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @_nikolajankovic · 616097](../../prompts/36af1b0ac7b8dfdf.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @aichrislee · 378670](../../prompts/2b92f542a3a9ed3a.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @aichrislee · 408244](../../prompts/fed636750e5417d7.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @ajith_io · 562538](../../prompts/8128210eb2553ee1.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
+| [explainer · @arthurkatcher · 604161](../../prompts/80de6b4070898308.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @cboyack · 407181](../../prompts/7311b2f0450b4870.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @charlesmendez · 476517](../../prompts/2fe54282da0437d0.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @chudry223 · 081860](../../prompts/0328f108d87c0d36.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
@@ -42,6 +59,7 @@
 | [忒修斯之船科普(Claude CLI 接 DeepSeek)](../../prompts/8589e6f3b13f496e.md) | 教学科普与手绘 | PDF / community |
 | [把墨菲定律拍成侦探调查 · 作者调用示例](../../prompts/8c57dfe4194b192a.md) | 教学科普与手绘 | aliangSSS/aliang-knowledge-video |
 | [生日悖论：让概率动起来 · 作者调用示例](../../prompts/ccfdcafb4ccf0fc8.md) | 教学科普与手绘 | gui-lin/vibe-knowledge-studio |
+| [用地球仪讲地理 / Geography in vertical video](../../prompts/5ae160c078cfaca7.md) | 教学科普与手绘 | ABelcaid/GeoMotion |
 | [落珠如何堆出运气的形状 · 作者调用示例](../../prompts/063755b72b3e8036.md) | 教学科普与手绘 | YT-smart/vibe-knowledge-video |
 | [让 Opus 先上网研究做法、再做一部教学动画](../../prompts/e453242d1957eaef.md) | 教学科普与手绘 | PDF / community |
 | [遇到第几个人该停下 · 作者调用示例](../../prompts/395af3946afe1012.md) | 教学科普与手绘 | worlds3/vibe-knowledge |
@@ -66,23 +84,5 @@
 | [导数概念的 Manim 动画课](../../prompts/54d42ad0609c34ff.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [把印尼历史排成动态图形](../../prompts/76e56af6d6740d0e.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [期权公式与跑酷并屏讲解](../../prompts/55b345c26397143b.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [甘特图关键路径讲解](../../prompts/1528eafcf6d0c904.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [用镜头实验室解释对焦](../../prompts/b9a92df4d19fe0b5.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [线稿风经济学讲解](../../prompts/930b86fdb22866dc.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [走进强子对撞机的质子碰撞](../../prompts/1b4c2839647842fc.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [通行密钥入门动画长片](../../prompts/2bd2e034c734d02e.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [面向零基础的 Git 视频](../../prompts/4ec7876aa4ebe646.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [鸡尾酒制作过程动效](../../prompts/d1a0ae05981c026f.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [90 秒动效与原创钢琴](../../prompts/782a308d6fb7204e.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [九十年代风格视听演示](../../prompts/0bd39c272b4d552d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [十五秒动态设计演示](../../prompts/85dd6a5fd9609aa0.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [单页文件生成的视觉演示](../../prompts/67216d1ad7c8e44d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [同一动效任务的无品牌与品牌版](../../prompts/157c48ef3c6df46a.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [同一角色的多风格展示](../../prompts/5d90be151ad2a5d0.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [开发对话过程的三维回顾片](../../prompts/ebca71500b32ea97.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [把“成为自己”的感觉画成短片](../../prompts/f59667599d2ea44d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [模型想象中的短视频信息流](../../prompts/d01bc784981e5e95.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [物理之美一镜到底动效](../../prompts/2e557be62e69a579.md) | 短动效 | guanmo-ai/awesome-ai-motion |
-| [让海报冲破自己的边框](../../prompts/be2a5be0f8e86c5d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

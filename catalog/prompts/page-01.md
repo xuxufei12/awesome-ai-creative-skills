@@ -24,6 +24,12 @@
 | [韶山8机车与可驾驶环形铁路](../../prompts/126185407e4f4dec.md) | 3D 与交互 | guanmo-ai/awesome-ai-motion |
 | [龙纹帆船的程序化场景](../../prompts/2b942d0f016c6055.md) | 3D 与交互 | guanmo-ai/awesome-ai-motion |
 | [3D 过山车视频(DSH 自己调用 Blender)](../../prompts/c02bf60436ba7c55.md) | Blender 与三维建模 | PDF / community |
+| [单图重建铁塔对比 / One photo, two tower models](../../prompts/79a68e558ab7bb8a.md) | Blender 与三维建模 | flowith-ai/awesome-gpt-6.3-astra |
+| [山河初照 / Mineral peaks at dawn](../../prompts/71cfd3eb05390df1.md) | Blender 与三维建模 | violet-go/mineral-peaks |
+| [把照片还原为 Blender 场景 / Photo to Blender code](../../prompts/a1a4e69b5d84cbb0.md) | Blender 与三维建模 | chingswy/unrender |
+| [角色设定图与三维对稿 / Check a 3D character against its sheet](../../prompts/ac30c2009414b1d7.md) | Blender 与三维建模 | JasChiang/vrm-portrait-fit |
+| [镜头试渲清单 / Blender preview checklist](../../prompts/d019d00f2d2e4dbf.md) | Blender 与三维建模 | 0xMulight/gpt63-blender-render-rules |
+| [雨后的爱丁堡老城 / Edinburgh after the rain](../../prompts/52895c9e0436ec63.md) | Blender 与三维建模 | w1379/Edinburgh-Through-the-Lens |
 | [在网页里研究涡扇发动机 · 作者调用示例](../../prompts/070acc6028405b8a.md) | HTML 互动与可玩解释 | AirsupHQ/machine-skill |
 | [坐车逛懂互联网 · 作者调用示例](../../prompts/6de8e1dd2ad8a327.md) | HTML 互动与可玩解释 | aruneshvv/edu-by-llm |
 | [把文档变成可以摆弄的网页 · 作者调用示例](../../prompts/3b83bdad50289b68.md) | HTML 互动与可玩解释 | twidtwid/render-as-html |
@@ -78,11 +84,5 @@
 | [Barber Shop Recruitment Motion Graphics Video](../../prompts/76186f239ed9b967.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [Beat-Synced Music](../../prompts/d4cf31eadacc194f.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [Brain Death Animation Prompt for Opus 5.5](../../prompts/824d6f70c935fc54.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Brand Film Prompt Structure](../../prompts/acde75b4bd307566.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Business Promo](../../prompts/59f26f35ab188f0d.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Canvas Video with Web Audio Synthesis](../../prompts/c14f4603689a0050.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Cheese Camera Concept Animation](../../prompts/8e8f051fc000171e.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Cinematic 3D rocket launch](../../prompts/e547c1ece3b31da4.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Claude Code Multi-Agent Setup](../../prompts/a4fcacf9011c09a5.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

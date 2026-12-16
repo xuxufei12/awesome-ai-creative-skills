@@ -4,6 +4,24 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [甘特图关键路径讲解](../../prompts/1528eafcf6d0c904.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [用镜头实验室解释对焦](../../prompts/b9a92df4d19fe0b5.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [线稿风经济学讲解](../../prompts/930b86fdb22866dc.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [走进强子对撞机的质子碰撞](../../prompts/1b4c2839647842fc.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [通行密钥入门动画长片](../../prompts/2bd2e034c734d02e.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [面向零基础的 Git 视频](../../prompts/4ec7876aa4ebe646.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [鸡尾酒制作过程动效](../../prompts/d1a0ae05981c026f.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
+| [90 秒动效与原创钢琴](../../prompts/782a308d6fb7204e.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [九十年代风格视听演示](../../prompts/0bd39c272b4d552d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [十五秒动态设计演示](../../prompts/85dd6a5fd9609aa0.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [单页文件生成的视觉演示](../../prompts/67216d1ad7c8e44d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [同一动效任务的无品牌与品牌版](../../prompts/157c48ef3c6df46a.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [同一角色的多风格展示](../../prompts/5d90be151ad2a5d0.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [开发对话过程的三维回顾片](../../prompts/ebca71500b32ea97.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [把“成为自己”的感觉画成短片](../../prompts/f59667599d2ea44d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [模型想象中的短视频信息流](../../prompts/d01bc784981e5e95.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [物理之美一镜到底动效](../../prompts/2e557be62e69a579.md) | 短动效 | guanmo-ai/awesome-ai-motion |
+| [让海报冲破自己的边框](../../prompts/be2a5be0f8e86c5d.md) | 短动效 | guanmo-ai/awesome-ai-motion |
 | [九宫格角色动图 · 作者调用示例](../../prompts/c759c962c62f860b.md) | 表情包与动态贴纸 | daaihq/da-motion-sticker-skill |
 | [科研打工人表情包 / Research-life sticker pack](../../prompts/7de58ac0e96150dd.md) | 表情包与动态贴纸 | lisamsung/agent-meme-forge |
 | [3pm Crash, Lit Desk](../../prompts/905ec5cdedc717a5.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
@@ -66,23 +84,5 @@
 | [Futuristic Neon Highway Racing Stunt](../../prompts/d6fa7bedc202011b.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 | [Gadget Foam Cradle](../../prompts/7447377baa355f41.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
 | [Giant Cat Bathing Scene](../../prompts/afb21fc2c33d5318.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Glass Serum Unbox](../../prompts/9e48b2db21541e7c.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Glow-Up Transformation Whip](../../prompts/a6285f02a92dc19e.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Green-Screen Spec Reveal](../../prompts/6caa047f37b5f58a.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Gymnast Balance Beam Routine Video](../../prompts/c89ac4dd3752e7a6.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Halloween Gothic Fashion Video](../../prompts/03534fdc221764b4.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Heart-Shaped Candy Floor Renovation](../../prompts/a3752bc9c0cccf1d.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Helicopter Trampoline Jump Video Prompt](../../prompts/c46728d2134fcb9b.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [High-Fashion Football Shoe Ad Video Prompt](../../prompts/5069d728e7350088.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Honey Drizzle On Toast](../../prompts/8a83031c80f9e964.md) | 视频 | LichAmnesia/awesome-ad-video-prompts |
-| [Hydraulic Press Egg Crush](../../prompts/ee95bf9017c186b7.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [IGNITE Energy Drink Commercial Script](../../prompts/1bbefcbebfa16256.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Ice Monster Attack in Ski Lodge](../../prompts/772223798257635c.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Injured Dancer Studio Moment](../../prompts/ab2066cda2041b5d.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Ink Wash Style Wuxia Video Prompt](../../prompts/c8a2a2f115b7575e.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Jelly Bean Candy Terrazzo Floor](../../prompts/f5fe40f12c8cb09f.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [K-Pop Micro MV Subway Window Reflection](../../prompts/5d6fbd8f0207b5ec.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Keys Floor Renovation Time-lapse](../../prompts/5e4dc54b48628957.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
-| [Kid Animation Cloud Scene](../../prompts/6a9276dc44b29ec9.md) | 视频 | YouMind-OpenLab/awesome-seedance-2-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

@@ -4,6 +4,12 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [motion · @signalz_jp · 918002](../../prompts/26af177a09fe988a.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [motion · @slvDev · 975986](../../prompts/6f9b8d5fe4696e5f.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [motion · @songkeys · 384673](../../prompts/7929dda7c0d3ff98.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [motion · @souravbhar871 · 477361](../../prompts/379c1a93cd94a01b.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [motion · @stewchan2 · 369810](../../prompts/c906371e28978ab8.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [motion · @sudo_kiran · 696074](../../prompts/bae63e97d5ae60a3.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [motion · @supremebeme · 306746](../../prompts/d56d6155b4491e5d.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [motion · @tankazunori0914 · 156748](../../prompts/b626d7109099f655.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [motion · @techhalla · 498547](../../prompts/037b245316ca1297.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
@@ -39,6 +45,7 @@
 | [prompts/19-paperclip.md](../../prompts/af3f7484293e6500.md) | SVG 与动态图形 | Vincentwei1021/mg-styles-15 |
 | [prompts/20-pixel.md](../../prompts/343bac47e22ed722.md) | SVG 与动态图形 | Vincentwei1021/mg-styles-15 |
 | [prompts/22-hud.md](../../prompts/e1ee1026cb8b7be4.md) | SVG 与动态图形 | Vincentwei1021/mg-styles-15 |
+| [数字滚动与章节转场 / Counters and chapter transitions](../../prompts/cbaef4c2d4aa4442.md) | SVG 与动态图形 | OrenFang/orencut |
 | ["The Last Piano" Animated Short](../../prompts/d9b4c68734c0c2ff.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
 | [15 Styles of Code-Generated Videos for Claude Opus 5.5](../../prompts/8b65cf9779f1d6ee.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
 | [3D Logo Intro Animation Studio](../../prompts/7daf5a38508e9c6c.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
@@ -77,12 +84,5 @@
 | [3d · @builtbysketch · 114092](../../prompts/dc7e45a671aa82c0.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
 | [3d · @eigeorguy · 813651](../../prompts/759abdc8696380ea.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
 | [3d · @gmgmgm1545 · 245507](../../prompts/6c935d8547daab48.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
-| [3d · @goofyninjaaa · 315331](../../prompts/b4c1961336a5531a.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
-| [3d · @ishuagra02 · 678129](../../prompts/cea31c121a39ec61.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
-| [3d · @jarvis11x · 544635](../../prompts/191903f9dfdb3c2a.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
-| [3d · @ksmialowski · 473410](../../prompts/79f475e1dd0a2a45.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
-| [3d · @kum1ta · 740521](../../prompts/7d021cc844753d88.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
-| [3d · @lribes4 · 742305](../../prompts/562336d37b6e3e88.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
-| [3d · @mdaman010 · 111079](../../prompts/f82dfb3be718b7aa.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

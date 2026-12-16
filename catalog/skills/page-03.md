@@ -4,6 +4,24 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [threejs-choose-skills](../../skills/4d5e01a16f8b1483.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
+| [threejs-compatibility-fallbacks](../../skills/12180eba12ab737d.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
+| [threejs-core](../../skills/b537768f6de51577.md) | Three.js 与 WebGPU | alton47/threejs-skills |
+| [threejs-debug-profiler](../../skills/1cf28e596eec23a8.md) | Three.js 与 WebGPU | majidmanzarpour/threejs-game-skills |
+| [threejs-debugging](../../skills/383d50810698ba85.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
+| [threejs-dynamic-surface-effects](../../skills/ad4f1dfafe89a209.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
+| [threejs-exposure-color-grading](../../skills/bb423b8a6b3a5a8f.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
+| [threejs-game-director](../../skills/1c7a19cc1af9208b.md) | Three.js 与 WebGPU | majidmanzarpour/threejs-game-skills |
+| [threejs-game-ui-designer](../../skills/f68b6a0ad4347ed3.md) | Three.js 与 WebGPU | majidmanzarpour/threejs-game-skills |
+| [threejs-gameplay-systems](../../skills/4d3501c0356673ca.md) | Three.js 与 WebGPU | majidmanzarpour/threejs-game-skills |
+| [threejs-geometry](../../skills/67c36d06fe7361b0.md) | Three.js 与 WebGPU | alton47/threejs-skills |
+| [threejs-image-generator](../../skills/3abbf9e964133d11.md) | Three.js 与 WebGPU | majidmanzarpour/threejs-game-skills |
+| [threejs-image-pipeline](../../skills/0e96a4cd3f7c6fed.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
+| [threejs-lighting](../../skills/c94b90a8823cec9e.md) | Three.js 与 WebGPU | alton47/threejs-skills |
+| [threejs-loaders](../../skills/537b8e0bd718bf47.md) | Three.js 与 WebGPU | alton47/threejs-skills |
+| [threejs-materials](../../skills/b132c6e4bd678eff.md) | Three.js 与 WebGPU | alton47/threejs-skills |
+| [threejs-object-sculptor](../../skills/b6cf235a49be40f6.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
+| [threejs-particles-trails-and-effects](../../skills/c8c7d3b34203fe98.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
 | [threejs-performance](../../skills/9ec37cbf2a237f75.md) | Three.js 与 WebGPU | alton47/threejs-skills |
 | [threejs-physics](../../skills/2c1125e9b5e8fcb9.md) | Three.js 与 WebGPU | alton47/threejs-skills |
 | [threejs-postprocessing](../../skills/46a7eebee8e00409.md) | Three.js 与 WebGPU | alton47/threejs-skills |
@@ -27,6 +45,7 @@
 | [threejs-volumetric-clouds](../../skills/c3f4c66d7d863921.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
 | [threejs-water-optics](../../skills/a057e97e34d98793.md) | Three.js 与 WebGPU | linegel/threejs-complete-set-of-skill |
 | [threejs-xr](../../skills/30200497f2644b43.md) | Three.js 与 WebGPU | alton47/threejs-skills |
+| [web-cinema](../../skills/c96160e9abe45eeb.md) | Three.js 与 WebGPU | Tes-90/Cinematic-3D-Skill |
 | [code-doc-film](../../skills/76ed75df7a482a82.md) | 人物传记与历史叙事 | bangbuilds/code-doc-film |
 | [code-poem-film](../../skills/a493671b951221d4.md) | 人物传记与历史叙事 | bangbuilds/code-poem-film |
 | [create-chinese-ink-video](../../skills/22da64673847e4ed.md) | 人物传记与历史叙事 | Nailcore/create-chinese-ink-video |
@@ -59,30 +78,11 @@
 | [youtube-clipper](../../skills/1039e3c3ac3028ec.md) | 剪辑字幕与数字人 | op7418/Youtube-clipper-skill |
 | [acestep-simplemv](../../skills/797c751f14200b8c.md) | 叙事动画与音乐视频 | ace-step/ACE-Step-1.5 |
 | [ai-mv-production](../../skills/a7b56e15a1e6a744.md) | 叙事动画与音乐视频 | motoy3d/ai-mv-production-skill |
+| [better-muse-vid-gen](../../skills/3d81f0a69eeccc5e.md) | 叙事动画与音乐视频 | realyoking/Better-Muse-Video-Generate-Skill |
 | [bizmuse-music-video](../../skills/df208a4acd0b06d8.md) | 叙事动画与音乐视频 | BizMuse-AI/skills |
+| [cartoon-shorts-kit](../../skills/fd988f54d294abbf.md) | 叙事动画与音乐视频 | WinkLore/cartoon-shorts-kit |
 | [claude-video-studio](../../skills/b2f4efc0762914a3.md) | 叙事动画与音乐视频 | a252937166/claude-video-studio |
 | [code-video](../../skills/ada871324c09636a.md) | 叙事动画与音乐视频 | Kreycin/ton-sea |
 | [hand-drawn](../../skills/bbe4f9af2b819fd4.md) | 叙事动画与音乐视频 | threerocks/hand-drawn-styles |
-| [lyric-led-pixel-mv](../../skills/e6ce3d3909bcbee5.md) | 叙事动画与音乐视频 | qspang/music-mv |
-| [lyric-led-sticker-mv](../../skills/9731d34b34a93fcb.md) | 叙事动画与音乐视频 | qspang/music-mv |
-| [motion-graphics-music-video](../../skills/b29b9ca9eb7b9a8c.md) | 叙事动画与音乐视频 | makevoid/motion-graphics-music-video-skill |
-| [music-video](../../skills/67d3920cd9619c40.md) | 叙事动画与音乐视频 | sagearbor/claude-music-video-skill |
-| [music-video](../../skills/57f5133533ecd5b6.md) | 叙事动画与音乐视频 | Boom-Vitt/bbn-video-studio |
-| [music-video](../../skills/11d900566d671f33.md) | 叙事动画与音乐视频 | obie/slopcore |
-| [music-video-reimagined](../../skills/5e8069257511d6c5.md) | 叙事动画与音乐视频 | am-will/music-video-reimagined |
-| [mv-director (skill.md / Claude command)](../../skills/18d10ee9c9731e94.md) | 叙事动画与音乐视频 | guigulaoshi/music-video-director-skill |
-| [pixel-mv-director](../../skills/f196c973226362fb.md) | 叙事动画与音乐视频 | Zhxsnd/pixel-mv-director |
-| [pixel-song-mv](../../skills/3f7a5b0627d64090.md) | 叙事动画与音乐视频 | leeween/pixel-song-mv |
-| [varg-music-video](../../skills/ce8eff3618f2e056.md) | 叙事动画与音乐视频 | vargHQ/skills |
-| [algorithmic-art](../../skills/3bc4092c09804853.md) | 合集与创作案例 | anthropics/skills |
-| [canvas-design](../../skills/a1f288079624402f.md) | 合集与创作案例 | anthropics/skills |
-| [dsh-topic-curator](../../skills/6fd918f22685502a.md) | 合集与创作案例 | cccakeee/awesome-dsh-plugins |
-| [frontend-design](../../skills/d91970639e9f5c37.md) | 合集与创作案例 | anthropics/skills |
-| [imagegen](../../skills/826d05b806d51fa8.md) | 合集与创作案例 | openai/skills |
-| [lemo-opuscar](../../skills/2c226ea9fca29dce.md) | 合集与创作案例 | lemomo-ai/lemo-opuscar |
-| [lemo-opuscar](../../skills/28a62250bbac6221.md) | 合集与创作案例 | lemomo-ai/lemo-opuscar |
-| [slack-gif-creator](../../skills/2efca615ce55a3ed.md) | 合集与创作案例 | anthropics/skills |
-| [speech](../../skills/d6120efc03ea0e80.md) | 合集与创作案例 | openai/skills |
-| [theme-factory](../../skills/c35893e221e28895.md) | 合集与创作案例 | anthropics/skills |
 
-[Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md)
+[Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md)

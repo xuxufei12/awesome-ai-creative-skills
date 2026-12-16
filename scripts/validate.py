@@ -1,4 +1,5 @@
 """Validate catalogue references, generated files, unique IDs and publication hygiene."""
+import functools
 import collections, datetime, json, pathlib, re, sys, urllib.parse
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8'))
@@ -14,18 +15,24 @@ for c in d['cases']:
  if c.get('prompt_id') and c['prompt_id'] not in promptids:errors.append('Dangling prompt ID: '+c['id'])
 for p in d['prompts']:
  if not p['text'].strip():errors.append('Empty prompt: '+p['id'])
+@functools.lru_cache(maxsize=None)
+def link_status(path):
+ p=path.resolve()
+ if not p.is_relative_to(ROOT):return 'Escaping link'
+ if not p.exists():return 'Broken link'
+ return None
+
 for f in ROOT.rglob('*.md'):
  # Quoted prompts and Skills may contain arbitrary source links; validate catalogue navigation only.
  body=f.read_text(encoding='utf-8');body=re.sub(r'(?ms)^(`{3,}|~{3,})[^\n]*\n.*?^\1\s*$','',body)
- urls=re.findall(r'\]\(([^\s)]+)\)',body)+re.findall(r'\bhref="([^"]+)"',body)
+ urls=re.findall(r'\]\(([^\s)]+)\)',body)+re.findall(r'\b(?:href|src)="([^"]+)"',body)
  for u in urls:
   if re.match(r'^(?:https?://|mailto:|#)',u):continue
   target=urllib.parse.unquote(u.split('#')[0].split('?')[0])
   if not target:continue
   checked_links+=1
-  p=(f.parent/target).resolve()
-  if not p.is_relative_to(ROOT):errors.append('Escaping link: '+str(f.relative_to(ROOT))+' -> '+u)
-  elif not p.exists():errors.append('Broken link: '+str(f.relative_to(ROOT))+' -> '+u)
+  status=link_status(f.parent/target)
+  if status:errors.append(status+': '+str(f.relative_to(ROOT))+' -> '+u)
 for f in ROOT.rglob('*'):
  if not f.is_file() or '.git' in f.parts:continue
  if f.stat().st_size>90_000_000:errors.append('Oversized file: '+str(f.relative_to(ROOT)))

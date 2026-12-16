@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "xuxufei12/awesome-ai-creative-skills",
-  "snapshot_date": "2026-11-18",
+  "snapshot_date": "2026-12-16",
   "projects": [
     {
       "repo": "0x68616F4C/auto-popsci",
@@ -30971,6 +30971,2304 @@
       "collection_kind": "E",
       "example_entry": "https://github.com/Zhxsnd/pixel-mv-director/blob/854b94537daae7edeff7b2ea6fd38bd794107408/examples/script.example.json",
       "example_label": "Storyboard template / 分镜模板"
+    },
+    {
+      "id": "w1379--edinburgh-through-the-lens",
+      "repo": "w1379/Edinburgh-Through-the-Lens",
+      "title": "雨后的爱丁堡老城 / Edinburgh after the rain",
+      "url": "https://github.com/w1379/Edinburgh-Through-the-Lens",
+      "summary": "用桥头的一张照片确定镜位，再沿街补齐屋顶、招牌和台阶。十四段运镜始终在同一座街区内完成。 A reference view anchors one connected street set for fourteen camera moves.",
+      "category": "Blender 与三维建模",
+      "type": "Creative project / 作品工程",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender · Python · 街道与高程数据 / street and elevation data",
+      "limits": "先看 44 秒短片，再对照桥头机位脚本。 / Compare the 44-second film with the bridge camera script.",
+      "license": "MIT code and text · CC BY 4.0 original artwork and film · See THIRD_PARTY.md",
+      "archived": false,
+      "stars": 193,
+      "commit": "1bc516634d71f6487d7174be3d831fadf5babc07",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "w1379/Edinburgh-Through-the-Lens"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/w1379/Edinburgh-Through-the-Lens/blob/1bc516634d71f6487d7174be3d831fadf5babc07/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "src/bridge_cams.py",
+          "url": "https://github.com/w1379/Edinburgh-Through-the-Lens/blob/1bc516634d71f6487d7174be3d831fadf5babc07/src/bridge_cams.py",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/w1379/Edinburgh-Through-the-Lens/blob/1bc516634d71f6487d7174be3d831fadf5babc07/LICENSE",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "Pinned file / 固定版本",
+          "url": "https://github.com/w1379/Edinburgh-Through-the-Lens/blob/1bc516634d71f6487d7174be3d831fadf5babc07/THIRD_PARTY.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "Edinburgh Through the Lens · w1379 · original images / 原图 · CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/1bc516634d71f6487d7174be3d831fadf5babc07/docs/gallery/14-princes-street.webp",
+          "label": "雨后的爱丁堡老城 / Edinburgh after the rain · 14-princes-street.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/1bc516634d71f6487d7174be3d831fadf5babc07/docs/gallery/01-waverley-bridge.webp",
+          "label": "雨后的爱丁堡老城 / Edinburgh after the rain · 01-waverley-bridge.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://github.com/w1379/Edinburgh-Through-the-Lens/releases/download/v1.0.0/The.Flowers.of.Edinburgh.mp4",
+          "label": "Edinburgh after the rain · MP4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://w1379.com/works/edinburgh/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-12-12T10:04:47Z",
+      "upstream_pushed_at": "2026-12-15T16:06:58Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "A",
+      "example_entry": "https://github.com/w1379/Edinburgh-Through-the-Lens/blob/1bc516634d71f6487d7174be3d831fadf5babc07/src/bridge_cams.py",
+      "example_label": "src/bridge_cams.py",
+      "scene_source": "https://github.com/w1379/Edinburgh-Through-the-Lens/blob/1bc516634d71f6487d7174be3d831fadf5babc07/src/bridge_cams.py",
+      "experience_url": "https://w1379.com/works/edinburgh/",
+      "experience_type": "video"
+    },
+    {
+      "id": "violet-go--mineral-peaks",
+      "repo": "violet-go/mineral-peaks",
+      "title": "山河初照 / Mineral peaks at dawn",
+      "url": "https://github.com/violet-go/mineral-peaks",
+      "summary": "水中的倒影先于山峰出现。沿河穿过晨雾，再看作者如何用着色器表现石青和石绿的颗粒。 A reflection introduces the mountains. Follow the river through mist and inspect the mineral pigment shaders.",
+      "category": "Blender 与三维建模",
+      "type": "Creative project / 作品工程",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Blender",
+        "Metal"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender · macOS · Metal",
+      "limits": "先读分幕提示词与关键帧。完整流体模拟需要大量磁盘空间。 / Review the frames first. The full fluid simulation needs substantial storage.",
+      "license": "Unspecified / 未注明",
+      "archived": false,
+      "stars": 7,
+      "commit": "16ae770f5f27cd34ebc7c547f7cee7792171552c",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "violet-go/mineral-peaks"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/violet-go/mineral-peaks/blob/16ae770f5f27cd34ebc7c547f7cee7792171552c/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "shanhe-flight/film/flight.metal",
+          "url": "https://github.com/violet-go/mineral-peaks/blob/16ae770f5f27cd34ebc7c547f7cee7792171552c/shanhe-flight/film/flight.metal",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/panorama.jpg",
+          "label": "山河初照 / Mineral peaks at dawn · panorama.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/mist.jpg",
+          "label": "山河初照 / Mineral peaks at dawn · mist.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/inside-bank.jpg",
+          "label": "山河初照 / Mineral peaks at dawn · inside-bank.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-12T13:59:11Z",
+      "upstream_pushed_at": "2026-12-14T16:07:12Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "A",
+      "example_entry": "https://github.com/violet-go/mineral-peaks/blob/16ae770f5f27cd34ebc7c547f7cee7792171552c/shanhe-flight/film/flight.metal",
+      "example_label": "shanhe-flight/film/flight.metal",
+      "scene_source": "https://github.com/violet-go/mineral-peaks/blob/16ae770f5f27cd34ebc7c547f7cee7792171552c/shanhe-flight/film/flight.metal"
+    },
+    {
+      "id": "elcronos--perth-synthetic-reality",
+      "repo": "elcronos/perth-synthetic-reality",
+      "title": "飞越珀斯天际线 / Flight over Perth",
+      "url": "https://github.com/elcronos/perth-synthetic-reality",
+      "summary": "用同一条相机轨道拍下日落与夜景。对照码头灯光、水面倒影和建筑轮廓的变化。 Replay a flight at sunset and at night to compare quay lights and reflections.",
+      "category": "视频框架与程序化成片",
+      "type": "Creative project / 作品工程",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "C++",
+        "Metal"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "OpenStreetMap · C++ · Apple Metal",
+      "limits": "原始需求与复现脚本分别保存在两个文件中。 / The original brief and the reproduction steps are in separate files.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 5,
+      "commit": "6ce2c86cae85772dccbfe506d787943fdc86a80c",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "elcronos/perth-synthetic-reality"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/elcronos/perth-synthetic-reality/blob/6ce2c86cae85772dccbfe506d787943fdc86a80c/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "src/perth.metal",
+          "url": "https://github.com/elcronos/perth-synthetic-reality/blob/6ce2c86cae85772dccbfe506d787943fdc86a80c/src/perth.metal",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/elcronos/perth-synthetic-reality/blob/6ce2c86cae85772dccbfe506d787943fdc86a80c/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/elcronos/perth-synthetic-reality/6ce2c86cae85772dccbfe506d787943fdc86a80c/docs/images/quay-sunset.jpg",
+          "label": "飞越珀斯天际线 / Flight over Perth · quay-sunset.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elcronos/perth-synthetic-reality/6ce2c86cae85772dccbfe506d787943fdc86a80c/docs/images/quay-night.jpg",
+          "label": "飞越珀斯天际线 / Flight over Perth · quay-night.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://github.com/elcronos/perth-synthetic-reality/releases/download/v1.0.0/perth-reveal-4k.mp4",
+          "label": "Flight over Perth · MP4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://elcronos.github.io/perth-synthetic-reality/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-12-13T12:20:20Z",
+      "upstream_pushed_at": "2026-12-16T06:22:26Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "A",
+      "example_entry": "https://github.com/elcronos/perth-synthetic-reality/blob/6ce2c86cae85772dccbfe506d787943fdc86a80c/src/perth.metal",
+      "example_label": "src/perth.metal",
+      "scene_source": "https://github.com/elcronos/perth-synthetic-reality/blob/6ce2c86cae85772dccbfe506d787943fdc86a80c/src/perth.metal",
+      "experience_url": "https://elcronos.github.io/perth-synthetic-reality/",
+      "experience_type": "video"
+    },
+    {
+      "id": "ruihong1109-ctrl--dut-modeling",
+      "repo": "ruihong1109-ctrl/DUT-Modeling",
+      "title": "重建大连理工校园 / A campus in Blender",
+      "url": "https://github.com/ruihong1109-ctrl/DUT-Modeling",
+      "summary": "从道路和地势搭出校园，再根据公开照片校正图书馆立面与建筑间距。 Map roads and slopes first, then refine the library façade and campus layout from photos.",
+      "category": "Blender 与三维建模",
+      "type": "Creative project / 作品工程",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender · Python · OpenStreetMap",
+      "limits": "作者的个人重建项目。工程和地图资料分别注明来源。 / An independent reconstruction with separate map credits.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 7,
+      "commit": "907c56e6c73100eacb3752c112abe7cfd9cc1888",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "ruihong1109-ctrl/DUT-Modeling"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/ruihong1109-ctrl/DUT-Modeling/blob/907c56e6c73100eacb3752c112abe7cfd9cc1888/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "src/architecture.py",
+          "url": "https://github.com/ruihong1109-ctrl/DUT-Modeling/blob/907c56e6c73100eacb3752c112abe7cfd9cc1888/src/architecture.py",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/ruihong1109-ctrl/DUT-Modeling/blob/907c56e6c73100eacb3752c112abe7cfd9cc1888/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/ruihong1109-ctrl/DUT-Modeling/907c56e6c73100eacb3752c112abe7cfd9cc1888/docs/images/campus-dusk.jpg",
+          "label": "重建大连理工校园 / A campus in Blender · campus-dusk.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ruihong1109-ctrl/DUT-Modeling/907c56e6c73100eacb3752c112abe7cfd9cc1888/docs/images/bochuan-library.jpg",
+          "label": "重建大连理工校园 / A campus in Blender · bochuan-library.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1xoCUz6E51/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-12-14T08:55:49Z",
+      "upstream_pushed_at": "2026-12-14T12:12:20Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "A",
+      "example_entry": "https://github.com/ruihong1109-ctrl/DUT-Modeling/blob/907c56e6c73100eacb3752c112abe7cfd9cc1888/src/architecture.py",
+      "example_label": "src/architecture.py",
+      "scene_source": "https://github.com/ruihong1109-ctrl/DUT-Modeling/blob/907c56e6c73100eacb3752c112abe7cfd9cc1888/src/architecture.py",
+      "experience_url": "https://www.bilibili.com/video/BV1xoCUz6E51/",
+      "experience_type": "video"
+    },
+    {
+      "id": "starknightt--storm-run",
+      "repo": "StarKnightt/storm-run",
+      "title": "风暴中驶向灯塔 / Through the storm",
+      "url": "https://github.com/StarKnightt/storm-run",
+      "summary": "驾驶小船迎着雷雨驶入港口，查看海面波谱、船体起伏和镜头调度如何配合。 Steer a fishing boat into the harbour and inspect the wave spectrum, hull motion and camera logic.",
+      "category": "Three.js 与 WebGPU",
+      "type": "Creative project / 作品工程",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Three.js"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Node.js · Three.js",
+      "limits": "网页可直接体验，实时效果受显卡性能影响。 / A playable browser scene with GPU-dependent performance.",
+      "license": "Unspecified / 未注明",
+      "archived": false,
+      "stars": 21,
+      "commit": "162601ab8455cb142fb33d2ae0601d6d311b0e8f",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "StarKnightt/storm-run"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/StarKnightt/storm-run/blob/162601ab8455cb142fb33d2ae0601d6d311b0e8f/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "src/sea/ocean-system.js",
+          "url": "https://github.com/StarKnightt/storm-run/blob/162601ab8455cb142fb33d2ae0601d6d311b0e8f/src/sea/ocean-system.js",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/StarKnightt/storm-run/162601ab8455cb142fb33d2ae0601d6d311b0e8f/checks/round-4/hero.jpg",
+          "label": "风暴中驶向灯塔 / Through the storm · hero.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://starknightt.github.io/storm-run/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-12-12T18:09:47Z",
+      "upstream_pushed_at": "2026-12-13T14:06:56Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "A",
+      "example_entry": "https://github.com/StarKnightt/storm-run/blob/162601ab8455cb142fb33d2ae0601d6d311b0e8f/src/sea/ocean-system.js",
+      "example_label": "src/sea/ocean-system.js",
+      "scene_source": "https://github.com/StarKnightt/storm-run/blob/162601ab8455cb142fb33d2ae0601d6d311b0e8f/src/sea/ocean-system.js",
+      "experience_url": "https://starknightt.github.io/storm-run/",
+      "experience_type": "page"
+    },
+    {
+      "id": "nyxera0x--blueprint",
+      "repo": "Nyxera0x/blueprint",
+      "title": "草图里的庭院一块块搭起来 / A courtyard unfolds from a sketch",
+      "url": "https://github.com/Nyxera0x/blueprint",
+      "summary": "把草图转成尺寸，依次装配墙板、木框和榻榻米，让屋子从设计图上立起来。 A sketch becomes a timber courtyard, assembled piece by piece in Blender.",
+      "category": "Blender 与三维建模",
+      "type": "Agent Skill",
+      "hosts": [
+        "Claude Code",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Claude Code · Blender · Python",
+      "limits": "示例工程的外部素材另行获取。 / The example uses a separate asset download.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 515,
+      "commit": "2d3463e42de902bef64157fdfb0dc1d09790b740",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "Nyxera0x/blueprint"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/Nyxera0x/blueprint/blob/2d3463e42de902bef64157fdfb0dc1d09790b740/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "blueprint · SKILL.md",
+          "url": "https://github.com/Nyxera0x/blueprint/blob/2d3463e42de902bef64157fdfb0dc1d09790b740/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "houses/courtyard/film.py",
+          "url": "https://github.com/Nyxera0x/blueprint/blob/2d3463e42de902bef64157fdfb0dc1d09790b740/houses/courtyard/film.py",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/Nyxera0x/blueprint/blob/2d3463e42de902bef64157fdfb0dc1d09790b740/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/Nyxera0x/blueprint/2d3463e42de902bef64157fdfb0dc1d09790b740/docs/hero.gif",
+          "label": "草图里的庭院一块块搭起来 / A courtyard unfolds from a sketch · hero.gif",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-11-24T12:23:48Z",
+      "upstream_pushed_at": "2026-11-24T12:23:57Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "B",
+      "example_entry": "https://github.com/Nyxera0x/blueprint/blob/2d3463e42de902bef64157fdfb0dc1d09790b740/houses/courtyard/film.py",
+      "example_label": "houses/courtyard/film.py",
+      "scene_source": "https://github.com/Nyxera0x/blueprint/blob/2d3463e42de902bef64157fdfb0dc1d09790b740/houses/courtyard/film.py"
+    },
+    {
+      "id": "chingswy--unrender",
+      "repo": "chingswy/unrender",
+      "title": "把照片还原为 Blender 场景 / Photo to Blender code",
+      "url": "https://github.com/chingswy/unrender",
+      "summary": "先匹配照片的机位和焦距，再构建可修改的物件。比较同一镜位下的原图与 Cycles 渲染。 Match a photo’s viewpoint and compare a scripted Cycles render with the original.",
+      "category": "Blender 与三维建模",
+      "type": "Agent Skill",
+      "hosts": [
+        "Codex",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Codex · Blender Cycles · Python",
+      "limits": "卧室示例可单独研究家具几何。 / The bedroom example exposes individual furniture models.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 262,
+      "commit": "0f1eb8f4f62c10314caad7530e7ba924daabaa54",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "chingswy/unrender"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/chingswy/unrender/blob/0f1eb8f4f62c10314caad7530e7ba924daabaa54/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "unrender · SKILL.md",
+          "url": "https://github.com/chingswy/unrender/blob/0f1eb8f4f62c10314caad7530e7ba924daabaa54/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "results/bedroom/scene/build.py",
+          "url": "https://github.com/chingswy/unrender/blob/0f1eb8f4f62c10314caad7530e7ba924daabaa54/results/bedroom/scene/build.py",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/chingswy/unrender/blob/0f1eb8f4f62c10314caad7530e7ba924daabaa54/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "upstream_created_at": "2026-12-06T13:17:17Z",
+      "upstream_pushed_at": "2026-12-09T14:47:04Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "B",
+      "example_entry": "https://github.com/chingswy/unrender/blob/0f1eb8f4f62c10314caad7530e7ba924daabaa54/results/bedroom/scene/build.py",
+      "example_label": "results/bedroom/scene/build.py",
+      "scene_source": "https://github.com/chingswy/unrender/blob/0f1eb8f4f62c10314caad7530e7ba924daabaa54/results/bedroom/scene/build.py"
+    },
+    {
+      "id": "charliedreemur--anyone3d",
+      "repo": "CharlieDreemur/Anyone3D",
+      "title": "从肖像到可动面部 / An editable facial rig",
+      "url": "https://github.com/CharlieDreemur/Anyone3D",
+      "summary": "从多视图校对头型，再用形态键驱动表情，检查嘴部几何与侧脸轮廓。 Fit a head from multiple views and animate the face with editable shape keys.",
+      "category": "Blender 与三维建模",
+      "type": "Agent Skill",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Python 3.10+ · Pillow · Blender",
+      "limits": "建议使用获准使用的肖像素材。 / Use a portrait you have permission to adapt.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 139,
+      "commit": "3cb891e30a002d7b62c56559859a10bafbe1e032",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "CharlieDreemur/Anyone3D"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/CharlieDreemur/Anyone3D/blob/3cb891e30a002d7b62c56559859a10bafbe1e032/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "anyone3d · SKILL.md",
+          "url": "https://github.com/CharlieDreemur/Anyone3D/blob/3cb891e30a002d7b62c56559859a10bafbe1e032/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "README.zh-CN.md",
+          "url": "https://github.com/CharlieDreemur/Anyone3D/blob/3cb891e30a002d7b62c56559859a10bafbe1e032/README.zh-CN.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/CharlieDreemur/Anyone3D/blob/3cb891e30a002d7b62c56559859a10bafbe1e032/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/CharlieDreemur/Anyone3D/3cb891e30a002d7b62c56559859a10bafbe1e032/media/workflow-en.webp",
+          "label": "Workflow / 制作步骤",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-15T11:50:46Z",
+      "upstream_pushed_at": "2026-12-16T03:13:11Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "B",
+      "example_entry": "https://github.com/CharlieDreemur/Anyone3D/blob/3cb891e30a002d7b62c56559859a10bafbe1e032/README.zh-CN.md",
+      "example_label": "README.zh-CN.md"
+    },
+    {
+      "id": "jaschiang--vrm-portrait-fit",
+      "repo": "JasChiang/vrm-portrait-fit",
+      "title": "角色设定图与三维对稿 / Check a 3D character against its sheet",
+      "url": "https://github.com/JasChiang/vrm-portrait-fit",
+      "summary": "固定相机，逐次比较发际、脸型和五官。重新载入 GLB，用未参与修改的角度检查轮廓。 Fix the camera, reload the GLB and check the silhouette from a fresh angle.",
+      "category": "Blender 与三维建模",
+      "type": "Agent Skill",
+      "hosts": [
+        "Codex",
+        "GPT-6.3 Astra"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Codex · GLB · 角色设定图 / character reference",
+      "limits": "A37、A38 是静态示例，A39 展示表情研究。 / A37 and A38 are still studies. A39 shows expressions.",
+      "license": "Unspecified / 未注明",
+      "archived": false,
+      "stars": 3,
+      "commit": "0506e49934e7f86489d32c259dc3c6b97049f7a9",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "JasChiang/vrm-portrait-fit"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "vrm-portrait-fit · SKILL.md",
+          "url": "https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/.agents/skills/vrm-portrait-fit/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": ".agents/skills/vrm-portrait-fit/references/face-camera.md",
+          "url": "https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/.agents/skills/vrm-portrait-fit/references/face-camera.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/JasChiang/vrm-portrait-fit/0506e49934e7f86489d32c259dc3c6b97049f7a9/examples/A37/pair-face.png",
+          "label": "角色设定图与三维对稿 / Check a 3D character against its sheet · pair-face.png",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/JasChiang/vrm-portrait-fit/0506e49934e7f86489d32c259dc3c6b97049f7a9/examples/A39/compare.png",
+          "label": "角色设定图与三维对稿 / Check a 3D character against its sheet · compare.png",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/JasChiang/vrm-portrait-fit/0506e49934e7f86489d32c259dc3c6b97049f7a9/examples/A39/expression.mp4",
+          "label": "角色设定图与三维对稿 / Check a 3D character against its sheet · expression.mp4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-15T23:03:14Z",
+      "upstream_pushed_at": "2026-12-16T02:17:57Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "B",
+      "example_entry": "https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/.agents/skills/vrm-portrait-fit/references/face-camera.md",
+      "example_label": ".agents/skills/vrm-portrait-fit/references/face-camera.md",
+      "experience_url": "https://raw.githubusercontent.com/JasChiang/vrm-portrait-fit/0506e49934e7f86489d32c259dc3c6b97049f7a9/examples/A39/expression.mp4"
+    },
+    {
+      "id": "phumwiwat--3d-inflate",
+      "repo": "PHUMWIWAT/3d-inflate",
+      "title": "平面素材变立体道具 / Flat artwork to 3D props",
+      "url": "https://github.com/PHUMWIWAT/3d-inflate",
+      "summary": "从透明轮廓生成厚度和圆润边缘，也可以用脚本搭建一株有枝叶层次的苹果树。 Add depth to a silhouette or model a layered apple tree procedurally.",
+      "category": "Blender 与三维建模",
+      "type": "Agent Skill",
+      "hosts": [
+        "Claude Code",
+        "Codex",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Python · NumPy · Pillow · OpenCV · Blender",
+      "limits": "图像挤出和程序化建模各有一组依赖。 / Image inflation and procedural modelling use different dependencies.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 77,
+      "commit": "078dfca26923b8ce7464269f81409a5be951b9a5",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "PHUMWIWAT/3d-inflate"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/PHUMWIWAT/3d-inflate/blob/078dfca26923b8ce7464269f81409a5be951b9a5/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "3d-inflate · SKILL.md",
+          "url": "https://github.com/PHUMWIWAT/3d-inflate/blob/078dfca26923b8ce7464269f81409a5be951b9a5/skills/3d-inflate/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "GALLERY.md",
+          "url": "https://github.com/PHUMWIWAT/3d-inflate/blob/078dfca26923b8ce7464269f81409a5be951b9a5/GALLERY.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/PHUMWIWAT/3d-inflate/blob/078dfca26923b8ce7464269f81409a5be951b9a5/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/PHUMWIWAT/3d-inflate/078dfca26923b8ce7464269f81409a5be951b9a5/examples/apple_tree/preview/still_dusk.jpg",
+          "label": "平面素材变立体道具 / Flat artwork to 3D props · still_dusk.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-07T01:40:16Z",
+      "upstream_pushed_at": "2026-12-11T11:14:02Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "B",
+      "example_entry": "https://github.com/PHUMWIWAT/3d-inflate/blob/078dfca26923b8ce7464269f81409a5be951b9a5/GALLERY.md",
+      "example_label": "GALLERY.md"
+    },
+    {
+      "id": "cth9191--blender-to-web",
+      "repo": "cth9191/blender-to-web",
+      "title": "从 Blender 到交互网页 / Blender to the browser",
+      "url": "https://github.com/cth9191/blender-to-web",
+      "summary": "按参数拆分部件，先看线框，再给各组零件着色。导出到网页后比较材质和轮廓。 Organize parts by dimensions, inspect wireframes and compare materials after web export.",
+      "category": "Three.js 与 WebGPU",
+      "type": "Skill pack / 技能包",
+      "hosts": [
+        "Blender",
+        "Three.js"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender · Python · Three.js",
+      "limits": "建模和网页展示分成两个 Skill。 / Modelling and web delivery use separate Skills.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 462,
+      "commit": "23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "cth9191/blender-to-web"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "blender-by-parts · SKILL.md",
+          "url": "https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/skills/blender-by-parts/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "blender-to-web · SKILL.md",
+          "url": "https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/skills/blender-to-web/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "examples/infinity-hero/README.md",
+          "url": "https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/examples/infinity-hero/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/cth9191/blender-to-web/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/docs/img/hero.gif",
+          "label": "从 Blender 到交互网页 / Blender to the browser · hero.gif",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/cth9191/blender-to-web/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/docs/img/film.jpg",
+          "label": "从 Blender 到交互网页 / Blender to the browser · film.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-09-12T04:25:53Z",
+      "upstream_pushed_at": "2026-12-03T16:15:27Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "B",
+      "example_entry": "https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/examples/infinity-hero/README.md",
+      "example_label": "examples/infinity-hero/README.md"
+    },
+    {
+      "id": "tes-90--cinematic-3d-skill",
+      "repo": "Tes-90/Cinematic-3D-Skill",
+      "title": "月光穿过老宅 / Moonlight inside Ashcroft House",
+      "url": "https://github.com/Tes-90/Cinematic-3D-Skill",
+      "summary": "跟着一束光穿过室内，观察金属反射、体积光和阴影怎样随镜头变化。 Trace reflections, light shafts and moving shadows across a dark interior.",
+      "category": "Three.js 与 WebGPU",
+      "type": "Agent Skill",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Three.js"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Three.js · WebGL 2 · GLSL",
+      "limits": "老宅是展示作品，仓库另附深海示例源码。 / The house is a showcase. The included source example is a separate underwater scene.",
+      "license": "ISC",
+      "archived": false,
+      "stars": 0,
+      "commit": "88ecaec87cb011ef41916a96a7a5c50585fb8485",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "Tes-90/Cinematic-3D-Skill"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/Tes-90/Cinematic-3D-Skill/blob/88ecaec87cb011ef41916a96a7a5c50585fb8485/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "web-cinema · SKILL.md",
+          "url": "https://github.com/Tes-90/Cinematic-3D-Skill/blob/88ecaec87cb011ef41916a96a7a5c50585fb8485/skills/web-cinema/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "examples/abyss/src/index.html",
+          "url": "https://github.com/Tes-90/Cinematic-3D-Skill/blob/88ecaec87cb011ef41916a96a7a5c50585fb8485/examples/abyss/src/index.html",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/Tes-90/Cinematic-3D-Skill/blob/88ecaec87cb011ef41916a96a7a5c50585fb8485/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/Tes-90/Cinematic-3D-Skill/88ecaec87cb011ef41916a96a7a5c50585fb8485/docs/media/ashcroft-moonlight.gif",
+          "label": "月光穿过老宅 / Moonlight inside Ashcroft House · ashcroft-moonlight.gif",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Tes-90/Cinematic-3D-Skill/88ecaec87cb011ef41916a96a7a5c50585fb8485/docs/media/ashcroft-house.jpg",
+          "label": "月光穿过老宅 / Moonlight inside Ashcroft House · ashcroft-house.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Tes-90/Cinematic-3D-Skill/88ecaec87cb011ef41916a96a7a5c50585fb8485/examples/abyss/preview.jpg",
+          "label": "月光穿过老宅 / Moonlight inside Ashcroft House · preview.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://ashcroft-the-third-knock.kylecc9.chatgpt.site/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-12-14T09:55:34Z",
+      "upstream_pushed_at": "2026-12-14T10:21:01Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "C",
+      "example_entry": "https://github.com/Tes-90/Cinematic-3D-Skill/blob/88ecaec87cb011ef41916a96a7a5c50585fb8485/examples/abyss/src/index.html",
+      "example_label": "examples/abyss/src/index.html",
+      "scene_source": "https://github.com/Tes-90/Cinematic-3D-Skill/blob/88ecaec87cb011ef41916a96a7a5c50585fb8485/examples/abyss/src/index.html",
+      "experience_url": "https://ashcroft-the-third-knock.kylecc9.chatgpt.site/",
+      "experience_type": "page"
+    },
+    {
+      "id": "0xmulight--gpt63-blender-render-rules",
+      "repo": "0xMulight/gpt63-blender-render-rules",
+      "title": "镜头试渲清单 / Blender preview checklist",
+      "url": "https://github.com/0xMulight/gpt63-blender-render-rules",
+      "summary": "在正式渲染前，用三张试帧检查倒角、材质、物体穿插和景深。 Review bevels, shading, intersections and focus with three trial frames before rendering a sequence.",
+      "category": "Blender 与三维建模",
+      "type": "Agent Skill",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Claude Code",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender Cycles · 本地渲染 / local rendering",
+      "limits": "作者附有中英两套提示词，时间和采样数可按设备调整。 / Adapt the bilingual rules to your time and sampling budget.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 0,
+      "commit": "415cad905a0567dbb22cb3da8c775e93154a463f",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "0xMulight/gpt63-blender-render-rules"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/0xMulight/gpt63-blender-render-rules/blob/415cad905a0567dbb22cb3da8c775e93154a463f/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "gpt63-blender-render-rules · SKILL.md",
+          "url": "https://github.com/0xMulight/gpt63-blender-render-rules/blob/415cad905a0567dbb22cb3da8c775e93154a463f/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "prompts/v2-cinematic-rules.md",
+          "url": "https://github.com/0xMulight/gpt63-blender-render-rules/blob/415cad905a0567dbb22cb3da8c775e93154a463f/prompts/v2-cinematic-rules.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/0xMulight/gpt63-blender-render-rules/blob/415cad905a0567dbb22cb3da8c775e93154a463f/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "upstream_created_at": "2026-12-14T15:28:26Z",
+      "upstream_pushed_at": "2026-12-14T15:28:33Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "C",
+      "example_entry": "https://github.com/0xMulight/gpt63-blender-render-rules/blob/415cad905a0567dbb22cb3da8c775e93154a463f/prompts/v2-cinematic-rules.md",
+      "example_label": "prompts/v2-cinematic-rules.md"
+    },
+    {
+      "id": "el4cteo--blender-skills",
+      "repo": "EL4CTEO/blender-skills",
+      "title": "灯光、镜头与渲染对照 / Lighting and camera comparisons",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "summary": "从几何节点、构图到灯光开发和最终渲染，挑选四个步骤，配合作者的对照实验阅读。 Four entry points pair procedural geometry with framing, lighting and rendering comparisons.",
+      "category": "Blender 与三维建模",
+      "type": "Skill pack / 技能包",
+      "hosts": [
+        "Claude Code",
+        "Codex",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender 5.2 / 5.3 · Python",
+      "limits": "完整工具集和命令行脚本见上游。 / The full suite and background tools live upstream.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 6396,
+      "commit": "1c54784c5d8fa96e542fa0d570c0db1124cf7073",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "EL4CTEO/blender-skills"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "blender-camera-framing · SKILL.md",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/skills/blender-camera-framing/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "blender-geometry-nodes · SKILL.md",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/skills/blender-geometry-nodes/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "blender-lighting-lookdev · SKILL.md",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/skills/blender-lighting-lookdev/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "blender-rendering · SKILL.md",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/skills/blender-rendering/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "docs/comparison/index.html",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/docs/comparison/index.html",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/1c54784c5d8fa96e542fa0d570c0db1124cf7073/docs/comparison/media/bed-1-skills.webp",
+          "label": "灯光、镜头与渲染对照 / Lighting and camera comparisons · bed-1-skills.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/1c54784c5d8fa96e542fa0d570c0db1124cf7073/docs/comparison/media/bed-1-skills.mp4",
+          "label": "灯光、镜头与渲染对照 / Lighting and camera comparisons · bed-1-skills.mp4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-10-14T19:08:14Z",
+      "upstream_pushed_at": "2026-12-15T21:54:39Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "C",
+      "example_entry": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/docs/comparison/index.html",
+      "example_label": "docs/comparison/index.html",
+      "scene_source": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/docs/comparison/index.html",
+      "experience_url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/1c54784c5d8fa96e542fa0d570c0db1124cf7073/docs/comparison/media/bed-1-skills.mp4"
+    },
+    {
+      "id": "arjun988--blender-skills",
+      "repo": "arjun988/blender-skills",
+      "title": "硬表面建模与镜头布光 / Hard surfaces and cinematography",
+      "url": "https://github.com/arjun988/blender-skills",
+      "summary": "给产品加倒角，按镜头安排轮廓光，再用渲染设置控制反射噪点。 Shape the bevels, light the silhouette and tune the render for a clean product shot.",
+      "category": "Blender 与三维建模",
+      "type": "Skill pack / 技能包",
+      "hosts": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Blender"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender · MCP",
+      "limits": "从大型工具集中选出五份专项 Skill。 / Five specialist entries selected from the full suite.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 8202,
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "arjun988/blender-skills"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "camera-cinematography · SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "geometry-nodes · SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/geometry-nodes/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "hard-surface · SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hard-surface/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "lighting · SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/lighting/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "rendering · SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/rendering/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "upstream_created_at": "2026-07-05T08:36:06Z",
+      "upstream_pushed_at": "2026-12-10T16:47:06Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "C",
+      "example_entry": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/lighting/SKILL.md",
+      "example_label": ".claude/skills/lighting/SKILL.md"
+    },
+    {
+      "id": "michaelrubloff--splat-walkthrough",
+      "repo": "michaelrubloff/splat-walkthrough",
+      "title": "让镜头穿过实景扫描 / Walk through a 3D scan",
+      "url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "summary": "把一份高斯泼溅扫描变成可以安排焦点、步速和路线的漫游短片。 Direct the pace, path and focus of a walkthrough through a Gaussian splat.",
+      "category": "高斯泼溅与仿真",
+      "type": "Agent Skill",
+      "hosts": [
+        "Claude Code",
+        "Remotion",
+        "HyperFrames"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "PLY Gaussian splat · 本地渲染 / local renderer",
+      "limits": "需要含高斯参数的场景文件。 / Start with a Gaussian splat scan in PLY format.",
+      "license": "Apache-2.0",
+      "archived": false,
+      "stars": 167,
+      "commit": "1525ce04a767dcb2955840fe4653924f2565d5f2",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "michaelrubloff/splat-walkthrough"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/michaelrubloff/splat-walkthrough/blob/1525ce04a767dcb2955840fe4653924f2565d5f2/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "splat-walkthrough · SKILL.md",
+          "url": "https://github.com/michaelrubloff/splat-walkthrough/blob/1525ce04a767dcb2955840fe4653924f2565d5f2/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "adapters/README.md",
+          "url": "https://github.com/michaelrubloff/splat-walkthrough/blob/1525ce04a767dcb2955840fe4653924f2565d5f2/adapters/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/michaelrubloff/splat-walkthrough/blob/1525ce04a767dcb2955840fe4653924f2565d5f2/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/michaelrubloff/splat-walkthrough/1525ce04a767dcb2955840fe4653924f2565d5f2/media/effect-night.gif",
+          "label": "让镜头穿过实景扫描 / Walk through a 3D scan · effect-night.gif",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/michaelrubloff/splat-walkthrough/1525ce04a767dcb2955840fe4653924f2565d5f2/media/walk-street.gif",
+          "label": "让镜头穿过实景扫描 / Walk through a 3D scan · walk-street.gif",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/michaelrubloff/splat-walkthrough/1525ce04a767dcb2955840fe4653924f2565d5f2/media/effect-dissolve.gif",
+          "label": "让镜头穿过实景扫描 / Walk through a 3D scan · effect-dissolve.gif",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-03T17:30:47Z",
+      "upstream_pushed_at": "2026-12-16T02:04:04Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "C",
+      "example_entry": "https://github.com/michaelrubloff/splat-walkthrough/blob/1525ce04a767dcb2955840fe4653924f2565d5f2/adapters/README.md",
+      "example_label": "adapters/README.md"
+    },
+    {
+      "id": "zl0070047--cinematic-video-skills",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "title": "从灰模到机场日出 / Airport at sunrise",
+      "url": "https://github.com/zl0070047/Cinematic-Video-Skills",
+      "summary": "从机场机坪的灰模检查物体位置，再看日出时舷窗、漆面和廊桥如何受光。 Study the apron layout in clay, then inspect the windows, paint and jet bridge at sunrise.",
+      "category": "视频框架与程序化成片",
+      "type": "Skill pack / 技能包",
+      "hosts": [
+        "Codex",
+        "Blender",
+        "Three.js",
+        "Unreal Engine"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender · FFmpeg · WebGPU",
+      "limits": "项目同时包含稳定版及新版试验流程，按所选目录阅读。 / Follow the instructions for the selected version.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 24,
+      "commit": "de0bbe89deface0e13a440292ef5434d9d571894",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "zl0070047/Cinematic-Video-Skills"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "cinematic-video-skills · SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "ai-video-direction · SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/ai-video-direction/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "blender-automation · SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/blender-automation/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "creative-director · SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/creative-director/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "render-and-qc · SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/render-and-qc/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "video-compositing · SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/video-compositing/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "visual-art-direction · SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/visual-art-direction/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "v2/README.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/v2/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/zl0070047/Cinematic-Video-Skills/de0bbe89deface0e13a440292ef5434d9d571894/docs/images/r10-hero.png",
+          "label": "从灰模到机场日出 / Airport at sunrise · r10-hero.png",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zl0070047/Cinematic-Video-Skills/de0bbe89deface0e13a440292ef5434d9d571894/docs/images/r10-clay1.png",
+          "label": "从灰模到机场日出 / Airport at sunrise · r10-clay1.png",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-12T09:15:00Z",
+      "upstream_pushed_at": "2026-12-16T01:26:00Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "C",
+      "example_entry": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/v2/README.md",
+      "example_label": "v2/README.md"
+    },
+    {
+      "id": "maobao-ai--banana3-3d-poster",
+      "repo": "maobao-ai/banana3-3d-poster",
+      "title": "一张照片做空间海报 / A layered motion poster",
+      "url": "https://github.com/maobao-ai/banana3-3d-poster",
+      "summary": "分开主体、文字与背景，再让镜头从文字前穿过。适合杂志封面和产品上新。 Separate type, subject and background for a camera move through a magazine cover.",
+      "category": "图像生成与商业视觉",
+      "type": "Agent Skill",
+      "hosts": [
+        "Nano Banana 3",
+        "HyperFrames"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Nano Banana 3 · Python · HyperFrames",
+      "limits": "分层需要图像生成服务，按服务商规则计费。 / Image generation may incur provider charges.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 203,
+      "commit": "c617857286056bf643f6b0ff0b1d535c4d77db1d",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "maobao-ai/banana3-3d-poster"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/maobao-ai/banana3-3d-poster/blob/c617857286056bf643f6b0ff0b1d535c4d77db1d/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "banana3-3d-poster · SKILL.md",
+          "url": "https://github.com/maobao-ai/banana3-3d-poster/blob/c617857286056bf643f6b0ff0b1d535c4d77db1d/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "scripts/build_poster_project.py",
+          "url": "https://github.com/maobao-ai/banana3-3d-poster/blob/c617857286056bf643f6b0ff0b1d535c4d77db1d/scripts/build_poster_project.py",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/maobao-ai/banana3-3d-poster/blob/c617857286056bf643f6b0ff0b1d535c4d77db1d/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/maobao-ai/banana3-3d-poster/c617857286056bf643f6b0ff0b1d535c4d77db1d/assets/showcase_trio.png",
+          "label": "一张照片做空间海报 / A layered motion poster · showcase_trio.png",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/maobao-ai/banana3-3d-poster/c617857286056bf643f6b0ff0b1d535c4d77db1d/assets/showcase_layers.png",
+          "label": "一张照片做空间海报 / A layered motion poster · showcase_layers.png",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-11T01:05:48Z",
+      "upstream_pushed_at": "2026-12-15T15:26:06Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "D",
+      "example_entry": "https://github.com/maobao-ai/banana3-3d-poster/blob/c617857286056bf643f6b0ff0b1d535c4d77db1d/scripts/build_poster_project.py",
+      "example_label": "scripts/build_poster_project.py",
+      "scene_source": "https://github.com/maobao-ai/banana3-3d-poster/blob/c617857286056bf643f6b0ff0b1d535c4d77db1d/scripts/build_poster_project.py"
+    },
+    {
+      "id": "blacksoilshi--banana-relight-card",
+      "repo": "BlacksoilShi/banana-relight-card",
+      "title": "随视角变光的卡片 / A card that catches the light",
+      "url": "https://github.com/BlacksoilShi/banana-relight-card",
+      "summary": "用一组材质贴图给平面卡片增加视差。改变指针位置，观察高光在表面移动。 Drive parallax and moving highlights from a set of material maps.",
+      "category": "图像生成与商业视觉",
+      "type": "Agent Skill",
+      "hosts": [
+        "Gemini",
+        "Nano Banana 3"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "浏览器 / browser · G-buffer · WebGL",
+      "limits": "使用自有图像，准备贴图后可单独研究网页渲染。 / Bring your artwork and inspect the web renderer separately.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 25,
+      "commit": "33ed8a93a4d1510e1e8476ee2f3878effe88702c",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "BlacksoilShi/banana-relight-card"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/BlacksoilShi/banana-relight-card/blob/33ed8a93a4d1510e1e8476ee2f3878effe88702c/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "banana-relight-card · SKILL.md",
+          "url": "https://github.com/BlacksoilShi/banana-relight-card/blob/33ed8a93a4d1510e1e8476ee2f3878effe88702c/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "references/banana3-gbuffer-prompts.md",
+          "url": "https://github.com/BlacksoilShi/banana-relight-card/blob/33ed8a93a4d1510e1e8476ee2f3878effe88702c/references/banana3-gbuffer-prompts.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/BlacksoilShi/banana-relight-card/blob/33ed8a93a4d1510e1e8476ee2f3878effe88702c/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://potebo.com/skills/banana-relight-card/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-12-10T16:58:02Z",
+      "upstream_pushed_at": "2026-12-11T12:06:55Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "D",
+      "example_entry": "https://github.com/BlacksoilShi/banana-relight-card/blob/33ed8a93a4d1510e1e8476ee2f3878effe88702c/references/banana3-gbuffer-prompts.md",
+      "example_label": "references/banana3-gbuffer-prompts.md",
+      "experience_url": "https://potebo.com/skills/banana-relight-card/",
+      "experience_type": "page"
+    },
+    {
+      "id": "rain-dust--paper-vinyl",
+      "repo": "Rain-dust/paper-vinyl",
+      "title": "唱针落下，街区展开 / A tiny street on a record",
+      "url": "https://github.com/Rain-dust/paper-vinyl",
+      "summary": "黑胶转动一圈，街上的道具依次立起。让重拍落在真实接触的一帧。 Unfold a miniature street on a record and time the downbeat to a physical touch.",
+      "category": "叙事动画与音乐视频",
+      "type": "Agent Skill",
+      "hosts": [
+        "Codex",
+        "Three.js"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Python · Chromium · WebGL 2 · FFmpeg",
+      "limits": "可从作者的六秒练习开始。 / Start with the bundled six-second exercise.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 162,
+      "commit": "dde15fae2e0020906c1ea0ae70e1de31609d87df",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "Rain-dust/paper-vinyl"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "paper-vinyl · SKILL.md",
+          "url": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/skills/paper-vinyl/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "skills/paper-vinyl/references/water-and-shore.md",
+          "url": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/skills/paper-vinyl/references/water-and-shore.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/Rain-dust/paper-vinyl/dde15fae2e0020906c1ea0ae70e1de31609d87df/docs/control-room.jpg",
+          "label": "唱针落下，街区展开 / A tiny street on a record · control-room.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Rain-dust/paper-vinyl/dde15fae2e0020906c1ea0ae70e1de31609d87df/docs/sidewalk-groove.jpg",
+          "label": "唱针落下，街区展开 / A tiny street on a record · sidewalk-groove.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-11-27T02:26:41Z",
+      "upstream_pushed_at": "2026-12-04T14:59:01Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "D",
+      "example_entry": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/skills/paper-vinyl/references/water-and-shore.md",
+      "example_label": "skills/paper-vinyl/references/water-and-shore.md"
+    },
+    {
+      "id": "orenfang--orencut",
+      "repo": "OrenFang/orencut",
+      "title": "数字滚动与章节转场 / Counters and chapter transitions",
+      "url": "https://github.com/OrenFang/orencut",
+      "summary": "在预览墙上挑编号，替换标题、数值和图片，导出静音动效。 Pick a numbered motion study, edit the copy and values and export a silent clip.",
+      "category": "SVG 与动态图形",
+      "type": "Agent Skill",
+      "hosts": [
+        "Remotion"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Remotion · Node.js",
+      "limits": "示例视频 23 是缩略图墙，文字示例 27 是滚数。 / Demo 23 is a thumbnail wall. Prompt 27 animates a counter.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 102,
+      "commit": "1d0a2912da295430bc11c15149a12fd4b5c5f742",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "OrenFang/orencut"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/OrenFang/orencut/blob/1d0a2912da295430bc11c15149a12fd4b5c5f742/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "orencut · SKILL.md",
+          "url": "https://github.com/OrenFang/orencut/blob/1d0a2912da295430bc11c15149a12fd4b5c5f742/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "index.html",
+          "url": "https://github.com/OrenFang/orencut/blob/1d0a2912da295430bc11c15149a12fd4b5c5f742/index.html",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/OrenFang/orencut/blob/1d0a2912da295430bc11c15149a12fd4b5c5f742/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/OrenFang/orencut/1d0a2912da295430bc11c15149a12fd4b5c5f742/docs/orencut-showcase.gif",
+          "label": "数字滚动与章节转场 / Counters and chapter transitions · orencut-showcase.gif",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OrenFang/orencut/1d0a2912da295430bc11c15149a12fd4b5c5f742/previews/23.mp4",
+          "label": "数字滚动与章节转场 / Counters and chapter transitions · 23.mp4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OrenFang/orencut/1d0a2912da295430bc11c15149a12fd4b5c5f742/previews/27.mp4",
+          "label": "数字滚动与章节转场 / Counters and chapter transitions · 27.mp4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-11-25T08:58:22Z",
+      "upstream_pushed_at": "2026-12-07T04:56:53Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "D",
+      "example_entry": "https://github.com/OrenFang/orencut/blob/1d0a2912da295430bc11c15149a12fd4b5c5f742/index.html",
+      "example_label": "index.html",
+      "scene_source": "https://github.com/OrenFang/orencut/blob/1d0a2912da295430bc11c15149a12fd4b5c5f742/index.html",
+      "experience_url": "https://raw.githubusercontent.com/OrenFang/orencut/1d0a2912da295430bc11c15149a12fd4b5c5f742/previews/23.mp4"
+    },
+    {
+      "id": "51bodila--chatgpt-launch-video",
+      "repo": "51bodila/chatgpt-launch-video",
+      "title": "把网站剪成发布片 / A product launch from a URL",
+      "url": "https://github.com/51bodila/chatgpt-launch-video",
+      "summary": "从真实网页抓取界面，给关键交互安排节拍，合成为二十秒产品片。 Capture a real interface and time its key interactions for a twenty-second launch film.",
+      "category": "广告与产品演示",
+      "type": "Agent Skill",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "HyperFrames"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Codex · HyperFrames · Chrome · FFmpeg",
+      "limits": "先准备可以公开展示的网页。 / Start from a page you can show publicly.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 24,
+      "commit": "9e5305b44759b9c155f92771217dbfbe2ca64d93",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "51bodila/chatgpt-launch-video"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/51bodila/chatgpt-launch-video/blob/9e5305b44759b9c155f92771217dbfbe2ca64d93/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "launch-video · SKILL.md",
+          "url": "https://github.com/51bodila/chatgpt-launch-video/blob/9e5305b44759b9c155f92771217dbfbe2ca64d93/.agents/skills/launch-video/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/51bodila/chatgpt-launch-video/blob/9e5305b44759b9c155f92771217dbfbe2ca64d93/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/51bodila/chatgpt-launch-video/9e5305b44759b9c155f92771217dbfbe2ca64d93/media/studio-poster.jpg",
+          "label": "把网站剪成发布片 / A product launch from a URL · studio-poster.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/51bodila/chatgpt-launch-video/9e5305b44759b9c155f92771217dbfbe2ca64d93/media/chatgpt-launch-video-studio.mp4",
+          "label": "把网站剪成发布片 / A product launch from a URL · chatgpt-launch-video-studio.mp4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-13T15:17:39Z",
+      "upstream_pushed_at": "2026-12-13T19:22:30Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/51bodila/chatgpt-launch-video/blob/9e5305b44759b9c155f92771217dbfbe2ca64d93/.agents/skills/launch-video/SKILL.md",
+      "example_label": ".agents/skills/launch-video/SKILL.md",
+      "experience_url": "https://raw.githubusercontent.com/51bodila/chatgpt-launch-video/9e5305b44759b9c155f92771217dbfbe2ca64d93/media/chatgpt-launch-video-studio.mp4"
+    },
+    {
+      "id": "alucardiox--astra-motion-studio",
+      "repo": "alucardiox/astra-motion-studio",
+      "title": "从创意简报到粗剪 / From brief to first cut",
+      "url": "https://github.com/alucardiox/astra-motion-studio",
+      "summary": "把卖点、受众和素材写进简报，再选择导演分镜或首轮粗剪。 Fill in the audience, promise and source material, then choose a storyboard or a first cut.",
+      "category": "广告与产品演示",
+      "type": "Agent Skill",
+      "hosts": [
+        "GPT-6.3 Astra"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "编程助手与选定的渲染器 / coding agent and chosen renderer",
+      "limits": "按具体镜头选择工具，附简报与分镜范例。 / Includes worked brief and storyboard examples.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 1,
+      "commit": "797ac63cc1794940f69d4d53b2b84a062fde1a9d",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "alucardiox/astra-motion-studio"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/alucardiox/astra-motion-studio/blob/797ac63cc1794940f69d4d53b2b84a062fde1a9d/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "launch-film · SKILL.md",
+          "url": "https://github.com/alucardiox/astra-motion-studio/blob/797ac63cc1794940f69d4d53b2b84a062fde1a9d/skills/launch-film/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "examples/this-repo/storyboard.md",
+          "url": "https://github.com/alucardiox/astra-motion-studio/blob/797ac63cc1794940f69d4d53b2b84a062fde1a9d/examples/this-repo/storyboard.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/alucardiox/astra-motion-studio/blob/797ac63cc1794940f69d4d53b2b84a062fde1a9d/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "upstream_created_at": "2026-12-15T07:59:25Z",
+      "upstream_pushed_at": "2026-12-15T07:59:31Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/alucardiox/astra-motion-studio/blob/797ac63cc1794940f69d4d53b2b84a062fde1a9d/examples/this-repo/storyboard.md",
+      "example_label": "examples/this-repo/storyboard.md"
+    },
+    {
+      "id": "fangx-ai--fx-promo",
+      "repo": "Fangx-AI/fx-promo",
+      "title": "三段实拍剪一支咖啡广告 / A coffee spot from three clips",
+      "url": "https://github.com/Fangx-AI/fx-promo",
+      "summary": "用门店素材剪第一版，再对照分镜调整冰块、咖啡液和杯身特写的时长。 Cut a first pass from shop footage, then retime ice, pour and cup close-ups.",
+      "category": "广告与产品演示",
+      "type": "Agent Skill",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Codex"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Codex · Python · FFmpeg",
+      "limits": "创作指令与参考作品分开查看。 / Direction prompts accompany separately credited references.",
+      "license": "Unspecified / 未注明",
+      "archived": false,
+      "stars": 3,
+      "commit": "8a2a45ce85982dd134aa86f2a355798762382bd0",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "Fangx-AI/fx-promo"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/Fangx-AI/fx-promo/blob/8a2a45ce85982dd134aa86f2a355798762382bd0/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "fx-promo · SKILL.md",
+          "url": "https://github.com/Fangx-AI/fx-promo/blob/8a2a45ce85982dd134aa86f2a355798762382bd0/skills/fx-promo/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "docs/cases.html",
+          "url": "https://github.com/Fangx-AI/fx-promo/blob/8a2a45ce85982dd134aa86f2a355798762382bd0/docs/cases.html",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/Fangx-AI/fx-promo/8a2a45ce85982dd134aa86f2a355798762382bd0/docs/coffee/board.webp",
+          "label": "三段实拍剪一支咖啡广告 / A coffee spot from three clips · board.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://fangx-ai.github.io/fx-promo/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-12-13T10:12:42Z",
+      "upstream_pushed_at": "2026-12-14T05:41:41Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/Fangx-AI/fx-promo/blob/8a2a45ce85982dd134aa86f2a355798762382bd0/docs/cases.html",
+      "example_label": "docs/cases.html",
+      "scene_source": "https://github.com/Fangx-AI/fx-promo/blob/8a2a45ce85982dd134aa86f2a355798762382bd0/docs/cases.html",
+      "experience_url": "https://fangx-ai.github.io/fx-promo/",
+      "experience_type": "page"
+    },
+    {
+      "id": "abelcaid--geomotion",
+      "repo": "ABelcaid/GeoMotion",
+      "title": "用地球仪讲地理 / Geography in vertical video",
+      "url": "https://github.com/ABelcaid/GeoMotion",
+      "summary": "用地形、路线和标签回答一个地理问题。先用富士山静音示例熟悉运镜。 Use terrain, paths and labels to answer a geography question. Start with the silent Fuji example.",
+      "category": "教学科普与手绘",
+      "type": "Agent Skill",
+      "hosts": [
+        "Codex"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Python · OpenGL 3.3 · FFmpeg · Bash",
+      "limits": "作者测试环境为 Apple Silicon，需检查纹理尺寸支持。 / Check texture limits. The author reports Apple Silicon tests.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 1,
+      "commit": "ca6a38e66f0c0faaddd791514a477232d13a8adf",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "ABelcaid/GeoMotion"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/ABelcaid/GeoMotion/blob/ca6a38e66f0c0faaddd791514a477232d13a8adf/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "geomotion · SKILL.md",
+          "url": "https://github.com/ABelcaid/GeoMotion/blob/ca6a38e66f0c0faaddd791514a477232d13a8adf/skills/geomotion/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "examples/fuji.json",
+          "url": "https://github.com/ABelcaid/GeoMotion/blob/ca6a38e66f0c0faaddd791514a477232d13a8adf/examples/fuji.json",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/ABelcaid/GeoMotion/blob/ca6a38e66f0c0faaddd791514a477232d13a8adf/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "upstream_created_at": "2026-12-14T13:01:43Z",
+      "upstream_pushed_at": "2026-12-14T21:40:23Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/ABelcaid/GeoMotion/blob/ca6a38e66f0c0faaddd791514a477232d13a8adf/examples/fuji.json",
+      "example_label": "examples/fuji.json"
+    },
+    {
+      "id": "doorlessai--explainer-video",
+      "repo": "doorlessai/explainer-video",
+      "title": "把知识点画成三维动画 / Code an animated explainer",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "summary": "用地球连线、剖面或几何演示表达空间关系，把解说拆成逐镜可渲染的片段。 Break an explanation into renderable scenes using a globe, cross sections or geometric diagrams.",
+      "category": "教学科普与手绘",
+      "type": "Agent Skill",
+      "hosts": [
+        "Claude Code",
+        "Codex",
+        "Three.js"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Node.js · Three.js · Canvas",
+      "limits": "配音和额外服务依所选方案配置。 / Voice and optional services depend on the chosen workflow.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 2008,
+      "commit": "ed9397ac0e5b65c9c1f586845cf77d11e664e83c",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "doorlessai/explainer-video"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/doorlessai/explainer-video/blob/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "explainer-video · SKILL.md",
+          "url": "https://github.com/doorlessai/explainer-video/blob/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/skills/explainer-video/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "core/build-film.mjs",
+          "url": "https://github.com/doorlessai/explainer-video/blob/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/core/build-film.mjs",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/doorlessai/explainer-video/blob/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/doorlessai/explainer-video/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/docs/cards/3d-globe-network.webp",
+          "label": "把知识点画成三维动画 / Code an animated explainer · 3d-globe-network.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/doorlessai/explainer-video/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/docs/cards/exploded-3d.webp",
+          "label": "把知识点画成三维动画 / Code an animated explainer · exploded-3d.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://doorlessai.github.io/explainer-video/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-12-06T11:32:02Z",
+      "upstream_pushed_at": "2026-12-16T04:54:24Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/doorlessai/explainer-video/blob/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/core/build-film.mjs",
+      "example_label": "core/build-film.mjs",
+      "experience_url": "https://doorlessai.github.io/explainer-video/",
+      "experience_type": "page"
+    },
+    {
+      "id": "winklore--cartoon-shorts-kit",
+      "repo": "WinkLore/cartoon-shorts-kit",
+      "title": "纸片角色登上海盗船 / Card characters at sea",
+      "url": "https://github.com/WinkLore/cartoon-shorts-kit",
+      "summary": "让扁平角色站进有纵深的布景，跟随船身移动。可从船舱、甲板和镜头代码入手。 Stage flat characters in a painted 3D set and move the camera with the ship.",
+      "category": "叙事动画与音乐视频",
+      "type": "Agent Skill",
+      "hosts": [
+        "Claude Code",
+        "Three.js",
+        "Remotion"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Claude Code · Three.js · Remotion",
+      "limits": "附海盗船场景与角色组件，可先渲染一帧。 / Includes a ship scene and character kit for a test frame.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 94,
+      "commit": "168c53569d7c27954de164ecb1cb3d7e1672560f",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "WinkLore/cartoon-shorts-kit"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/WinkLore/cartoon-shorts-kit/blob/168c53569d7c27954de164ecb1cb3d7e1672560f/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "cartoon-shorts-kit · SKILL.md",
+          "url": "https://github.com/WinkLore/cartoon-shorts-kit/blob/168c53569d7c27954de164ecb1cb3d7e1672560f/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "examples/pirate_ship/PirateShip.tsx",
+          "url": "https://github.com/WinkLore/cartoon-shorts-kit/blob/168c53569d7c27954de164ecb1cb3d7e1672560f/examples/pirate_ship/PirateShip.tsx",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/WinkLore/cartoon-shorts-kit/blob/168c53569d7c27954de164ecb1cb3d7e1672560f/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/WinkLore/cartoon-shorts-kit/168c53569d7c27954de164ecb1cb3d7e1672560f/docs/example_still.jpg",
+          "label": "纸片角色登上海盗船 / Card characters at sea · example_still.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-12T18:06:27Z",
+      "upstream_pushed_at": "2026-12-13T09:46:34Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/WinkLore/cartoon-shorts-kit/blob/168c53569d7c27954de164ecb1cb3d7e1672560f/examples/pirate_ship/PirateShip.tsx",
+      "example_label": "examples/pirate_ship/PirateShip.tsx",
+      "scene_source": "https://github.com/WinkLore/cartoon-shorts-kit/blob/168c53569d7c27954de164ecb1cb3d7e1672560f/examples/pirate_ship/PirateShip.tsx"
+    },
+    {
+      "id": "remi-kailli--blender-procedural-animation-skill",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "title": "用 Python 导演三维短片 / Direct a short in Python",
+      "url": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+      "summary": "观察角色如何落脚和接触道具，再切换到产品广告，比较两种镜头的节奏。 Compare character contact and staging with the timing of a product commercial.",
+      "category": "叙事动画与音乐视频",
+      "type": "Skill pack / 技能包",
+      "hosts": [
+        "Claude Code",
+        "Blender",
+        "Python"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Blender 5.3 · Cycles · Python",
+      "limits": "作者为代码和画面分别列明授权。 / See the separate terms for code and artwork.",
+      "license": "MIT for code and Skills, separate rights for graphics and branding / 代码与 Skill 为 MIT，视觉素材另计",
+      "archived": false,
+      "stars": 171,
+      "commit": "0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "remi-kailli/blender-procedural-animation-skill"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "procedural-blender-animation · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/procedural-blender-animation/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-body-animation · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-body-animation/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-finishing · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-finishing/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-hands-contacts · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-hands-contacts/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-lookdev · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-lookdev/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-mise-en-scene · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-mise-en-scene/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-modeling · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-modeling/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-quality-review · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-quality-review/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-rigging · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-rigging/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "three-d-staging · SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-staging/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "examples/octet/README.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/examples/octet/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/frames/4.jpg",
+          "label": "用 Python 导演三维短片 / Direct a short in Python · 4.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/octet_final.mp4",
+          "label": "用 Python 导演三维短片 / Direct a short in Python · octet_final.mp4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/frames_maison_braise/3.jpg",
+          "label": "用 Python 导演三维短片 / Direct a short in Python · 3.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/maison_braise_ad.mp4",
+          "label": "用 Python 导演三维短片 / Direct a short in Python · maison_braise_ad.mp4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-12-03T09:14:09Z",
+      "upstream_pushed_at": "2026-12-09T16:48:13Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/examples/octet/README.md",
+      "example_label": "examples/octet/README.md",
+      "experience_url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/octet_final.mp4"
+    },
+    {
+      "id": "jamesdimachkie--make-the-film",
+      "repo": "JamesDimachkie/make-the-film",
+      "title": "十秒微缩世界 / Ten-second miniature worlds",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "summary": "从第一帧的动作设计反转，在同一时间轴计算画面和声音。 Plan a twist from the opening action and synthesize pictures and sound on a shared clock.",
+      "category": "叙事动画与音乐视频",
+      "type": "Agent Skill",
+      "hosts": [
+        "Coding agents"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "按画风选择本地渲染工具 / renderer chosen for the visual style",
+      "limits": "附独立创作题目，示例预览为发布影片片段。 / The preview shows excerpts from the announcement film.",
+      "license": "Apache-2.0",
+      "archived": false,
+      "stars": 878,
+      "commit": "04f6df4952349a4f6a3abfb4e542f7e1d3817f78",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "JamesDimachkie/make-the-film"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/JamesDimachkie/make-the-film/blob/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "make-the-film · SKILL.md",
+          "url": "https://github.com/JamesDimachkie/make-the-film/blob/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/skills/make-the-film/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "examples/prompts.md",
+          "url": "https://github.com/JamesDimachkie/make-the-film/blob/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/examples/prompts.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/JamesDimachkie/make-the-film/blob/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/JamesDimachkie/make-the-film/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/.github/media/preview.webp",
+          "label": "十秒微缩世界 / Ten-second miniature worlds · preview.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "upstream_created_at": "2026-11-29T06:56:33Z",
+      "upstream_pushed_at": "2026-12-06T20:08:09Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/JamesDimachkie/make-the-film/blob/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/examples/prompts.md",
+      "example_label": "examples/prompts.md"
+    },
+    {
+      "id": "realyoking--better-muse-video-generate-skill",
+      "repo": "realyoking/Better-Muse-Video-Generate-Skill",
+      "title": "跨镜头维持人物与声音 / Keep voice and character consistent",
+      "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill",
+      "summary": "先写完对白和镜头时长，逐段描述摄影机运动，再衔接生成片段。 Write the dialogue and timing, direct each camera move, then join the generated clips.",
+      "category": "叙事动画与音乐视频",
+      "type": "Agent Skill",
+      "hosts": [
+        "Muse"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "Muse · 视频生成服务 / video generation service",
+      "limits": "先估算片段数量与生成费用。 / Estimate clip count and service costs first.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 37,
+      "commit": "b039be7332b69bbfad4b4443a6e5f9af371988ed",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "realyoking/Better-Muse-Video-Generate-Skill"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill/blob/b039be7332b69bbfad4b4443a6e5f9af371988ed/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "better-muse-vid-gen · SKILL.md",
+          "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill/blob/b039be7332b69bbfad4b4443a6e5f9af371988ed/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "references/prompt-templates.md",
+          "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill/blob/b039be7332b69bbfad4b4443a6e5f9af371988ed/references/prompt-templates.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill/blob/b039be7332b69bbfad4b4443a6e5f9af371988ed/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "upstream_created_at": "2026-12-12T10:17:31Z",
+      "upstream_pushed_at": "2026-12-13T09:43:25Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "E",
+      "example_entry": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill/blob/b039be7332b69bbfad4b4443a6e5f9af371988ed/references/prompt-templates.md",
+      "example_label": "references/prompt-templates.md"
+    },
+    {
+      "id": "flowith-ai--awesome-gpt-6.3-astra",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "按效果找 Astra 作品 / Search Astra creations",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "summary": "用检索 Skill 追溯作品、作者、制作说明和公开的提示片段。 Search the collection for a work, its creator, production notes and shared prompt excerpts.",
+      "category": "合集与创作案例",
+      "type": "Discovery Skill / 案例检索 Skill",
+      "hosts": [
+        "GPT-6.3 Astra"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "可用文本检索 / searchable JSONL",
+      "limits": "二手摘录保留创作者原帖，详情页标明公开范围。 / Secondary records link to the original posts.",
+      "license": "CC0-1.0",
+      "archived": false,
+      "stars": 415,
+      "commit": "1dd424d66cb6e52defe51ad000e5717389ca0492",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "flowith-ai/awesome-gpt-6.3-astra"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "gpt-6-3-astra-cases · SKILL.md",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/skills/gpt-6-3-astra-cases/SKILL.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "data/cases.jsonl",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "upstream_created_at": "2026-12-12T02:31:50Z",
+      "upstream_pushed_at": "2026-12-14T09:13:16Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "F",
+      "example_entry": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl",
+      "example_label": "data/cases.jsonl"
+    },
+    {
+      "id": "beatapi--awesome-3d-prompts",
+      "repo": "BeatAPI/awesome-3d-prompts",
+      "title": "可交互的三维提示词库 / Interactive 3D prompt library",
+      "url": "https://github.com/BeatAPI/awesome-3d-prompts",
+      "summary": "从太阳系仪等网页示例进入，比较实时场景的提示方法和三维影片的制作计划。 Explore an orrery demo and compare real-time scene prompts with 3D film plans.",
+      "category": "合集与创作案例",
+      "type": "Prompt collection / 提示词集",
+      "hosts": [
+        "GPT-6.3 Astra",
+        "Blender",
+        "Three.js"
+      ],
+      "status": "Source checked / 已核对来源",
+      "curated": true,
+      "requirements": "浏览器 / browser · HTML",
+      "limits": "区分资料库的参考写法与创作者原始输入。 / Check prompt provenance in the linked entry.",
+      "license": "MIT",
+      "archived": false,
+      "stars": 86,
+      "commit": "3f13331529f2dcdcffedb725a38f1a9d7b62a61d",
+      "checked_at": "2026-12-16",
+      "runtime_tested": false,
+      "aliases": [
+        "BeatAPI/awesome-3d-prompts"
+      ],
+      "sources": [
+        {
+          "type": "README",
+          "url": "https://github.com/BeatAPI/awesome-3d-prompts/blob/3f13331529f2dcdcffedb725a38f1a9d7b62a61d/README.md",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "demos/solar-orrery-3d/index.html",
+          "url": "https://github.com/BeatAPI/awesome-3d-prompts/blob/3f13331529f2dcdcffedb725a38f1a9d7b62a61d/demos/solar-orrery-3d/index.html",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "type": "LICENSE",
+          "url": "https://github.com/BeatAPI/awesome-3d-prompts/blob/3f13331529f2dcdcffedb725a38f1a9d7b62a61d/LICENSE",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/BeatAPI/awesome-3d-prompts/3f13331529f2dcdcffedb725a38f1a9d7b62a61d/assets/demo-previews/demo-solar-orrery-3d.webp",
+          "label": "可交互的三维提示词库 / Interactive 3D prompt library · demo-solar-orrery-3d.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://beatapi.github.io/awesome-3d-prompts/demos/solar-orrery-3d/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "upstream_created_at": "2026-09-07T14:46:10Z",
+      "upstream_pushed_at": "2026-12-13T02:57:14Z",
+      "edition": "2026-12-16-creative-3d-video",
+      "collection_kind": "F",
+      "example_entry": "https://github.com/BeatAPI/awesome-3d-prompts/blob/3f13331529f2dcdcffedb725a38f1a9d7b62a61d/demos/solar-orrery-3d/index.html",
+      "example_label": "demos/solar-orrery-3d/index.html",
+      "scene_source": "https://github.com/BeatAPI/awesome-3d-prompts/blob/3f13331529f2dcdcffedb725a38f1a9d7b62a61d/demos/solar-orrery-3d/index.html",
+      "experience_url": "https://beatapi.github.io/awesome-3d-prompts/demos/solar-orrery-3d/",
+      "experience_type": "page"
     }
   ],
   "skills": [
@@ -46347,6 +48645,937 @@
           "repo": "Zhxsnd/pixel-mv-director",
           "path": "SKILL.md",
           "url": "https://github.com/Zhxsnd/pixel-mv-director/blob/854b94537daae7edeff7b2ea6fd38bd794107408/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "b19435fe9c7f8878",
+      "repo": "Nyxera0x/blueprint",
+      "name": "blueprint",
+      "description": "把草图转成尺寸，依次装配墙板、木框和榻榻米，让屋子从设计图上立起来。 A sketch becomes a timber courtyard, assembled piece by piece in Blender.",
+      "category": "Blender 与三维建模",
+      "sha256": "b19435fe9c7f887893274ded5a925c07ff9ee871a309153938ee5eee7c71f311",
+      "sources": [
+        {
+          "repo": "Nyxera0x/blueprint",
+          "path": "SKILL.md",
+          "url": "https://github.com/Nyxera0x/blueprint/blob/2d3463e42de902bef64157fdfb0dc1d09790b740/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "3fef817fb3b499b6",
+      "repo": "chingswy/unrender",
+      "name": "unrender",
+      "description": "先匹配照片的机位和焦距，再构建可修改的物件。比较同一镜位下的原图与 Cycles 渲染。 Match a photo’s viewpoint and compare a scripted Cycles render with the original.",
+      "category": "Blender 与三维建模",
+      "sha256": "3fef817fb3b499b61b6bd1bd4c52f03db2b05df0a8fe577d68d8f22a97a67110",
+      "sources": [
+        {
+          "repo": "chingswy/unrender",
+          "path": "SKILL.md",
+          "url": "https://github.com/chingswy/unrender/blob/0f1eb8f4f62c10314caad7530e7ba924daabaa54/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "0c9919aa6c727fe0",
+      "repo": "CharlieDreemur/Anyone3D",
+      "name": "anyone3d",
+      "description": "从多视图校对头型，再用形态键驱动表情，检查嘴部几何与侧脸轮廓。 Fit a head from multiple views and animate the face with editable shape keys.",
+      "category": "Blender 与三维建模",
+      "sha256": "0c9919aa6c727fe09ddb80624395bbfb98431f55bdc18c35ee0ea4a952930d95",
+      "sources": [
+        {
+          "repo": "CharlieDreemur/Anyone3D",
+          "path": "SKILL.md",
+          "url": "https://github.com/CharlieDreemur/Anyone3D/blob/3cb891e30a002d7b62c56559859a10bafbe1e032/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "e84f682dcbb6d12e",
+      "repo": "JasChiang/vrm-portrait-fit",
+      "name": "vrm-portrait-fit",
+      "description": "固定相机，逐次比较发际、脸型和五官。重新载入 GLB，用未参与修改的角度检查轮廓。 Fix the camera, reload the GLB and check the silhouette from a fresh angle.",
+      "category": "Blender 与三维建模",
+      "sha256": "e84f682dcbb6d12eaa7a0815897888ec9c9800c8d6d2d4363c648a6227fd50e1",
+      "sources": [
+        {
+          "repo": "JasChiang/vrm-portrait-fit",
+          "path": ".agents/skills/vrm-portrait-fit/SKILL.md",
+          "url": "https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/.agents/skills/vrm-portrait-fit/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "78149f911c72eb43",
+      "repo": "PHUMWIWAT/3d-inflate",
+      "name": "3d-inflate",
+      "description": "从透明轮廓生成厚度和圆润边缘，也可以用脚本搭建一株有枝叶层次的苹果树。 Add depth to a silhouette or model a layered apple tree procedurally.",
+      "category": "Blender 与三维建模",
+      "sha256": "78149f911c72eb43dd4ac33e0fef5a9cc61b6b68534a616126dcb2edf3bc3c04",
+      "sources": [
+        {
+          "repo": "PHUMWIWAT/3d-inflate",
+          "path": "skills/3d-inflate/SKILL.md",
+          "url": "https://github.com/PHUMWIWAT/3d-inflate/blob/078dfca26923b8ce7464269f81409a5be951b9a5/skills/3d-inflate/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "be32d18e7b60afcb",
+      "repo": "cth9191/blender-to-web",
+      "name": "blender-by-parts",
+      "description": "按参数组织模型部件 / Build a model by parts",
+      "category": "Three.js 与 WebGPU",
+      "sha256": "be32d18e7b60afcb7a48e2268970d276b711fe4fc368e34dfb18f91d684dbed0",
+      "sources": [
+        {
+          "repo": "cth9191/blender-to-web",
+          "path": "skills/blender-by-parts/SKILL.md",
+          "url": "https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/skills/blender-by-parts/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "d5fa02b9e0cd5f22",
+      "repo": "cth9191/blender-to-web",
+      "name": "blender-to-web",
+      "description": "将 Blender 场景移植到网页 / Port a Blender scene to the web",
+      "category": "Three.js 与 WebGPU",
+      "sha256": "d5fa02b9e0cd5f2221e93da6ae885e8fc24f536a174bef3589fb6bc5d406b23f",
+      "sources": [
+        {
+          "repo": "cth9191/blender-to-web",
+          "path": "skills/blender-to-web/SKILL.md",
+          "url": "https://github.com/cth9191/blender-to-web/blob/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/skills/blender-to-web/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "c96160e9abe45eeb",
+      "repo": "Tes-90/Cinematic-3D-Skill",
+      "name": "web-cinema",
+      "description": "跟着一束光穿过室内，观察金属反射、体积光和阴影怎样随镜头变化。 Trace reflections, light shafts and moving shadows across a dark interior.",
+      "category": "Three.js 与 WebGPU",
+      "sha256": "c96160e9abe45eeb47d926fd567c66e4f020ac7e661370eaa62f10c04b8ef716",
+      "sources": [
+        {
+          "repo": "Tes-90/Cinematic-3D-Skill",
+          "path": "skills/web-cinema/SKILL.md",
+          "url": "https://github.com/Tes-90/Cinematic-3D-Skill/blob/88ecaec87cb011ef41916a96a7a5c50585fb8485/skills/web-cinema/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "b760d84e599ce7fa",
+      "repo": "0xMulight/gpt63-blender-render-rules",
+      "name": "gpt63-blender-render-rules",
+      "description": "在正式渲染前，用三张试帧检查倒角、材质、物体穿插和景深。 Review bevels, shading, intersections and focus with three trial frames before rendering a sequence.",
+      "category": "Blender 与三维建模",
+      "sha256": "b760d84e599ce7fa352bb4909488f44c325e5eab4a834d6cd0671113f7198cee",
+      "sources": [
+        {
+          "repo": "0xMulight/gpt63-blender-render-rules",
+          "path": "SKILL.md",
+          "url": "https://github.com/0xMulight/gpt63-blender-render-rules/blob/415cad905a0567dbb22cb3da8c775e93154a463f/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "9f90bd6985f0eb7b",
+      "repo": "EL4CTEO/blender-skills",
+      "name": "blender-camera-framing",
+      "description": "取景与构图 / Camera framing",
+      "category": "Blender 与三维建模",
+      "sha256": "9f90bd6985f0eb7bf3ee819a74bf1209dd2f7643503443601c55bb796e7f2b6a",
+      "sources": [
+        {
+          "repo": "EL4CTEO/blender-skills",
+          "path": "skills/blender-camera-framing/SKILL.md",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/skills/blender-camera-framing/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "c78430cc57945a49",
+      "repo": "EL4CTEO/blender-skills",
+      "name": "blender-geometry-nodes",
+      "description": "几何节点与实例 / Geometry nodes and instancing",
+      "category": "Blender 与三维建模",
+      "sha256": "c78430cc57945a4999927ba6eadc145115b8bc298551ab7ae501e2af7a31ec36",
+      "sources": [
+        {
+          "repo": "EL4CTEO/blender-skills",
+          "path": "skills/blender-geometry-nodes/SKILL.md",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/skills/blender-geometry-nodes/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "44d765280c600b4b",
+      "repo": "EL4CTEO/blender-skills",
+      "name": "blender-lighting-lookdev",
+      "description": "灯光和材质预览 / Lighting and look development",
+      "category": "Blender 与三维建模",
+      "sha256": "44d765280c600b4bc2ac15c5c3206376afe7223cf25a1c4970584d55214b872e",
+      "sources": [
+        {
+          "repo": "EL4CTEO/blender-skills",
+          "path": "skills/blender-lighting-lookdev/SKILL.md",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/skills/blender-lighting-lookdev/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "de9403981520fdf5",
+      "repo": "EL4CTEO/blender-skills",
+      "name": "blender-rendering",
+      "description": "后台渲染与输出 / Background rendering",
+      "category": "Blender 与三维建模",
+      "sha256": "de9403981520fdf5e90a957bc422ffa3ddf4f5afc6f5729813406f60878ef081",
+      "sources": [
+        {
+          "repo": "EL4CTEO/blender-skills",
+          "path": "skills/blender-rendering/SKILL.md",
+          "url": "https://github.com/EL4CTEO/blender-skills/blob/1c54784c5d8fa96e542fa0d570c0db1124cf7073/skills/blender-rendering/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "0838fe51a882af69",
+      "repo": "arjun988/blender-skills",
+      "name": "camera-cinematography",
+      "description": "机位、镜头运动与焦距 / Camera movement and lenses",
+      "category": "Blender 与三维建模",
+      "sha256": "0838fe51a882af69b47d598b09ef3c921852e498a394d35b793d607826e43ece",
+      "sources": [
+        {
+          "repo": "arjun988/blender-skills",
+          "path": ".claude/skills/camera-cinematography/SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "f04add65d17201c3",
+      "repo": "arjun988/blender-skills",
+      "name": "geometry-nodes",
+      "description": "程序化几何 / Procedural geometry",
+      "category": "Blender 与三维建模",
+      "sha256": "f04add65d17201c3d58d09575fc1da7408e95e270b35614e66bf0928663196d9",
+      "sources": [
+        {
+          "repo": "arjun988/blender-skills",
+          "path": ".claude/skills/geometry-nodes/SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/geometry-nodes/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "353ea5be095fd3cc",
+      "repo": "arjun988/blender-skills",
+      "name": "hard-surface",
+      "description": "硬表面结构与倒角 / Hard surface modelling",
+      "category": "Blender 与三维建模",
+      "sha256": "353ea5be095fd3cc9d3b4651a23087e3b20b43eb8a0759f99c227031ae96cb37",
+      "sources": [
+        {
+          "repo": "arjun988/blender-skills",
+          "path": ".claude/skills/hard-surface/SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hard-surface/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "a9ad1a183a4294c3",
+      "repo": "arjun988/blender-skills",
+      "name": "lighting",
+      "description": "照明与明暗关系 / Lighting design",
+      "category": "Blender 与三维建模",
+      "sha256": "a9ad1a183a4294c3e87101b63d26303ea499cfe8edc25c3b9a4c73f5e7b34232",
+      "sources": [
+        {
+          "repo": "arjun988/blender-skills",
+          "path": ".claude/skills/lighting/SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/lighting/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "abf41a30b17a29cc",
+      "repo": "arjun988/blender-skills",
+      "name": "rendering",
+      "description": "采样与输出设置 / Render settings",
+      "category": "Blender 与三维建模",
+      "sha256": "abf41a30b17a29cc09efcbecf9e163e7f0d30a2b5d6c2f2700acf85a788deff1",
+      "sources": [
+        {
+          "repo": "arjun988/blender-skills",
+          "path": ".claude/skills/rendering/SKILL.md",
+          "url": "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/rendering/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "a4b28fba8f8e1426",
+      "repo": "michaelrubloff/splat-walkthrough",
+      "name": "splat-walkthrough",
+      "description": "把一份高斯泼溅扫描变成可以安排焦点、步速和路线的漫游短片。 Direct the pace, path and focus of a walkthrough through a Gaussian splat.",
+      "category": "高斯泼溅与仿真",
+      "sha256": "a4b28fba8f8e142615ad744d9e76b5bac174c2f34fe955878d20b23433a425eb",
+      "sources": [
+        {
+          "repo": "michaelrubloff/splat-walkthrough",
+          "path": "SKILL.md",
+          "url": "https://github.com/michaelrubloff/splat-walkthrough/blob/1525ce04a767dcb2955840fe4653924f2565d5f2/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "8300be8e75b079c4",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "name": "cinematic-video-skills",
+      "description": "从机场机坪的灰模检查物体位置，再看日出时舷窗、漆面和廊桥如何受光。 Study the apron layout in clay, then inspect the windows, paint and jet bridge at sunrise.",
+      "category": "视频框架与程序化成片",
+      "sha256": "8300be8e75b079c45d7d553c654e46cee3c368daffe63ac732e4025b4a64e351",
+      "sources": [
+        {
+          "repo": "zl0070047/Cinematic-Video-Skills",
+          "path": "SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "cb53f7ec7f23eec4",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "name": "ai-video-direction",
+      "description": "生成式镜头指导 / Shot direction",
+      "category": "视频框架与程序化成片",
+      "sha256": "cb53f7ec7f23eec4bfede24f76200dc039c01e2263f71c69dfea5f349432f9f2",
+      "sources": [
+        {
+          "repo": "zl0070047/Cinematic-Video-Skills",
+          "path": "skills/ai-video-direction/SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/ai-video-direction/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "22a90d5d91dbb1ba",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "name": "blender-automation",
+      "description": "Blender 脚本化制作 / Blender automation",
+      "category": "视频框架与程序化成片",
+      "sha256": "22a90d5d91dbb1ba612a8944502a55858300949a8e95d0c209a56801a47b02da",
+      "sources": [
+        {
+          "repo": "zl0070047/Cinematic-Video-Skills",
+          "path": "skills/blender-automation/SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/blender-automation/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "2e393b136ac00295",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "name": "creative-director",
+      "description": "确定全片创作方向 / Creative direction",
+      "category": "视频框架与程序化成片",
+      "sha256": "2e393b136ac002952bc2ff0a86d711c8665534e376cf395c3c877b854c91b2aa",
+      "sources": [
+        {
+          "repo": "zl0070047/Cinematic-Video-Skills",
+          "path": "skills/creative-director/SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/creative-director/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "cf6a71aa318eeef0",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "name": "render-and-qc",
+      "description": "渲染输出检查 / Render quality control",
+      "category": "视频框架与程序化成片",
+      "sha256": "cf6a71aa318eeef0a83cf382b5ffb4ae2139c298e92b680a8249f0cd741c6802",
+      "sources": [
+        {
+          "repo": "zl0070047/Cinematic-Video-Skills",
+          "path": "skills/render-and-qc/SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/render-and-qc/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "3d7c23c03e515b84",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "name": "video-compositing",
+      "description": "视频合成 / Compositing",
+      "category": "视频框架与程序化成片",
+      "sha256": "3d7c23c03e515b841e81455cc8f3e2069e03ad6a19a5263c0d3ebdb4b14244df",
+      "sources": [
+        {
+          "repo": "zl0070047/Cinematic-Video-Skills",
+          "path": "skills/video-compositing/SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/video-compositing/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "886f77e81d2644c0",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "name": "visual-art-direction",
+      "description": "视觉基调和风格 / Art direction",
+      "category": "视频框架与程序化成片",
+      "sha256": "886f77e81d2644c0c4b86b3cb5f98c5cbdbfdabb06d45c0bc8324a22b26205c8",
+      "sources": [
+        {
+          "repo": "zl0070047/Cinematic-Video-Skills",
+          "path": "skills/visual-art-direction/SKILL.md",
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/skills/visual-art-direction/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "2493e7ebde79c7c4",
+      "repo": "maobao-ai/banana3-3d-poster",
+      "name": "banana3-3d-poster",
+      "description": "分开主体、文字与背景，再让镜头从文字前穿过。适合杂志封面和产品上新。 Separate type, subject and background for a camera move through a magazine cover.",
+      "category": "图像生成与商业视觉",
+      "sha256": "2493e7ebde79c7c4a0e45bdd04ecd17ad3217e7911e5bfb00c205f53c2b0ee85",
+      "sources": [
+        {
+          "repo": "maobao-ai/banana3-3d-poster",
+          "path": "SKILL.md",
+          "url": "https://github.com/maobao-ai/banana3-3d-poster/blob/c617857286056bf643f6b0ff0b1d535c4d77db1d/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "96c66a1d0561d6c6",
+      "repo": "BlacksoilShi/banana-relight-card",
+      "name": "banana-relight-card",
+      "description": "用一组材质贴图给平面卡片增加视差。改变指针位置，观察高光在表面移动。 Drive parallax and moving highlights from a set of material maps.",
+      "category": "图像生成与商业视觉",
+      "sha256": "96c66a1d0561d6c684808904fccba4f7eb722a446481cac16895202f9a81b93e",
+      "sources": [
+        {
+          "repo": "BlacksoilShi/banana-relight-card",
+          "path": "SKILL.md",
+          "url": "https://github.com/BlacksoilShi/banana-relight-card/blob/33ed8a93a4d1510e1e8476ee2f3878effe88702c/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "6a50dbc3e67c8737",
+      "repo": "Rain-dust/paper-vinyl",
+      "name": "paper-vinyl",
+      "description": "黑胶转动一圈，街上的道具依次立起。让重拍落在真实接触的一帧。 Unfold a miniature street on a record and time the downbeat to a physical touch.",
+      "category": "叙事动画与音乐视频",
+      "sha256": "6a50dbc3e67c8737aa6b91e08ea7547970fc170a2e4bb223765c3050c7e3435e",
+      "sources": [
+        {
+          "repo": "Rain-dust/paper-vinyl",
+          "path": "skills/paper-vinyl/SKILL.md",
+          "url": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/skills/paper-vinyl/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "f065bc21451189bb",
+      "repo": "OrenFang/orencut",
+      "name": "orencut",
+      "description": "在预览墙上挑编号，替换标题、数值和图片，导出静音动效。 Pick a numbered motion study, edit the copy and values and export a silent clip.",
+      "category": "SVG 与动态图形",
+      "sha256": "f065bc21451189bb9c3a9d9b3191912c2f9faf0a6e59c7562e6e3161e0e2273f",
+      "sources": [
+        {
+          "repo": "OrenFang/orencut",
+          "path": "SKILL.md",
+          "url": "https://github.com/OrenFang/orencut/blob/1d0a2912da295430bc11c15149a12fd4b5c5f742/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "be16f878131c6d57",
+      "repo": "51bodila/chatgpt-launch-video",
+      "name": "launch-video",
+      "description": "从真实网页抓取界面，给关键交互安排节拍，合成为二十秒产品片。 Capture a real interface and time its key interactions for a twenty-second launch film.",
+      "category": "广告与产品演示",
+      "sha256": "be16f878131c6d5783d27d63c959f80843c7ea81763efbec0f850463fa10bf5c",
+      "sources": [
+        {
+          "repo": "51bodila/chatgpt-launch-video",
+          "path": ".agents/skills/launch-video/SKILL.md",
+          "url": "https://github.com/51bodila/chatgpt-launch-video/blob/9e5305b44759b9c155f92771217dbfbe2ca64d93/.agents/skills/launch-video/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "c4cb5583208777b6",
+      "repo": "alucardiox/astra-motion-studio",
+      "name": "launch-film",
+      "description": "把卖点、受众和素材写进简报，再选择导演分镜或首轮粗剪。 Fill in the audience, promise and source material, then choose a storyboard or a first cut.",
+      "category": "广告与产品演示",
+      "sha256": "c4cb5583208777b62dcbe37f896aac1d668c190623aafc2df281cd8e6f5c1cb7",
+      "sources": [
+        {
+          "repo": "alucardiox/astra-motion-studio",
+          "path": "skills/launch-film/SKILL.md",
+          "url": "https://github.com/alucardiox/astra-motion-studio/blob/797ac63cc1794940f69d4d53b2b84a062fde1a9d/skills/launch-film/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "6ffa30b17f42ded4",
+      "repo": "Fangx-AI/fx-promo",
+      "name": "fx-promo",
+      "description": "用门店素材剪第一版，再对照分镜调整冰块、咖啡液和杯身特写的时长。 Cut a first pass from shop footage, then retime ice, pour and cup close-ups.",
+      "category": "广告与产品演示",
+      "sha256": "6ffa30b17f42ded41f38a8cd6bed0ebc7a834f39d6eae32e0c8bdc83608b22f3",
+      "sources": [
+        {
+          "repo": "Fangx-AI/fx-promo",
+          "path": "skills/fx-promo/SKILL.md",
+          "url": "https://github.com/Fangx-AI/fx-promo/blob/8a2a45ce85982dd134aa86f2a355798762382bd0/skills/fx-promo/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "05ca5a49389d8826",
+      "repo": "ABelcaid/GeoMotion",
+      "name": "geomotion",
+      "description": "用地形、路线和标签回答一个地理问题。先用富士山静音示例熟悉运镜。 Use terrain, paths and labels to answer a geography question. Start with the silent Fuji example.",
+      "category": "教学科普与手绘",
+      "sha256": "05ca5a49389d8826c64ecdee1b066b1a0979dee236b7d9c6f751c1d86c5a4f51",
+      "sources": [
+        {
+          "repo": "ABelcaid/GeoMotion",
+          "path": "skills/geomotion/SKILL.md",
+          "url": "https://github.com/ABelcaid/GeoMotion/blob/ca6a38e66f0c0faaddd791514a477232d13a8adf/skills/geomotion/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "21f87d962f49a58c",
+      "repo": "doorlessai/explainer-video",
+      "name": "explainer-video",
+      "description": "用地球连线、剖面或几何演示表达空间关系，把解说拆成逐镜可渲染的片段。 Break an explanation into renderable scenes using a globe, cross sections or geometric diagrams.",
+      "category": "教学科普与手绘",
+      "sha256": "21f87d962f49a58c44716c0919fa9ca15e1b0260a9e10ff35ddfd041ddefc505",
+      "sources": [
+        {
+          "repo": "doorlessai/explainer-video",
+          "path": "skills/explainer-video/SKILL.md",
+          "url": "https://github.com/doorlessai/explainer-video/blob/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/skills/explainer-video/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "fd988f54d294abbf",
+      "repo": "WinkLore/cartoon-shorts-kit",
+      "name": "cartoon-shorts-kit",
+      "description": "让扁平角色站进有纵深的布景，跟随船身移动。可从船舱、甲板和镜头代码入手。 Stage flat characters in a painted 3D set and move the camera with the ship.",
+      "category": "叙事动画与音乐视频",
+      "sha256": "fd988f54d294abbf69abd28d4ba49efaaf6e8be8ee109f0242480cd6cd20467e",
+      "sources": [
+        {
+          "repo": "WinkLore/cartoon-shorts-kit",
+          "path": "SKILL.md",
+          "url": "https://github.com/WinkLore/cartoon-shorts-kit/blob/168c53569d7c27954de164ecb1cb3d7e1672560f/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "b2a47cae035ad56f",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "procedural-blender-animation",
+      "description": "观察角色如何落脚和接触道具，再切换到产品广告，比较两种镜头的节奏。 Compare character contact and staging with the timing of a product commercial.",
+      "category": "叙事动画与音乐视频",
+      "sha256": "b2a47cae035ad56f3ad261f3a579adeee40bbb296ba7b427364e6a029556ee07",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/procedural-blender-animation/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/procedural-blender-animation/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "48824355bcd06ec5",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-body-animation",
+      "description": "身体重心和动作 / Body mechanics",
+      "category": "叙事动画与音乐视频",
+      "sha256": "48824355bcd06ec521dd2699efb36e6604309bc3605e838568323f5b5a5f97cf",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-body-animation/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-body-animation/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "85b2e3e0e0e268bc",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-finishing",
+      "description": "合成与交付 / Finishing",
+      "category": "叙事动画与音乐视频",
+      "sha256": "85b2e3e0e0e268bcb329617e17a4f1267c22b98ae0450b1ddbd6d9ae67dbd958",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-finishing/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-finishing/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "dfdc34c1d860b29c",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-hands-contacts",
+      "description": "角色手部与物体接触 / Hand contacts",
+      "category": "叙事动画与音乐视频",
+      "sha256": "dfdc34c1d860b29ce6f5de69d46f8d6b2520d44d1f5920985175ea5665d98168",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-hands-contacts/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-hands-contacts/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "910e4cf284b69ddb",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-lookdev",
+      "description": "材质与灯光测试 / Look development",
+      "category": "叙事动画与音乐视频",
+      "sha256": "910e4cf284b69ddb238175c5171eae868ef2a2dfb1f147b1fc3c746abf5c1d45",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-lookdev/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-lookdev/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "5b22e9b04fc15fd2",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-mise-en-scene",
+      "description": "导演与场面调度 / Mise en scène",
+      "category": "叙事动画与音乐视频",
+      "sha256": "5b22e9b04fc15fd23c0734030932dca6e4d0e25117320ef0060ef0ba89cab41a",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-mise-en-scene/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-mise-en-scene/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "9b1f8a0c15880fe6",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-modeling",
+      "description": "角色与道具造型 / Modelling",
+      "category": "叙事动画与音乐视频",
+      "sha256": "9b1f8a0c15880fe6c898b2d908896e3f961c8906b4b81d017c5a61fee47b3b13",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-modeling/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-modeling/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "93e9f08256799625",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-quality-review",
+      "description": "逐镜审查 / Shot review",
+      "category": "叙事动画与音乐视频",
+      "sha256": "93e9f08256799625bb02e5229382daaec41db80dc390a30e5b0a986b7a065e04",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-quality-review/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-quality-review/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "7efdea31c01e16f6",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-rigging",
+      "description": "角色绑定 / Rigging",
+      "category": "叙事动画与音乐视频",
+      "sha256": "7efdea31c01e16f6069e9bd11807a06db81c5462bedd29c2de7fa3df51703f03",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-rigging/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-rigging/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "077b1042cae0063b",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "name": "three-d-staging",
+      "description": "机位与角色位置 / Staging",
+      "category": "叙事动画与音乐视频",
+      "sha256": "077b1042cae0063bd397fc31cd1d0a3e37f99702155b9a2bc02338fb1b7106c4",
+      "sources": [
+        {
+          "repo": "remi-kailli/blender-procedural-animation-skill",
+          "path": "skills/three-d-staging/SKILL.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/skills/three-d-staging/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "656267f17a0f71fe",
+      "repo": "JamesDimachkie/make-the-film",
+      "name": "make-the-film",
+      "description": "从第一帧的动作设计反转，在同一时间轴计算画面和声音。 Plan a twist from the opening action and synthesize pictures and sound on a shared clock.",
+      "category": "叙事动画与音乐视频",
+      "sha256": "656267f17a0f71fe0080d361fbe9083b2e1a70ae014076515a8fb07f5076a68e",
+      "sources": [
+        {
+          "repo": "JamesDimachkie/make-the-film",
+          "path": "skills/make-the-film/SKILL.md",
+          "url": "https://github.com/JamesDimachkie/make-the-film/blob/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/skills/make-the-film/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "3d81f0a69eeccc5e",
+      "repo": "realyoking/Better-Muse-Video-Generate-Skill",
+      "name": "better-muse-vid-gen",
+      "description": "先写完对白和镜头时长，逐段描述摄影机运动，再衔接生成片段。 Write the dialogue and timing, direct each camera move, then join the generated clips.",
+      "category": "叙事动画与音乐视频",
+      "sha256": "3d81f0a69eeccc5ea893fa525ed227e048e656e5ed021bc88cd91297b1909887",
+      "sources": [
+        {
+          "repo": "realyoking/Better-Muse-Video-Generate-Skill",
+          "path": "SKILL.md",
+          "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill/blob/b039be7332b69bbfad4b4443a6e5f9af371988ed/SKILL.md"
+        }
+      ],
+      "text": "",
+      "upstream_only": true,
+      "preview_assets": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "be5a8e7a190820fe",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "name": "gpt-6-3-astra-cases",
+      "description": "用检索 Skill 追溯作品、作者、制作说明和公开的提示片段。 Search the collection for a work, its creator, production notes and shared prompt excerpts.",
+      "category": "合集与创作案例",
+      "sha256": "be5a8e7a190820fe3f82f3ec31c8786f00927f43942f717a24958c420f2144f0",
+      "sources": [
+        {
+          "repo": "flowith-ai/awesome-gpt-6.3-astra",
+          "path": "skills/gpt-6-3-astra-cases/SKILL.md",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/skills/gpt-6-3-astra-cases/SKILL.md"
         }
       ],
       "text": "",
@@ -115772,6 +119001,632 @@
       ],
       "text": "High-energy performance edit — cut on every beat in the chorus, breathing room in the verses.",
       "text_status": "Author invocation or direction excerpt / 作者调用或方向语句节选"
+    },
+    {
+      "id": "52895c9e0436ec63",
+      "repo": "w1379/Edinburgh-Through-the-Lens",
+      "title": "雨后的爱丁堡老城 / Edinburgh after the rain",
+      "category": "Blender 与三维建模",
+      "origin": "Creator repository / 作者仓库",
+      "review": "Open the original passage for the full brief. Images show the project as a whole. / 点击来源阅读完整要求，配图来自该项目。",
+      "sources": [
+        {
+          "url": "https://github.com/w1379/Edinburgh-Through-the-Lens/blob/1bc516634d71f6487d7174be3d831fadf5babc07/docs/prompt.md#L3",
+          "type": "Original passage / 查看原文 · docs/prompt.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/1bc516634d71f6487d7174be3d831fadf5babc07/docs/gallery/14-princes-street.webp",
+          "label": "雨后的爱丁堡老城 / Edinburgh after the rain · 14-princes-street.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/1bc516634d71f6487d7174be3d831fadf5babc07/docs/gallery/01-waverley-bridge.webp",
+          "label": "雨后的爱丁堡老城 / Edinburgh after the rain · 01-waverley-bridge.webp",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://github.com/w1379/Edinburgh-Through-the-Lens/releases/download/v1.0.0/The.Flowers.of.Edinburgh.mp4",
+          "label": "Edinburgh after the rain · MP4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://w1379.com/works/edinburgh/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "models": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Blender"
+      ],
+      "text": "以爱丁堡 Waverley Bridge 的参考机位为起点，重建一个真实、可延展、可探索的爱丁堡老城区历史街区环境。",
+      "text_status": "Project prompt excerpt / 作品提示词节选",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "71cfd3eb05390df1",
+      "repo": "violet-go/mineral-peaks",
+      "title": "山河初照 / Mineral peaks at dawn",
+      "category": "Blender 与三维建模",
+      "origin": "Creator repository / 作者仓库",
+      "review": "Open the original passage for the full brief. Images show the project as a whole. / 点击来源阅读完整要求，配图来自该项目。",
+      "sources": [
+        {
+          "url": "https://github.com/violet-go/mineral-peaks/blob/16ae770f5f27cd34ebc7c547f7cee7792171552c/README.md#L69",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/panorama.jpg",
+          "label": "山河初照 / Mineral peaks at dawn · panorama.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/mist.jpg",
+          "label": "山河初照 / Mineral peaks at dawn · mist.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/inside-bank.jpg",
+          "label": "山河初照 / Mineral peaks at dawn · inside-bank.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "models": [
+        "GPT-6.3 Astra",
+        "Blender",
+        "Metal"
+      ],
+      "text": "开篇贴着静如墨玉的河面低空缓行，先看见水里完整倒悬的青绿群峰与天光微明",
+      "text_status": "Project prompt excerpt / 作品提示词节选",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "5c80e5370393530f",
+      "repo": "elcronos/perth-synthetic-reality",
+      "title": "飞越珀斯天际线 / Flight over Perth",
+      "category": "视频框架与程序化成片",
+      "origin": "Creator repository / 作者仓库",
+      "review": "Open the original passage for the full brief. Images show the project as a whole. / 点击来源阅读完整要求，配图来自该项目。",
+      "sources": [
+        {
+          "url": "https://github.com/elcronos/perth-synthetic-reality/blob/6ce2c86cae85772dccbfe506d787943fdc86a80c/docs/ORIGINAL-PROMPT.md#L103",
+          "type": "Original passage / 查看原文 · docs/ORIGINAL-PROMPT.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/elcronos/perth-synthetic-reality/6ce2c86cae85772dccbfe506d787943fdc86a80c/docs/images/quay-sunset.jpg",
+          "label": "飞越珀斯天际线 / Flight over Perth · quay-sunset.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elcronos/perth-synthetic-reality/6ce2c86cae85772dccbfe506d787943fdc86a80c/docs/images/quay-night.jpg",
+          "label": "飞越珀斯天际线 / Flight over Perth · quay-night.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://github.com/elcronos/perth-synthetic-reality/releases/download/v1.0.0/perth-reveal-4k.mp4",
+          "label": "Flight over Perth · MP4",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://elcronos.github.io/perth-synthetic-reality/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "models": [
+        "GPT-6.3 Astra",
+        "C++",
+        "Metal"
+      ],
+      "text": "Separate the camera trajectory from the world simulation",
+      "text_status": "Project prompt excerpt / 作品提示词节选",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "723188703556f351",
+      "repo": "StarKnightt/storm-run",
+      "title": "风暴中驶向灯塔 / Through the storm",
+      "category": "Three.js 与 WebGPU",
+      "origin": "Creator repository / 作者仓库",
+      "review": "Open the original passage for the full brief. Images show the project as a whole. / 点击来源阅读完整要求，配图来自该项目。",
+      "sources": [
+        {
+          "url": "https://github.com/StarKnightt/storm-run/blob/162601ab8455cb142fb33d2ae0601d6d311b0e8f/PROMPT.md#L3",
+          "type": "Original passage / 查看原文 · PROMPT.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://raw.githubusercontent.com/StarKnightt/storm-run/162601ab8455cb142fb33d2ae0601d6d311b0e8f/checks/round-4/hero.jpg",
+          "label": "风暴中驶向灯塔 / Through the storm · hero.jpg",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://starknightt.github.io/storm-run/",
+          "label": "Author demo / 作者演示",
+          "type": "page",
+          "verification": "URL from the upstream project"
+        }
+      ],
+      "models": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Three.js"
+      ],
+      "text": "you steer a small wooden fishing boat through a violent night thunderstorm at sea, toward a lighthouse on a rocky headland.",
+      "text_status": "Project prompt excerpt / 作品提示词节选",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "a1a4e69b5d84cbb0",
+      "repo": "chingswy/unrender",
+      "title": "把照片还原为 Blender 场景 / Photo to Blender code",
+      "category": "Blender 与三维建模",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/chingswy/unrender/blob/0f1eb8f4f62c10314caad7530e7ba924daabaa54/README.md#L71",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Codex",
+        "Blender"
+      ],
+      "text": "/unrender cake.png and render a turntable video of material, normal and wireframe",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "ac30c2009414b1d7",
+      "repo": "JasChiang/vrm-portrait-fit",
+      "title": "角色设定图与三维对稿 / Check a 3D character against its sheet",
+      "category": "Blender 与三维建模",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/README.md#L85",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Codex",
+        "GPT-6.3 Astra"
+      ],
+      "text": "請用 vrm-portrait-fit 將附件中的角色做成全身靜態 GLB。",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "d019d00f2d2e4dbf",
+      "repo": "0xMulight/gpt63-blender-render-rules",
+      "title": "镜头试渲清单 / Blender preview checklist",
+      "category": "Blender 与三维建模",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/0xMulight/gpt63-blender-render-rules/blob/415cad905a0567dbb22cb3da8c775e93154a463f/prompts/v2-cinematic-rules.md#L9",
+          "type": "Original passage / 查看原文 · prompts/v2-cinematic-rules.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Claude Code",
+        "Blender"
+      ],
+      "text": "每个镜头先出3张720P（64 samples）静帧，先自行核对比例、材质反光、光影、运镜路径和穿模变形",
+      "text_status": "Direction excerpt / 创作要求节选",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "2c549188be7c059a",
+      "repo": "michaelrubloff/splat-walkthrough",
+      "title": "让镜头穿过实景扫描 / Walk through a 3D scan",
+      "category": "高斯泼溅与仿真",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/michaelrubloff/splat-walkthrough/blob/1525ce04a767dcb2955840fe4653924f2565d5f2/README.md#L93",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Claude Code",
+        "Remotion",
+        "HyperFrames"
+      ],
+      "text": "Use the splat-walkthrough skill to make a phone walkthrough of my-room.ply.",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "fe06de80de3cf62d",
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "title": "从灰模到机场日出 / Airport at sunrise",
+      "category": "视频框架与程序化成片",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/zl0070047/Cinematic-Video-Skills/blob/de0bbe89deface0e13a440292ef5434d9d571894/README.md#L96",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Codex",
+        "Blender",
+        "Three.js",
+        "Unreal Engine"
+      ],
+      "text": "先给出最容易暴露问题的机位、检查区域和一次最小试验。",
+      "text_status": "Direction excerpt / 创作要求节选",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "fc186ffa941018e7",
+      "repo": "maobao-ai/banana3-3d-poster",
+      "title": "一张照片做空间海报 / A layered motion poster",
+      "category": "图像生成与商业视觉",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/maobao-ai/banana3-3d-poster/blob/c617857286056bf643f6b0ff0b1d535c4d77db1d/README.md#L75",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Nano Banana 3",
+        "HyperFrames"
+      ],
+      "text": "用 banana3-3d-poster 把这张图做成 VOGUE 中英混排 3D 动态杂志封面",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "37a2b3041ee17c90",
+      "repo": "Rain-dust/paper-vinyl",
+      "title": "唱针落下，街区展开 / A tiny street on a record",
+      "category": "叙事动画与音乐视频",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/README.md#L17",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Codex",
+        "Three.js"
+      ],
+      "text": "用 `$paper-vinyl` 根据这段音乐做一支 Three.js 唱片微缩短片。",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "cbaef4c2d4aa4442",
+      "repo": "OrenFang/orencut",
+      "title": "数字滚动与章节转场 / Counters and chapter transitions",
+      "category": "SVG 与动态图形",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/OrenFang/orencut/blob/1d0a2912da295430bc11c15149a12fd4b5c5f742/README.md#L32",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Remotion"
+      ],
+      "text": "用 $orencut 的 27 号滚数动效做一个竖屏片段。数字滚到 256，保留蓝白渐变，换成我的标题，输出静音 MP4。",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "c3c6fadaf4c55e02",
+      "repo": "51bodila/chatgpt-launch-video",
+      "title": "把网站剪成发布片 / A product launch from a URL",
+      "category": "广告与产品演示",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/51bodila/chatgpt-launch-video/blob/9e5305b44759b9c155f92771217dbfbe2ca64d93/README.md#L23",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "HyperFrames"
+      ],
+      "text": "Make me a 20 s launch video for https://your-site.com",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "b79d87085e6d93c3",
+      "repo": "alucardiox/astra-motion-studio",
+      "title": "从创意简报到粗剪 / From brief to first cut",
+      "category": "广告与产品演示",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/alucardiox/astra-motion-studio/blob/797ac63cc1794940f69d4d53b2b84a062fde1a9d/skills/launch-film/prompts/01-first-cut.md#L6-L8",
+          "type": "Original passage / 查看原文 · skills/launch-film/prompts/01-first-cut.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "text": "Use the launch-film skill in mode FIRST CUT.\n\nBrief is below. Files are attached or in ./assets.",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "a99d8755e06b9660",
+      "repo": "Fangx-AI/fx-promo",
+      "title": "三段实拍剪一支咖啡广告 / A coffee spot from three clips",
+      "category": "广告与产品演示",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/Fangx-AI/fx-promo/blob/8a2a45ce85982dd134aa86f2a355798762382bd0/README.md#L302",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "GPT-6.3 Astra",
+        "Codex"
+      ],
+      "text": "$fx-promo 给包装盒工厂剪 20 秒横片，展会电视静音循环。",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "5ae160c078cfaca7",
+      "repo": "ABelcaid/GeoMotion",
+      "title": "用地球仪讲地理 / Geography in vertical video",
+      "category": "教学科普与手绘",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/ABelcaid/GeoMotion/blob/ca6a38e66f0c0faaddd791514a477232d13a8adf/README.md#L24",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Codex"
+      ],
+      "text": "$geomotion Make a 12-second silent video about Mount Fuji.",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "9588f149f33b2402",
+      "repo": "JamesDimachkie/make-the-film",
+      "title": "十秒微缩世界 / Ten-second miniature worlds",
+      "category": "叙事动画与音乐视频",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/JamesDimachkie/make-the-film/blob/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/README.md#L62",
+          "type": "Original passage / 查看原文 · README.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Coding agents"
+      ],
+      "text": "Make a fast-paced 10-second animated miniature world or character piece with an instant frame-one hook and a twist payoff.",
+      "text_status": "Example invocation / 调用示例",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "c13be7a6bde6a943",
+      "repo": "realyoking/Better-Muse-Video-Generate-Skill",
+      "title": "跨镜头维持人物与声音 / Keep voice and character consistent",
+      "category": "叙事动画与音乐视频",
+      "origin": "Creator repository / 作者仓库",
+      "review": "See the project for the inputs and full workflow. / 所需输入和完整步骤见项目页。",
+      "sources": [
+        {
+          "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill/blob/b039be7332b69bbfad4b4443a6e5f9af371988ed/references/prompt-templates.md#L8",
+          "type": "Original passage / 查看原文 · references/prompt-templates.md",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [],
+      "models": [
+        "Muse"
+      ],
+      "text": "[Shot size + angle] of [protagonist + continuity anchors] in [setting], [aspect].",
+      "text_status": "Direction excerpt / 创作要求节选",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "e8ba8a04918f9028",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "墨滴在杯中化为山水 / An ink landscape in a teacup",
+      "category": "叙事动画与音乐视频",
+      "origin": "Creator wording via Flowith / Flowith 汇编的创作者表述",
+      "review": "@FiniYang · See the linked post for context. / 公开片段，完整上下文见原帖。",
+      "sources": [
+        {
+          "type": "Flowith · @FiniYang",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L1092",
+          "original_url": "https://x.com/FiniYang/status/2131974820321706037",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131973574693130240/img/55_4OMtM1sndWOBQ.jpg",
+          "label": "墨滴在杯中化为山水 / An ink landscape in a teacup · @FiniYang",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131973574693130240/vid/avc1/1920x1080/EF40T-2sxyVCyjCt.mp4",
+          "label": "墨滴在杯中化为山水 / An ink landscape in a teacup · @FiniYang",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "text": "请用纯代码创作一支 20 秒的中国水墨艺术短片《山河入盏》",
+      "text_status": "Shared wording / 公开片段",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "59f245cf3ce724d8",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "机械鸟振翅 / A mechanical bird takes flight",
+      "category": "叙事动画与音乐视频",
+      "origin": "Creator wording via Flowith / Flowith 汇编的创作者表述",
+      "review": "@gizakdag · See the linked post for context. / 公开片段，完整上下文见原帖。",
+      "sources": [
+        {
+          "type": "Flowith · @gizakdag",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L933",
+          "original_url": "https://x.com/gizakdag/status/2131522144416764387",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131521902124343296/img/yUb4G5wDd_m6dRL7.jpg",
+          "label": "机械鸟振翅 / A mechanical bird takes flight · @gizakdag",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131521902124343296/vid/avc1/2048x1024/vzVC9NqsZW3k_7sK.mp4",
+          "label": "机械鸟振翅 / A mechanical bird takes flight · @gizakdag",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "text": "Turn it into a mechanical bird and animate it.",
+      "text_status": "Shared wording / 公开片段",
+      "edition": "2026-12-16-creative-3d-video"
+    },
+    {
+      "id": "79a68e558ab7bb8a",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "单图重建铁塔对比 / One photo, two tower models",
+      "category": "Blender 与三维建模",
+      "origin": "Creator wording via Flowith / Flowith 汇编的创作者表述",
+      "review": "@sjparthi93 · See the linked post for context. / 公开片段，完整上下文见原帖。",
+      "sources": [
+        {
+          "type": "Flowith · @sjparthi93",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L178",
+          "original_url": "https://x.com/sjparthi93/status/2129602056902353148",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg",
+          "label": "单图重建铁塔对比 / One photo, two tower models · @sjparthi93",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4",
+          "label": "单图重建铁塔对比 / One photo, two tower models · @sjparthi93",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "models": [
+        "GPT-6.3 Astra",
+        "Claude Opus 5.6"
+      ],
+      "text": "build the Eiffel Tower from one photo",
+      "text_status": "Shared wording / 公开片段",
+      "edition": "2026-12-16-creative-3d-video"
     }
   ],
   "cases": [
@@ -195254,6 +199109,366 @@
           "license": "CC BY 4.0; credit LemoLab; demo voice exclusions apply"
         }
       ]
+    },
+    {
+      "id": "7e003551facb205f",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "墨滴在杯中化为山水 / An ink landscape in a teacup",
+      "summary": "一滴墨从水面散开，在二十秒内变成远山。 A drop of ink spreads into a landscape over twenty seconds.",
+      "author": "@FiniYang",
+      "category": "叙事动画与音乐视频",
+      "source": "https://x.com/FiniYang/status/2131974820321706037",
+      "sources": [
+        {
+          "type": "Flowith · @FiniYang",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L1092",
+          "original_url": "https://x.com/FiniYang/status/2131974820321706037",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131973574693130240/img/55_4OMtM1sndWOBQ.jpg",
+          "label": "墨滴在杯中化为山水 / An ink landscape in a teacup · @FiniYang",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131973574693130240/vid/avc1/1920x1080/EF40T-2sxyVCyjCt.mp4",
+          "label": "墨滴在杯中化为山水 / An ink landscape in a teacup · @FiniYang",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": "e8ba8a04918f9028",
+      "prompt_status": "Shared wording / 公开片段"
+    },
+    {
+      "id": "c8dacee769668e2a",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "机械鸟振翅 / A mechanical bird takes flight",
+      "summary": "从单张图延展出一段六秒的机械鸟动画。 A six-second mechanical bird study from a still image.",
+      "author": "@gizakdag",
+      "category": "叙事动画与音乐视频",
+      "source": "https://x.com/gizakdag/status/2131522144416764387",
+      "sources": [
+        {
+          "type": "Flowith · @gizakdag",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L933",
+          "original_url": "https://x.com/gizakdag/status/2131522144416764387",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131521902124343296/img/yUb4G5wDd_m6dRL7.jpg",
+          "label": "机械鸟振翅 / A mechanical bird takes flight · @gizakdag",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131521902124343296/vid/avc1/2048x1024/vzVC9NqsZW3k_7sK.mp4",
+          "label": "机械鸟振翅 / A mechanical bird takes flight · @gizakdag",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": "59f245cf3ce724d8",
+      "prompt_status": "Shared wording / 公开片段"
+    },
+    {
+      "id": "54561b727284d93c",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "在云里移动太阳 / Move the sun inside a cloud",
+      "summary": "移动光源或切开云层，观察散射光怎样穿过云体。 Change the light and slice through the cloud to inspect scattering.",
+      "author": "@OdinLovis",
+      "category": "Three.js 与 WebGPU",
+      "source": "https://x.com/OdinLovis/status/2131825651758125216",
+      "sources": [
+        {
+          "type": "Flowith · @OdinLovis",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L91",
+          "original_url": "https://x.com/OdinLovis/status/2131825651758125216",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131825545273057280/img/Ms3snE8pKnM5cmEe.jpg",
+          "label": "在云里移动太阳 / Move the sun inside a cloud · @OdinLovis",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131825545273057280/vid/avc1/1920x1080/FFGMb35UvlYeUb5M.mp4",
+          "label": "在云里移动太阳 / Move the sun inside a cloud · @OdinLovis",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": null,
+      "prompt_status": "Prompt reference at source / 来源中附提示词线索"
+    },
+    {
+      "id": "d8800f48735cd795",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "杭州城市宣传片 / A portrait of Hangzhou",
+      "summary": "一句城市宣传片需求延展成一百一十秒的影像。 A one-line city brief grew into a 110-second film.",
+      "author": "@leonyann777",
+      "category": "广告与产品演示",
+      "source": "https://x.com/leonyann777/status/2131636809595850906",
+      "sources": [
+        {
+          "type": "Flowith · @leonyann777",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L115",
+          "original_url": "https://x.com/leonyann777/status/2131636809595850906",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131635122382536704/img/qk6MHGxWsk3lDVEm.jpg",
+          "label": "杭州城市宣传片 / A portrait of Hangzhou · @leonyann777",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131635122382536704/vid/avc1/1280x720/RNZ_lAv6Xr_dGE-R.mp4",
+          "label": "杭州城市宣传片 / A portrait of Hangzhou · @leonyann777",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": null,
+      "prompt_status": "Prompt reference at source / 来源中附提示词线索"
+    },
+    {
+      "id": "abd49e1e133b1939",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "圆明园的游园路线 / A garden route in Yuanmingyuan",
+      "summary": "用历史画卷与资料构建场景，在 Three.js 中编排游览镜头。 Historical paintings informed the sets and a Three.js camera tour.",
+      "author": "@Delroy715",
+      "category": "Blender 与三维建模",
+      "source": "https://x.com/Delroy715/status/2131678339857625329",
+      "sources": [
+        {
+          "type": "Flowith · @Delroy715",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L192",
+          "original_url": "https://x.com/Delroy715/status/2131678339857625329",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131671063134400512/img/iSPtjBE3LZOgp97t.jpg",
+          "label": "圆明园的游园路线 / A garden route in Yuanmingyuan · @Delroy715",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131671063134400512/vid/avc1/3840x2160/0rh5aIemRtGIfPv9.mp4",
+          "label": "圆明园的游园路线 / A garden route in Yuanmingyuan · @Delroy715",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": null,
+      "prompt_status": "Prompt reference at source / 来源中附提示词线索"
+    },
+    {
+      "id": "f27daeda3adf7562",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "四十秒林间行车 / A drive through sparse woodland",
+      "summary": "沿公路前进，近处的树干和远处的林线产生不同速度的视差。 Look at the parallax between nearby trees and the distant forest.",
+      "author": "@dkundel",
+      "category": "视频框架与程序化成片",
+      "source": "https://x.com/dkundel/status/2131537806073684464",
+      "sources": [
+        {
+          "type": "Flowith · @dkundel",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L357",
+          "original_url": "https://x.com/dkundel/status/2131537806073684464",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg",
+          "label": "四十秒林间行车 / A drive through sparse woodland · @dkundel",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/4096x1716/P0WTFgDbdnYx4eHS.mp4",
+          "label": "四十秒林间行车 / A drive through sparse woodland · @dkundel",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": null,
+      "prompt_status": "Prompt reference at source / 来源中附提示词线索"
+    },
+    {
+      "id": "00173158a2262793",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "单图重建铁塔对比 / One photo, two tower models",
+      "summary": "同一张参考图交给 Astra 和 Opus，比较轮廓与结构细节。 Compare the silhouettes and details of two models made from one reference.",
+      "author": "@sjparthi93",
+      "category": "Blender 与三维建模",
+      "source": "https://x.com/sjparthi93/status/2129602056902353148",
+      "sources": [
+        {
+          "type": "Flowith · @sjparthi93",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L178",
+          "original_url": "https://x.com/sjparthi93/status/2129602056902353148",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg",
+          "label": "单图重建铁塔对比 / One photo, two tower models · @sjparthi93",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4",
+          "label": "单图重建铁塔对比 / One photo, two tower models · @sjparthi93",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": "79a68e558ab7bb8a",
+      "prompt_status": "Shared wording / 公开片段"
+    },
+    {
+      "id": "bf24068292c190b0",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "把插画分层做成循环动画 / A loop from layered illustration",
+      "summary": "把同一幅画拆成可运动图层，做出二十四秒的循环。 A layered illustration becomes a 24-second loop.",
+      "author": "@makeryinc",
+      "category": "叙事动画与音乐视频",
+      "source": "https://x.com/makeryinc/status/2131618364045074517",
+      "sources": [
+        {
+          "type": "Flowith · @makeryinc",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L122",
+          "original_url": "https://x.com/makeryinc/status/2131618364045074517",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131616140535468032/img/Mo5mucLZZXvHE2uR.jpg",
+          "label": "把插画分层做成循环动画 / A loop from layered illustration · @makeryinc",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131616140535468032/vid/avc1/1920x1080/h7wRZbHS68pf4r_N.mp4",
+          "label": "把插画分层做成循环动画 / A loop from layered illustration · @makeryinc",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": null,
+      "prompt_status": "Prompt reference at source / 来源中附提示词线索"
+    },
+    {
+      "id": "4b8fe79b6e59ee16",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "三十秒程序化短片 / A procedural film with sound",
+      "summary": "从程序化渲染到节拍配合，观察每个场景如何交接。 Inspect the timing of scene transitions in a procedurally rendered film.",
+      "author": "@Toshi_nyaruo_AI",
+      "category": "视频框架与程序化成片",
+      "source": "https://x.com/Toshi_nyaruo_AI/status/2131588636546322864",
+      "sources": [
+        {
+          "type": "Flowith · @Toshi_nyaruo_AI",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L513",
+          "original_url": "https://x.com/Toshi_nyaruo_AI/status/2131588636546322864",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131587668404559872/img/VYnNoedTdstNvrpR.jpg",
+          "label": "三十秒程序化短片 / A procedural film with sound · @Toshi_nyaruo_AI",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131587668404559872/vid/avc1/1920x1080/4esOomQvgi6d6ewJ.mp4",
+          "label": "三十秒程序化短片 / A procedural film with sound · @Toshi_nyaruo_AI",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": null,
+      "prompt_status": "Prompt reference at source / 来源中附提示词线索"
+    },
+    {
+      "id": "c5921730b0225528",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "title": "方壶胜境的摄影感 / Lighting a garden reconstruction",
+      "summary": "对比建筑边缘、水面与倒影，研究一处园林的光照。 A Blender lighting study of rooflines, water and reflections.",
+      "author": "@trentct",
+      "category": "Blender 与三维建模",
+      "source": "https://x.com/trentct/status/2131689800948420682",
+      "sources": [
+        {
+          "type": "Flowith · @trentct",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/1dd424d66cb6e52defe51ad000e5717389ca0492/data/cases.jsonl#L851",
+          "original_url": "https://x.com/trentct/status/2131689800948420682",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "preview_assets": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131688884493012992/img/yJjECDeyuqy7uxos.jpg",
+          "label": "方壶胜境的摄影感 / Lighting a garden reconstruction · @trentct",
+          "type": "image",
+          "verification": "Image decoded",
+          "relationship": "Creator or project example"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131688884493012992/vid/avc1/3840x2160/GLDoyGZGua1WDBV4.mp4",
+          "label": "方壶胜境的摄影感 / Lighting a garden reconstruction · @trentct",
+          "type": "video",
+          "verification": "MP4 signature checked",
+          "relationship": "Creator or project example"
+        }
+      ],
+      "edition": "2026-12-16-creative-3d-video",
+      "prompt_id": null,
+      "prompt_status": "Prompt reference at source / 来源中附提示词线索"
     }
   ],
   "guides": [
@@ -195754,6 +199969,70 @@
       ],
       "text": "使用【选定的 MV Skill】为我的原创歌曲制作【时长、画幅】MV。先分析主歌、副歌、间奏和逐字时间，给出人物设定、统一场景和镜头表。区分演唱镜头、叙事镜头与纯图形镜头；歌词文字由代码叠加。列出生成服务、镜头数量、试片与全片费用估计，在预算确认后生成关键帧和最低成本试片。先验证同一角色跨镜一致、演唱口型与真实人声对齐，再扩展到其余镜头。最终交付成片、横竖封面、镜头提示词、素材清单及可修改时间线；发布由我另行决定。",
       "origin": "本目录原创组合模板；不是上游原文或实测结果"
+    },
+    {
+      "id": "studio-city",
+      "title": "一条街的三次转身 / One street, three views",
+      "category": "Creative workflows / 创作流程",
+      "origin": "Catalogue original / 本仓库原创",
+      "edition": "2026-12-16-creative-3d-video",
+      "sources": [
+        "w1379/Edinburgh-Through-the-Lens",
+        "ruihong1109-ctrl/DUT-Modeling",
+        "chingswy/unrender"
+      ],
+      "text": "用 Blender Python 重建【街口】。我会提供街道草图和三个方向的照片。以【路牌】为尺度基准，先搭地势、道路和屋檐。用同一个场景拍桥头远景、进店前的近景和回头望的反打。先并排输出三张灰模图，标出被遮挡和需要推断的部分。确认后加雨后石材、窗内暖光和路面倒影，交付可编辑的工程和一条 8 秒运镜。\n\nRebuild [street] in Blender Python using my sketch and three photos. Use [sign] as the scale reference. Block out the slope, roads and eaves. Show the same scene from the bridge, the shop door and the reverse view. Deliver three clay frames and flag inferred geometry. After approval add rain-darkened stone, warm windows and reflections. Export the editable scene and an eight-second take."
+    },
+    {
+      "id": "studio-light",
+      "title": "同一间房，两种光 / One room, two lighting setups",
+      "category": "Creative workflows / 创作流程",
+      "origin": "Catalogue original / 本仓库原创",
+      "edition": "2026-12-16-creative-3d-video",
+      "sources": [
+        "0xMulight/gpt63-blender-render-rules",
+        "EL4CTEO/blender-skills",
+        "Tes-90/Cinematic-3D-Skill"
+      ],
+      "text": "把【房间】中的【玻璃灯】设为主体。固定焦距、机位、曝光和所有物体，先输出阴天窗光和蓝调时刻两个版本。分别给出彩色图和灰度图，标出主体最亮处、玻璃边界和投影。只修改光源来修复过曝或轮廓丢失，选定后再渲染 5 秒缓慢推镜。\n\nFrame [glass lamp] in [room]. Lock the lens, camera, exposure and objects. Compare overcast window light with blue hour in colour and greyscale. Mark the brightest area, glass edge and cast shadow. Fix clipping or lost edges with lighting alone. Once a setup is selected render a five-second push-in."
+    },
+    {
+      "id": "studio-landscape",
+      "title": "从倒影进入山水 / Enter a landscape through its reflection",
+      "category": "Creative workflows / 创作流程",
+      "origin": "Catalogue original / 本仓库原创",
+      "edition": "2026-12-16-creative-3d-video",
+      "sources": [
+        "violet-go/mineral-peaks",
+        "elcronos/perth-synthetic-reality"
+      ],
+      "text": "用代码做一段 12 秒的【山水】镜头。0–3 秒只看见水中倒影，3–7 秒一片落叶打破倒影，7–12 秒镜头越过岸边露出真正的群峰。近景树枝、中景石桥和远山要有真实视差。把水面模拟和相机路径分开，先交三张关键帧和低采样预览，检查桥栏闪烁与水面穿插。\n\nCode a 12-second [landscape] shot. Hold on the reflection for three seconds. A leaf breaks the water by second seven. Rise above the shore to reveal the peaks in the last five seconds. Separate branches, bridge and mountains in depth. Decouple water simulation from camera motion. Deliver three keyframes and a draft to check rail shimmer and water intersections."
+    },
+    {
+      "id": "studio-poster",
+      "title": "让标题绕过商品 / Type in depth",
+      "category": "Creative workflows / 创作流程",
+      "origin": "Catalogue original / 本仓库原创",
+      "edition": "2026-12-16-creative-3d-video",
+      "sources": [
+        "maobao-ai/banana3-3d-poster",
+        "BlacksoilShi/banana-relight-card",
+        "OrenFang/orencut"
+      ],
+      "text": "用我提供的【商品图】做一张 9∶16 动态海报。保留包装文字原样，分出主体、背景和前景遮挡层。标题【文案】先从商品后露出，在第 2 秒移到前面，第 4 秒停稳。小幅横移相机，确保边缘无白边，最后一秒让标题完整可读。先给分层图和静音预览。\n\nUse [product photo] for a vertical 9 by 16 motion poster. Preserve packaging text. Separate the product, backdrop and foreground mask. Reveal [headline] behind the product, pass in front at second two and settle by second four. Track sideways slightly and inspect edges for halos. Hold readable type for a second. Return the layers and a silent preview."
+    },
+    {
+      "id": "studio-short",
+      "title": "一镜接一镜的产品短片 / A three-shot product film",
+      "category": "Creative workflows / 创作流程",
+      "origin": "Catalogue original / 本仓库原创",
+      "edition": "2026-12-16-creative-3d-video",
+      "sources": [
+        "51bodila/chatgpt-launch-video",
+        "Fangx-AI/fx-promo",
+        "realyoking/Better-Muse-Video-Generate-Skill"
+      ],
+      "text": "把【三段实拍或网页录屏】剪成 15 秒的【产品】发布片。前 2 秒直接展示结果，中间 8 秒让一个动作从起点走到完成，最后 5 秒留给细节和品牌名。用表格写清各镜头的入点、出点、动作衔接和屏幕文字。缺少素材时标明空缺。先输出静音粗剪，再按反馈调整。\n\nCut [three clips or screen recordings] into a 15-second [product] launch. Open on the result for two seconds, follow one complete action for eight, then hold detail and brand for five. List in and out points, match actions and on-screen copy. Flag missing shots. Deliver a silent rough cut before revising."
     }
   ],
   "external_catalogues": [

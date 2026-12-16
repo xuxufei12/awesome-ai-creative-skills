@@ -4,9 +4,16 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [节奏天国对比动画](../../cases/77734783cb98143d.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
+| [苏联主题剪辑短片](../../cases/efd0ee6e595ddd9b.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
+| [钢琴作曲与JavaScript动画](../../cases/356455140682dc20.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
+| [阿雷西博讯息科幻短片](../../cases/8863006ebe8a19db.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
 | [雨天舞蹈歌词卡点片](../../cases/a70793450085c295.md) | 叙事与音乐 | chuspeeism/awesome-opus-5-5-videos |
 | [Opus 5.5 + 即梦 CLI 做故事片](../../cases/7829d2f7d5c6a0e2.md) | 叙事动画与音乐视频 | PDF / community |
+| [墨滴在杯中化为山水 / An ink landscape in a teacup](../../cases/7e003551facb205f.md) | 叙事动画与音乐视频 | flowith-ai/awesome-gpt-6.3-astra |
 | [小说改 AI 短剧:改编大纲 + 分镜表提示词](../../cases/f072d61d0385e022.md) | 叙事动画与音乐视频 | PDF / community |
+| [把插画分层做成循环动画 / A loop from layered illustration](../../cases/bf24068292c190b0.md) | 叙事动画与音乐视频 | flowith-ai/awesome-gpt-6.3-astra |
+| [机械鸟振翅 / A mechanical bird takes flight](../../cases/c8dacee769668e2a.md) | 叙事动画与音乐视频 | flowith-ai/awesome-gpt-6.3-astra |
 | [2076：未来世界的 25 秒想象](../../cases/799512c9945565e4.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
 | [30 秒武士：刀光与水墨冲击](../../cases/a60167cef195df1c.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
 | [AI 开始构建自身：代码与时间线短片](../../cases/73ea00e9198695f8.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
@@ -77,12 +84,5 @@
 | [如何失去星期日：三种风格实验](../../cases/dbeb7c313cab7599.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
 | [如果太阳熄灭：方块城市的时间线](../../cases/dd5d6be2d7155605.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
 | [小王子的三维预告片](../../cases/7528c8e313a069b8.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
-| [小芽苗的黏土动画](../../cases/372e87320960f07f.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
-| [小蝌蚪找妈妈水墨短片](../../cases/32a435ee30da09f9.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
-| [小角色冲向夜空的矢量动画](../../cases/53dab3f1154f54da.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
-| [小说改编的 Minecraft 风短片](../../cases/ff51efeff14959aa.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
-| [异星工业化游戏预告片](../../cases/90505314da98dbcb.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
-| [愚公移山的代码动画](../../cases/fcf3b8b454f07ae8.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
-| [戏剧作品的漫画式改编](../../cases/7283ae903946f7a1.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

@@ -4,6 +4,10 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Firstsales：邮件产品宣传动效](../../cases/d11528063612d7bf.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
+| [Fish a Friend 钓鱼游戏预告](../../cases/fe482916e69ae2bd.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
+| [Fumadocs 文档产品动效](../../cases/b9c6bc97abf24dcf.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
+| [Futurepost 扩展介绍动效](../../cases/6f13e84f6995a963.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [Gemini 灵感与 Remotion 编排的软件广告](../../cases/37948ff007dabe0d.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [Glaido 产品演示与原创音效试验](../../cases/61e628ca46b0bfbe.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [Grok Bot：X 集成发布动效](../../cases/21e1f9f90946d7ba.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
@@ -80,9 +84,5 @@
 | [SIFTWARD：异常检测 HUD 宣传](../../cases/fa325593b70ed7ce.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [SPECTRA+：DeepSeek 动效试验](../../cases/7cd00a3865fb4d55.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 | [Scroll+ 产品介绍短片](../../cases/e86a05a86201527f.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
-| [Shillz：真实界面与代码音乐的制作线程](../../cases/855baba6d15053b3.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
-| [Shotbase 产品发布动效](../../cases/1971c3570fcacad2.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
-| [Skills Manager：查找与安装演示](../../cases/5d6c6d92c6e95df1.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
-| [Sonnet 概念车：代码生成的面板与机械](../../cases/2aec368d04d7b336.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

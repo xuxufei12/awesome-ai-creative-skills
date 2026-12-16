@@ -13,6 +13,7 @@
 | [dawn0731/dsh-video-gen](../projects/dawn0731--dsh-video-gen.md) | 在对话中提交文生视频／图生视频并保存结果。 | 0 | 0 |
 | [deenukhan/animation-styles](../projects/deenukhan--animation-styles.md) | 用同一段倒茶动作对比粉笔、蓝图、蜡笔等视觉语言，再把所选画风用于自己的故事。 / One kettle, 39 visual styles | 1 | 2 |
 | [digitalsamba/claude-code-video-toolkit](../projects/digitalsamba--claude-code-video-toolkit.md) | 品牌、录屏、Remotion、FFmpeg 组成项目式制作流程。 | 14 | 0 |
+| [elcronos/perth-synthetic-reality](../projects/elcronos--perth-synthetic-reality.md) | 用同一条相机轨道拍下日落与夜景。对照码头灯光、水面倒影和建筑轮廓的变化。 Replay a flight at sunset and at night to compare quay lights and reflections. | 0 | 1 |
 | [fengyungithub/dsh-short-video-studio](../projects/fengyungithub--dsh-short-video-studio.md) | 画布、媒体资产与 ComfyUI 场景生产工作流。 | 5 | 0 |
 | [heygen-com/hyperframes](../projects/heygen-com--hyperframes.md) | 以 HTML 和动画代码组织视频并渲染成片。 | 20 | 0 |
 | [howoneai/xiaolin-explainer-packaging](../projects/howoneai--xiaolin-explainer-packaging.md) | 把讲解素材和字幕装进 Remotion 版式，地图和证据墙按关键词出场。 / Animated map explainer | 1 | 0 |
@@ -36,6 +37,7 @@
 | [syydaniel/kazi](../projects/syydaniel--kazi.md) | 让讲解动画的关键动作落在旁白对应词上；同一题材有 Opus、Sonnet 对照视频。 / Word-timed explainers | 1 | 0 |
 | [WinterArc21/Battle-of-Austerlitz-Film](../projects/winterarc21--battle-of-austerlitz-film.md) | WinterArc21/Battle-of-Austerlitz-Film | 0 | 0 |
 | [xdis/opus-video-studio](../projects/xdis--opus-video-studio.md) | 按内容路由到 Canvas、Three.js、Blender 或生成模型。 | 8 | 0 |
+| [zl0070047/Cinematic-Video-Skills](../projects/zl0070047--cinematic-video-skills.md) | 从机场机坪的灰模检查物体位置，再看日出时舷窗、漆面和廊桥如何受光。 Study the apron layout in clay, then inspect the windows, paint and jet bridge at sunrise. | 7 | 1 |
 | [Aaryan-Kapoor/video-production-skill](../projects/aaryan-kapoor--video-production-skill.md) | Turn an AI agent into a full-stack video producer: research, storyboard, narration, animated visuals, render, QC, archive, and delivery. | 0 | 0 |
 | [abhinavshrivastava950/Montara](../projects/abhinavshrivastava950--montara.md) | Shot on a phone. No green screen, no rotoscoping, no cloud. Left is the source file. Right is what Montara rendered from it — including the title passing behind him. | 0 | 0 |
 | [albertpikkop/remotion-ffmpeg-video-skill](../projects/albertpikkop--remotion-ffmpeg-video-skill.md) | A skill for making and verifying a first programmatic video with Remotion and FFmpeg, and for checking the file rather than trusting the render command. Third of three skills that share one method and one file: noguess ( | 1 | 0 |

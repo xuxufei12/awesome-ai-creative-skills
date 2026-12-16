@@ -4,6 +4,14 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [台日手游趋势数据视频](../../cases/8b979c3b0da4f093.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
+| [崂山道士三维讲解片](../../cases/84ffced10542eea0.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
+| [幕府主题历史视频](../../cases/7758c204e6f13d5c.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
+| [恐龙到绳文时代教育动态图形](../../cases/4136424535b56a20.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
+| [扩散模型原理图动画](../../cases/e040ead329bdd34f.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
+| [搜索历史主题视频](../../cases/5af652f3d823cf8b.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
+| [旋转轴工程史动画](../../cases/4b07183e13724d87.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
+| [根据 note 文章制作的动画](../../cases/4d80f387e3c9870d.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
 | [模型评测结果介绍视频](../../cases/a6dba6ad2ff5c6cc.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
 | [模拟器主题动态图形](../../cases/98e861b8a6e317cd.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
 | [比特币区块数据货币史动画](../../cases/061757706b07e1ad.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
@@ -76,13 +84,5 @@
 | [Singularity：30秒恒星演化](../../cases/730c0a82594cce79.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [Sonnet与VOICEVOX的通讯介绍片](../../cases/876ef8ef8aed8d45.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 | [Sony CMD-J5 的分层解剖](../../cases/300f657475aa2518.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [Spiderbench 工作流讲解动画](../../cases/64ac4e92675275e1.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [Starlink 工作原理讲解](../../cases/d0a19ca730a4986b.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [Starship 火箭剖面与推进动画](../../cases/bd7aa88155c4e083.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [The History of Light：约 36 分钟光学科普](../../cases/78e7204efc0b2b23.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [Three Sacrifices：国际象棋解题动画](../../cases/7914adaf8e555822.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [Three.js 生物细胞演示课件](../../cases/38d9b469fcf7c04e.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [Token：剪刀与纸片的拼贴讲解](../../cases/86eabbb6bd9bac94.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
-| [Trace：艺术生成规则图解](../../cases/acd392e2d9d4853a.md) | 知识讲解 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

@@ -4,6 +4,12 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Brand Film Prompt Structure](../../prompts/acde75b4bd307566.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [Business Promo](../../prompts/59f26f35ab188f0d.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [Canvas Video with Web Audio Synthesis](../../prompts/c14f4603689a0050.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [Cheese Camera Concept Animation](../../prompts/8e8f051fc000171e.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [Cinematic 3D rocket launch](../../prompts/e547c1ece3b31da4.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
+| [Claude Code Multi-Agent Setup](../../prompts/a4fcacf9011c09a5.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [Claude Motion: Opus 5.5 Animated Story](../../prompts/d773594b4b82bfc8.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [Claude Self-Introduction Motion Graphics](../../prompts/a29496b620da6348.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [Clawd Moves In Fan-Film Recreation](../../prompts/be5fd8280f7846a5.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
@@ -78,11 +84,5 @@
 | [Opus 5.5 Code-Generated Pixel Short Film](../../prompts/b1e020f71a38f80e.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [Opus 5.5 Dance Video from Image](../../prompts/413f9d2af3d67356.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 | [Opus 5.5 Dynamic Dance](../../prompts/6078697924562f92.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Opus 5.5 Launch Film Code](../../prompts/c8012eb899c45103.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Opus 5.5 Medium Rocket Simulation](../../prompts/6a5663106f92ab0a.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Opus 5.5 Motion Graphics Showreel](../../prompts/2d54692d2769b038.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Opus 5.5 Product Demo](../../prompts/2c843e650a8e5f66.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Opus 5.5 Promo Video Animation](../../prompts/930d203b5e4b5a70.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
-| [Opus 5.5 Remotion](../../prompts/9befdca1514fd86b.md) | SVG 与动态图形 | yihui-dev/awesome-opus5-5-videos |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

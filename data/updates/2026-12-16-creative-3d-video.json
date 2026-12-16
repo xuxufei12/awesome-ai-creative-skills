@@ -1,0 +1,1146 @@
+{
+  "edition": "2026-12-16-creative-3d-video",
+  "checked_at": "2026-12-16",
+  "coverage": "Repositories with a push between 2026-11-19 and 2026-12-16, selected for creative workflows and primary source material.",
+  "counts": {
+    "skills": 49,
+    "cases": 10,
+    "prompts": 21,
+    "templates": 5,
+    "projects": 32
+  },
+  "projects": [
+    {
+      "repo": "w1379/Edinburgh-Through-the-Lens",
+      "commit": "1bc516634d71f6487d7174be3d831fadf5babc07",
+      "pushed_at": "2026-12-15T16:06:58Z",
+      "skills": [],
+      "prompts": [
+        "52895c9e0436ec63"
+      ]
+    },
+    {
+      "repo": "violet-go/mineral-peaks",
+      "commit": "16ae770f5f27cd34ebc7c547f7cee7792171552c",
+      "pushed_at": "2026-12-14T16:07:12Z",
+      "skills": [],
+      "prompts": [
+        "71cfd3eb05390df1"
+      ]
+    },
+    {
+      "repo": "elcronos/perth-synthetic-reality",
+      "commit": "6ce2c86cae85772dccbfe506d787943fdc86a80c",
+      "pushed_at": "2026-12-16T06:22:26Z",
+      "skills": [],
+      "prompts": [
+        "5c80e5370393530f"
+      ]
+    },
+    {
+      "repo": "ruihong1109-ctrl/DUT-Modeling",
+      "commit": "907c56e6c73100eacb3752c112abe7cfd9cc1888",
+      "pushed_at": "2026-12-14T12:12:20Z",
+      "skills": [],
+      "prompts": []
+    },
+    {
+      "repo": "StarKnightt/storm-run",
+      "commit": "162601ab8455cb142fb33d2ae0601d6d311b0e8f",
+      "pushed_at": "2026-12-13T14:06:56Z",
+      "skills": [],
+      "prompts": [
+        "723188703556f351"
+      ]
+    },
+    {
+      "repo": "Nyxera0x/blueprint",
+      "commit": "2d3463e42de902bef64157fdfb0dc1d09790b740",
+      "pushed_at": "2026-11-24T12:23:57Z",
+      "skills": [
+        "b19435fe9c7f8878"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "chingswy/unrender",
+      "commit": "0f1eb8f4f62c10314caad7530e7ba924daabaa54",
+      "pushed_at": "2026-12-09T14:47:04Z",
+      "skills": [
+        "3fef817fb3b499b6"
+      ],
+      "prompts": [
+        "a1a4e69b5d84cbb0"
+      ]
+    },
+    {
+      "repo": "CharlieDreemur/Anyone3D",
+      "commit": "3cb891e30a002d7b62c56559859a10bafbe1e032",
+      "pushed_at": "2026-12-16T03:13:11Z",
+      "skills": [
+        "0c9919aa6c727fe0"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "JasChiang/vrm-portrait-fit",
+      "commit": "0506e49934e7f86489d32c259dc3c6b97049f7a9",
+      "pushed_at": "2026-12-16T02:17:57Z",
+      "skills": [
+        "e84f682dcbb6d12e"
+      ],
+      "prompts": [
+        "ac30c2009414b1d7"
+      ]
+    },
+    {
+      "repo": "PHUMWIWAT/3d-inflate",
+      "commit": "078dfca26923b8ce7464269f81409a5be951b9a5",
+      "pushed_at": "2026-12-11T11:14:02Z",
+      "skills": [
+        "78149f911c72eb43"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "cth9191/blender-to-web",
+      "commit": "23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470",
+      "pushed_at": "2026-12-03T16:15:27Z",
+      "skills": [
+        "be32d18e7b60afcb",
+        "d5fa02b9e0cd5f22"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "Tes-90/Cinematic-3D-Skill",
+      "commit": "88ecaec87cb011ef41916a96a7a5c50585fb8485",
+      "pushed_at": "2026-12-14T10:21:01Z",
+      "skills": [
+        "c96160e9abe45eeb"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "0xMulight/gpt63-blender-render-rules",
+      "commit": "415cad905a0567dbb22cb3da8c775e93154a463f",
+      "pushed_at": "2026-12-14T15:28:33Z",
+      "skills": [
+        "b760d84e599ce7fa"
+      ],
+      "prompts": [
+        "d019d00f2d2e4dbf"
+      ]
+    },
+    {
+      "repo": "EL4CTEO/blender-skills",
+      "commit": "1c54784c5d8fa96e542fa0d570c0db1124cf7073",
+      "pushed_at": "2026-12-15T21:54:39Z",
+      "skills": [
+        "9f90bd6985f0eb7b",
+        "c78430cc57945a49",
+        "44d765280c600b4b",
+        "de9403981520fdf5"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "pushed_at": "2026-12-10T16:47:06Z",
+      "skills": [
+        "0838fe51a882af69",
+        "f04add65d17201c3",
+        "353ea5be095fd3cc",
+        "a9ad1a183a4294c3",
+        "abf41a30b17a29cc"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "michaelrubloff/splat-walkthrough",
+      "commit": "1525ce04a767dcb2955840fe4653924f2565d5f2",
+      "pushed_at": "2026-12-16T02:04:04Z",
+      "skills": [
+        "a4b28fba8f8e1426"
+      ],
+      "prompts": [
+        "2c549188be7c059a"
+      ]
+    },
+    {
+      "repo": "zl0070047/Cinematic-Video-Skills",
+      "commit": "de0bbe89deface0e13a440292ef5434d9d571894",
+      "pushed_at": "2026-12-16T01:26:00Z",
+      "skills": [
+        "8300be8e75b079c4",
+        "cb53f7ec7f23eec4",
+        "22a90d5d91dbb1ba",
+        "2e393b136ac00295",
+        "cf6a71aa318eeef0",
+        "3d7c23c03e515b84",
+        "886f77e81d2644c0"
+      ],
+      "prompts": [
+        "fe06de80de3cf62d"
+      ]
+    },
+    {
+      "repo": "maobao-ai/banana3-3d-poster",
+      "commit": "c617857286056bf643f6b0ff0b1d535c4d77db1d",
+      "pushed_at": "2026-12-15T15:26:06Z",
+      "skills": [
+        "2493e7ebde79c7c4"
+      ],
+      "prompts": [
+        "fc186ffa941018e7"
+      ]
+    },
+    {
+      "repo": "BlacksoilShi/banana-relight-card",
+      "commit": "33ed8a93a4d1510e1e8476ee2f3878effe88702c",
+      "pushed_at": "2026-12-11T12:06:55Z",
+      "skills": [
+        "96c66a1d0561d6c6"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "Rain-dust/paper-vinyl",
+      "commit": "dde15fae2e0020906c1ea0ae70e1de31609d87df",
+      "pushed_at": "2026-12-04T14:59:01Z",
+      "skills": [
+        "6a50dbc3e67c8737"
+      ],
+      "prompts": [
+        "37a2b3041ee17c90"
+      ]
+    },
+    {
+      "repo": "OrenFang/orencut",
+      "commit": "1d0a2912da295430bc11c15149a12fd4b5c5f742",
+      "pushed_at": "2026-12-07T04:56:53Z",
+      "skills": [
+        "f065bc21451189bb"
+      ],
+      "prompts": [
+        "cbaef4c2d4aa4442"
+      ]
+    },
+    {
+      "repo": "51bodila/chatgpt-launch-video",
+      "commit": "9e5305b44759b9c155f92771217dbfbe2ca64d93",
+      "pushed_at": "2026-12-13T19:22:30Z",
+      "skills": [
+        "be16f878131c6d57"
+      ],
+      "prompts": [
+        "c3c6fadaf4c55e02"
+      ]
+    },
+    {
+      "repo": "alucardiox/astra-motion-studio",
+      "commit": "797ac63cc1794940f69d4d53b2b84a062fde1a9d",
+      "pushed_at": "2026-12-15T07:59:31Z",
+      "skills": [
+        "c4cb5583208777b6"
+      ],
+      "prompts": [
+        "b79d87085e6d93c3"
+      ]
+    },
+    {
+      "repo": "Fangx-AI/fx-promo",
+      "commit": "8a2a45ce85982dd134aa86f2a355798762382bd0",
+      "pushed_at": "2026-12-14T05:41:41Z",
+      "skills": [
+        "6ffa30b17f42ded4"
+      ],
+      "prompts": [
+        "a99d8755e06b9660"
+      ]
+    },
+    {
+      "repo": "ABelcaid/GeoMotion",
+      "commit": "ca6a38e66f0c0faaddd791514a477232d13a8adf",
+      "pushed_at": "2026-12-14T21:40:23Z",
+      "skills": [
+        "05ca5a49389d8826"
+      ],
+      "prompts": [
+        "5ae160c078cfaca7"
+      ]
+    },
+    {
+      "repo": "doorlessai/explainer-video",
+      "commit": "ed9397ac0e5b65c9c1f586845cf77d11e664e83c",
+      "pushed_at": "2026-12-16T04:54:24Z",
+      "skills": [
+        "21f87d962f49a58c"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "WinkLore/cartoon-shorts-kit",
+      "commit": "168c53569d7c27954de164ecb1cb3d7e1672560f",
+      "pushed_at": "2026-12-13T09:46:34Z",
+      "skills": [
+        "fd988f54d294abbf"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "commit": "0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede",
+      "pushed_at": "2026-12-09T16:48:13Z",
+      "skills": [
+        "b2a47cae035ad56f",
+        "48824355bcd06ec5",
+        "85b2e3e0e0e268bc",
+        "dfdc34c1d860b29c",
+        "910e4cf284b69ddb",
+        "5b22e9b04fc15fd2",
+        "9b1f8a0c15880fe6",
+        "93e9f08256799625",
+        "7efdea31c01e16f6",
+        "077b1042cae0063b"
+      ],
+      "prompts": []
+    },
+    {
+      "repo": "JamesDimachkie/make-the-film",
+      "commit": "04f6df4952349a4f6a3abfb4e542f7e1d3817f78",
+      "pushed_at": "2026-12-06T20:08:09Z",
+      "skills": [
+        "656267f17a0f71fe"
+      ],
+      "prompts": [
+        "9588f149f33b2402"
+      ]
+    },
+    {
+      "repo": "realyoking/Better-Muse-Video-Generate-Skill",
+      "commit": "b039be7332b69bbfad4b4443a6e5f9af371988ed",
+      "pushed_at": "2026-12-13T09:43:25Z",
+      "skills": [
+        "3d81f0a69eeccc5e"
+      ],
+      "prompts": [
+        "c13be7a6bde6a943"
+      ]
+    },
+    {
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "commit": "1dd424d66cb6e52defe51ad000e5717389ca0492",
+      "pushed_at": "2026-12-14T09:13:16Z",
+      "skills": [
+        "be5a8e7a190820fe"
+      ],
+      "prompts": [
+        "e8ba8a04918f9028",
+        "59f245cf3ce724d8",
+        "79a68e558ab7bb8a"
+      ]
+    },
+    {
+      "repo": "BeatAPI/awesome-3d-prompts",
+      "commit": "3f13331529f2dcdcffedb725a38f1a9d7b62a61d",
+      "pushed_at": "2026-12-13T02:57:14Z",
+      "skills": [],
+      "prompts": []
+    }
+  ],
+  "cases": [
+    "7e003551facb205f",
+    "c8dacee769668e2a",
+    "54561b727284d93c",
+    "d8800f48735cd795",
+    "abd49e1e133b1939",
+    "f27daeda3adf7562",
+    "00173158a2262793",
+    "bf24068292c190b0",
+    "4b8fe79b6e59ee16",
+    "c5921730b0225528"
+  ],
+  "templates": [
+    "studio-city",
+    "studio-light",
+    "studio-landscape",
+    "studio-poster",
+    "studio-short"
+  ],
+  "media_checks": [
+    {
+      "url": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/1bc516634d71f6487d7174be3d831fadf5babc07/docs/gallery/14-princes-street.webp",
+      "label": "w1379/docs/gallery/14-princes-street.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        1920,
+        1306
+      ],
+      "bytes_reported": 422496,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/1bc516634d71f6487d7174be3d831fadf5babc07/docs/gallery/01-waverley-bridge.webp",
+      "label": "w1379/docs/gallery/01-waverley-bridge.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        1538,
+        1920
+      ],
+      "bytes_reported": 698408,
+      "http": 200
+    },
+    {
+      "url": "https://github.com/w1379/Edinburgh-Through-the-Lens/releases/download/v1.0.0/The.Flowers.of.Edinburgh.mp4",
+      "label": "edinburgh-video",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 112606980,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/panorama.jpg",
+      "label": "violet-go/docs/frames/panorama.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1880,
+        800
+      ],
+      "bytes_reported": 624576,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/mist.jpg",
+      "label": "violet-go/docs/frames/mist.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1128,
+        480
+      ],
+      "bytes_reported": 185915,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/violet-go/mineral-peaks/16ae770f5f27cd34ebc7c547f7cee7792171552c/docs/frames/inside-bank.jpg",
+      "label": "violet-go/docs/frames/inside-bank.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1128,
+        480
+      ],
+      "bytes_reported": 42032,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/elcronos/perth-synthetic-reality/6ce2c86cae85772dccbfe506d787943fdc86a80c/docs/images/quay-sunset.jpg",
+      "label": "elcronos/docs/images/quay-sunset.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes_reported": 81216,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/elcronos/perth-synthetic-reality/6ce2c86cae85772dccbfe506d787943fdc86a80c/docs/images/quay-night.jpg",
+      "label": "elcronos/docs/images/quay-night.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes_reported": 91532,
+      "http": 200
+    },
+    {
+      "url": "https://github.com/elcronos/perth-synthetic-reality/releases/download/v1.0.0/perth-reveal-4k.mp4",
+      "label": "perth-film",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 105648604,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ruihong1109-ctrl/DUT-Modeling/907c56e6c73100eacb3752c112abe7cfd9cc1888/docs/images/campus-dusk.jpg",
+      "label": "ruihong1109-ctrl/docs/images/campus-dusk.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "bytes_reported": 355356,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ruihong1109-ctrl/DUT-Modeling/907c56e6c73100eacb3752c112abe7cfd9cc1888/docs/images/bochuan-library.jpg",
+      "label": "ruihong1109-ctrl/docs/images/bochuan-library.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "bytes_reported": 349713,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/StarKnightt/storm-run/162601ab8455cb142fb33d2ae0601d6d311b0e8f/checks/round-4/hero.jpg",
+      "label": "StarKnightt/checks/round-4/hero.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "bytes_reported": 825910,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Nyxera0x/blueprint/2d3463e42de902bef64157fdfb0dc1d09790b740/docs/hero.gif",
+      "label": "Nyxera0x/docs/hero.gif",
+      "type": "image",
+      "format": "gif",
+      "dimensions": [
+        600,
+        338
+      ],
+      "bytes_reported": 4601192,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/JasChiang/vrm-portrait-fit/0506e49934e7f86489d32c259dc3c6b97049f7a9/examples/A37/pair-face.png",
+      "label": "JasChiang/examples/A37/pair-face.png",
+      "type": "image",
+      "format": "png",
+      "dimensions": [
+        840,
+        1260
+      ],
+      "bytes_reported": 786132,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/JasChiang/vrm-portrait-fit/0506e49934e7f86489d32c259dc3c6b97049f7a9/examples/A39/compare.png",
+      "label": "JasChiang/examples/A39/compare.png",
+      "type": "image",
+      "format": "png",
+      "dimensions": [
+        1284,
+        1344
+      ],
+      "bytes_reported": 1101756,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/JasChiang/vrm-portrait-fit/0506e49934e7f86489d32c259dc3c6b97049f7a9/examples/A39/expression.mp4",
+      "label": "JasChiang/examples/A39/expression.mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 7434365,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PHUMWIWAT/3d-inflate/078dfca26923b8ce7464269f81409a5be951b9a5/examples/apple_tree/preview/still_dusk.jpg",
+      "label": "PHUMWIWAT/examples/apple_tree/preview/still_dusk.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        640,
+        640
+      ],
+      "bytes_reported": 26098,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cth9191/blender-to-web/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/docs/img/hero.gif",
+      "label": "cth9191/docs/img/hero.gif",
+      "type": "image",
+      "format": "gif",
+      "dimensions": [
+        680,
+        360
+      ],
+      "bytes_reported": 5195727,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cth9191/blender-to-web/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470/docs/img/film.jpg",
+      "label": "cth9191/docs/img/film.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "bytes_reported": 211716,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Tes-90/Cinematic-3D-Skill/88ecaec87cb011ef41916a96a7a5c50585fb8485/docs/media/ashcroft-moonlight.gif",
+      "label": "Tes-90/docs/media/ashcroft-moonlight.gif",
+      "type": "image",
+      "format": "gif",
+      "dimensions": [
+        432,
+        270
+      ],
+      "bytes_reported": 2624054,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Tes-90/Cinematic-3D-Skill/88ecaec87cb011ef41916a96a7a5c50585fb8485/docs/media/ashcroft-house.jpg",
+      "label": "Tes-90/docs/media/ashcroft-house.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "bytes_reported": 298422,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Tes-90/Cinematic-3D-Skill/88ecaec87cb011ef41916a96a7a5c50585fb8485/examples/abyss/preview.jpg",
+      "label": "Tes-90/examples/abyss/preview.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "bytes_reported": 251096,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/1c54784c5d8fa96e542fa0d570c0db1124cf7073/docs/comparison/media/bed-1-skills.webp",
+      "label": "EL4CTEO/docs/comparison/media/bed-1-skills.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        1440,
+        960
+      ],
+      "bytes_reported": 1019972,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/1c54784c5d8fa96e542fa0d570c0db1124cf7073/docs/comparison/media/bed-1-skills.mp4",
+      "label": "EL4CTEO/docs/comparison/media/bed-1-skills.mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 1726362,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/michaelrubloff/splat-walkthrough/1525ce04a767dcb2955840fe4653924f2565d5f2/media/effect-night.gif",
+      "label": "michaelrubloff/media/effect-night.gif",
+      "type": "image",
+      "format": "gif",
+      "dimensions": [
+        400,
+        226
+      ],
+      "bytes_reported": 1849465,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/michaelrubloff/splat-walkthrough/1525ce04a767dcb2955840fe4653924f2565d5f2/media/walk-street.gif",
+      "label": "michaelrubloff/media/walk-street.gif",
+      "type": "image",
+      "format": "gif",
+      "dimensions": [
+        400,
+        226
+      ],
+      "bytes_reported": 2840451,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/michaelrubloff/splat-walkthrough/1525ce04a767dcb2955840fe4653924f2565d5f2/media/effect-dissolve.gif",
+      "label": "michaelrubloff/media/effect-dissolve.gif",
+      "type": "image",
+      "format": "gif",
+      "dimensions": [
+        400,
+        226
+      ],
+      "bytes_reported": 3479530,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zl0070047/Cinematic-Video-Skills/de0bbe89deface0e13a440292ef5434d9d571894/docs/images/r10-hero.png",
+      "label": "zl0070047/docs/images/r10-hero.png",
+      "type": "image",
+      "format": "png",
+      "dimensions": [
+        1100,
+        460
+      ],
+      "bytes_reported": 739317,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zl0070047/Cinematic-Video-Skills/de0bbe89deface0e13a440292ef5434d9d571894/docs/images/r10-clay1.png",
+      "label": "zl0070047/docs/images/r10-clay1.png",
+      "type": "image",
+      "format": "png",
+      "dimensions": [
+        720,
+        404
+      ],
+      "bytes_reported": 328945,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/maobao-ai/banana3-3d-poster/c617857286056bf643f6b0ff0b1d535c4d77db1d/assets/showcase_trio.png",
+      "label": "maobao-ai/assets/showcase_trio.png",
+      "type": "image",
+      "format": "png",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "bytes_reported": 1250951,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/maobao-ai/banana3-3d-poster/c617857286056bf643f6b0ff0b1d535c4d77db1d/assets/showcase_layers.png",
+      "label": "maobao-ai/assets/showcase_layers.png",
+      "type": "image",
+      "format": "png",
+      "dimensions": [
+        1600,
+        524
+      ],
+      "bytes_reported": 573442,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rain-dust/paper-vinyl/dde15fae2e0020906c1ea0ae70e1de31609d87df/docs/control-room.jpg",
+      "label": "Rain-dust/docs/control-room.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        770,
+        514
+      ],
+      "bytes_reported": 74763,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rain-dust/paper-vinyl/dde15fae2e0020906c1ea0ae70e1de31609d87df/docs/sidewalk-groove.jpg",
+      "label": "Rain-dust/docs/sidewalk-groove.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1470,
+        490
+      ],
+      "bytes_reported": 114467,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OrenFang/orencut/1d0a2912da295430bc11c15149a12fd4b5c5f742/docs/orencut-showcase.gif",
+      "label": "OrenFang/docs/orencut-showcase.gif",
+      "type": "image",
+      "format": "gif",
+      "dimensions": [
+        640,
+        360
+      ],
+      "bytes_reported": 1938057,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OrenFang/orencut/1d0a2912da295430bc11c15149a12fd4b5c5f742/previews/23.mp4",
+      "label": "OrenFang/previews/23.mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 14323657,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OrenFang/orencut/1d0a2912da295430bc11c15149a12fd4b5c5f742/previews/27.mp4",
+      "label": "OrenFang/previews/27.mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 109298,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/51bodila/chatgpt-launch-video/9e5305b44759b9c155f92771217dbfbe2ca64d93/media/studio-poster.jpg",
+      "label": "51bodila/media/studio-poster.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "bytes_reported": 81553,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/51bodila/chatgpt-launch-video/9e5305b44759b9c155f92771217dbfbe2ca64d93/media/chatgpt-launch-video-studio.mp4",
+      "label": "51bodila/media/chatgpt-launch-video-studio.mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 10257578,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Fangx-AI/fx-promo/8a2a45ce85982dd134aa86f2a355798762382bd0/docs/coffee/board.webp",
+      "label": "Fangx-AI/docs/coffee/board.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "bytes_reported": 293660,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/doorlessai/explainer-video/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/docs/cards/3d-globe-network.webp",
+      "label": "doorlessai/docs/cards/3d-globe-network.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        600,
+        338
+      ],
+      "bytes_reported": 461656,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/doorlessai/explainer-video/ed9397ac0e5b65c9c1f586845cf77d11e664e83c/docs/cards/exploded-3d.webp",
+      "label": "doorlessai/docs/cards/exploded-3d.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        600,
+        338
+      ],
+      "bytes_reported": 601554,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/WinkLore/cartoon-shorts-kit/168c53569d7c27954de164ecb1cb3d7e1672560f/docs/example_still.jpg",
+      "label": "WinkLore/docs/example_still.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        540,
+        960
+      ],
+      "bytes_reported": 150250,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/frames/4.jpg",
+      "label": "remi-kailli/media/frames/4.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes_reported": 40125,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/octet_final.mp4",
+      "label": "remi-kailli/media/octet_final.mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 8446114,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/frames_maison_braise/3.jpg",
+      "label": "remi-kailli/media/frames_maison_braise/3.jpg",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        480,
+        270
+      ],
+      "bytes_reported": 37088,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/remi-kailli/blender-procedural-animation-skill/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/media/maison_braise_ad.mp4",
+      "label": "remi-kailli/media/maison_braise_ad.mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 12692516,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/JamesDimachkie/make-the-film/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/.github/media/preview.webp",
+      "label": "JamesDimachkie/.github/media/preview.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        768,
+        432
+      ],
+      "bytes_reported": 2597106,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BeatAPI/awesome-3d-prompts/3f13331529f2dcdcffedb725a38f1a9d7b62a61d/assets/demo-previews/demo-solar-orrery-3d.webp",
+      "label": "BeatAPI/assets/demo-previews/demo-solar-orrery-3d.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        640,
+        360
+      ],
+      "bytes_reported": 13956,
+      "http": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CharlieDreemur/Anyone3D/3cb891e30a002d7b62c56559859a10bafbe1e032/media/workflow-en.webp",
+      "label": "CharlieDreemur/media/workflow-en.webp",
+      "type": "image",
+      "format": "webp",
+      "dimensions": [
+        2080,
+        2952
+      ],
+      "bytes_reported": 389690,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131973574693130240/img/55_4OMtM1sndWOBQ.jpg",
+      "label": "1091cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes_reported": 128890,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131973574693130240/vid/avc1/1920x1080/EF40T-2sxyVCyjCt.mp4",
+      "label": "1091mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 16658678,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131521902124343296/img/yUb4G5wDd_m6dRL7.jpg",
+      "label": "932cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        600
+      ],
+      "bytes_reported": 68512,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131521902124343296/vid/avc1/2048x1024/vzVC9NqsZW3k_7sK.mp4",
+      "label": "932mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 3130920,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131825545273057280/img/Ms3snE8pKnM5cmEe.jpg",
+      "label": "90cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes_reported": 57706,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131825545273057280/vid/avc1/1920x1080/FFGMb35UvlYeUb5M.mp4",
+      "label": "90mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 19750630,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131635122382536704/img/qk6MHGxWsk3lDVEm.jpg",
+      "label": "114cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes_reported": 38196,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131635122382536704/vid/avc1/1280x720/RNZ_lAv6Xr_dGE-R.mp4",
+      "label": "114mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 13960037,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131671063134400512/img/iSPtjBE3LZOgp97t.jpg",
+      "label": "191cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes_reported": 68186,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131671063134400512/vid/avc1/3840x2160/0rh5aIemRtGIfPv9.mp4",
+      "label": "191mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 868373571,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg",
+      "label": "356cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        503
+      ],
+      "bytes_reported": 95848,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/4096x1716/P0WTFgDbdnYx4eHS.mp4",
+      "label": "356mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 112240719,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg",
+      "label": "177cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        960,
+        1200
+      ],
+      "bytes_reported": 122102,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4",
+      "label": "177mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 16207289,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131616140535468032/img/Mo5mucLZZXvHE2uR.jpg",
+      "label": "121cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes_reported": 131609,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131616140535468032/vid/avc1/1920x1080/h7wRZbHS68pf4r_N.mp4",
+      "label": "121mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 14067479,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131587668404559872/img/VYnNoedTdstNvrpR.jpg",
+      "label": "512cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes_reported": 99274,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131587668404559872/vid/avc1/1920x1080/4esOomQvgi6d6ewJ.mp4",
+      "label": "512mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 30167061,
+      "http": 200
+    },
+    {
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131688884493012992/img/yJjECDeyuqy7uxos.jpg",
+      "label": "850cover",
+      "type": "image",
+      "format": "jpeg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes_reported": 67787,
+      "http": 200
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2131688884493012992/vid/avc1/3840x2160/GLDoyGZGua1WDBV4.mp4",
+      "label": "850mp4",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": [],
+      "bytes_reported": 149686276,
+      "http": 200
+    }
+  ],
+  "runtime_tested": false
+}

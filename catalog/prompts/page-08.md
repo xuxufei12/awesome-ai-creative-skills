@@ -4,6 +4,13 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [3d · @goofyninjaaa · 315331](../../prompts/b4c1961336a5531a.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
+| [3d · @ishuagra02 · 678129](../../prompts/cea31c121a39ec61.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
+| [3d · @jarvis11x · 544635](../../prompts/191903f9dfdb3c2a.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
+| [3d · @ksmialowski · 473410](../../prompts/79f475e1dd0a2a45.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
+| [3d · @kum1ta · 740521](../../prompts/7d021cc844753d88.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
+| [3d · @lribes4 · 742305](../../prompts/562336d37b6e3e88.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
+| [3d · @mdaman010 · 111079](../../prompts/f82dfb3be718b7aa.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
 | [3d · @myonisto · 923578](../../prompts/c6920b6e06124bcd.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
 | [3d · @per_simmons_ · 944727](../../prompts/fa83924a7adf1585.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
 | [3d · @sanjay_khadka07 · 620029](../../prompts/1d0c6e412464190f.md) | Three.js 与 WebGPU | yihui-dev/awesome-opus5-5-videos |
@@ -73,16 +80,9 @@
 | [交互式史前岛屿（Three.js）](../../prompts/4c413139abe07f6a.md) | Three.js 与 WebGPU | joeseesun/opus-video-prompts |
 | [北京天坛祈年殿写实 3D 网页(three.js)](../../prompts/c3755e84d5b2951b.md) | Three.js 与 WebGPU | PDF / community |
 | [变体:印度文明 showreel + three.js](../../prompts/07cc1fd5ea3cd2f7.md) | Three.js 与 WebGPU | PDF / community |
+| [风暴中驶向灯塔 / Through the storm](../../prompts/723188703556f351.md) | Three.js 与 WebGPU | StarKnightt/storm-run |
 | [Babar Azam as a 3D Designer Collectible](../../prompts/e34fc0c860661e41.md) | character-art | ych-chen/awesome-nano-banana-prompts |
 | [Born King: Strength and Legacy](../../prompts/9a48da907a3f89d8.md) | character-art | ych-chen/awesome-nano-banana-prompts |
 | [Catgirl in Cozy Bedroom Ambiance](../../prompts/cf88c0a102c1613c.md) | character-art | ych-chen/awesome-nano-banana-prompts |
-| [Cinematic 2D Anime Character Art Style](../../prompts/15d4d35fa8a5c3d1.md) | character-art | ych-chen/awesome-nano-banana-prompts |
-| [Cinematic Graphic Realism Engraved Portrait](../../prompts/322219ebf51b995d.md) | character-art | ych-chen/awesome-nano-banana-prompts |
-| [Cosplay Character at Convention](../../prompts/e524b720913ceecf.md) | character-art | ych-chen/awesome-nano-banana-prompts |
-| [Cyber-Atoll Jinx Anime Illustration](../../prompts/939415dde3573793.md) | character-art | ych-chen/awesome-nano-banana-prompts |
-| [Digital Tear: Girl Ripping Telegram Profile](../../prompts/19a5bd4fa041c1b1.md) | character-art | ych-chen/awesome-nano-banana-prompts |
-| [Dreamy Chibi Collage Portrait](../../prompts/f75e71304f502522.md) | character-art | ych-chen/awesome-nano-banana-prompts |
-| [Engraving-Style Semi-Realistic Digital Painting](../../prompts/53d74cff57b5f00c.md) | character-art | ych-chen/awesome-nano-banana-prompts |
-| [Expressive Oil Portrait with Bold Brushwork](../../prompts/4afc381883b788aa.md) | character-art | ych-chen/awesome-nano-banana-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

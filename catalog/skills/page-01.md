@@ -4,26 +4,41 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [3d-inflate](../../skills/78149f911c72eb43.md) | Blender 与三维建模 | PHUMWIWAT/3d-inflate |
+| [anyone3d](../../skills/0c9919aa6c727fe0.md) | Blender 与三维建模 | CharlieDreemur/Anyone3D |
 | [blender](../../skills/474c43ee33ab295e.md) | Blender 与三维建模 | jithinolickal/blender |
 | [blender-animation](../../skills/f564cb73bfb705ec.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
+| [blender-camera-framing](../../skills/9f90bd6985f0eb7b.md) | Blender 与三维建模 | EL4CTEO/blender-skills |
 | [blender-expert](../../skills/1ef96827ec182190.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
 | [blender-geometry-nodes](../../skills/2543271895d7b45f.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
+| [blender-geometry-nodes](../../skills/c78430cc57945a49.md) | Blender 与三维建模 | EL4CTEO/blender-skills |
 | [blender-grease-pencil](../../skills/8f60351da304d58e.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
 | [blender-hair](../../skills/f04e6c740c0845d7.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
 | [blender-hard-surface](../../skills/be68fb237365e2b6.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
+| [blender-lighting-lookdev](../../skills/44d765280c600b4b.md) | Blender 与三维建模 | EL4CTEO/blender-skills |
 | [blender-lighting-rendering](../../skills/f1a703104d3e2f1b.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
 | [blender-modeling](../../skills/11125987f35a437d.md) | Blender 与三维建模 | sixtysevenlf/dsh-blender-plugin |
 | [blender-modeling](../../skills/c6444f658d49b8ee.md) | Blender 与三维建模 | sixtysevenlf/dsh-skill-blender-modeling |
 | [blender-previs-storyboard](../../skills/919442e000ec7759.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
+| [blender-rendering](../../skills/de9403981520fdf5.md) | Blender 与三维建模 | EL4CTEO/blender-skills |
 | [blender-retopology](../../skills/0c1ed342ba23ea06.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
 | [blender-rigging](../../skills/e5a117301cd79e96.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
 | [blender-sculpting](../../skills/e5fc3dac8454b708.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
 | [blender-texturing-shading](../../skills/efa61a077a7b0c5e.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
 | [blender-uv-baking](../../skills/a6d58399d01d8fe2.md) | Blender 与三维建模 | edemaistre/blender-expert-skills |
+| [blueprint](../../skills/b19435fe9c7f8878.md) | Blender 与三维建模 | Nyxera0x/blueprint |
+| [camera-cinematography](../../skills/0838fe51a882af69.md) | Blender 与三维建模 | arjun988/blender-skills |
 | [cordis-plugin-development](../../skills/01811d3ee9c03a46.md) | Blender 与三维建模 | lurenjia-l/dsh-blender-stylized-shading |
 | [deepblend-studio](../../skills/68225a3072259566.md) | Blender 与三维建模 | pearjelly/deep-blend |
 | [editing-cordis-compositions](../../skills/8e3081ec066ffe07.md) | Blender 与三维建模 | lurenjia-l/dsh-blender-stylized-shading |
+| [geometry-nodes](../../skills/f04add65d17201c3.md) | Blender 与三维建模 | arjun988/blender-skills |
+| [gpt63-blender-render-rules](../../skills/b760d84e599ce7fa.md) | Blender 与三维建模 | 0xMulight/gpt63-blender-render-rules |
+| [hard-surface](../../skills/353ea5be095fd3cc.md) | Blender 与三维建模 | arjun988/blender-skills |
+| [lighting](../../skills/a9ad1a183a4294c3.md) | Blender 与三维建模 | arjun988/blender-skills |
+| [rendering](../../skills/abf41a30b17a29cc.md) | Blender 与三维建模 | arjun988/blender-skills |
 | [stylized-shading](../../skills/ad4bfa52a06342a8.md) | Blender 与三维建模 | lurenjia-l/dsh-blender-stylized-shading |
+| [unrender](../../skills/3fef817fb3b499b6.md) | Blender 与三维建模 | chingswy/unrender |
+| [vrm-portrait-fit](../../skills/e84f682dcbb6d12e.md) | Blender 与三维建模 | JasChiang/vrm-portrait-fit |
 | [ai-toolkit-trainer](../../skills/0deb84398f3e48c6.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
 | [anima-base](../../skills/e0f92f7b56076b64.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
 | [anima-lora-trainer](../../skills/8b306bf33b30d001.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
@@ -69,20 +84,5 @@
 | [comfyui-node-registry](../../skills/d849bcf3e3d7a983.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
 | [comfyui-prompt-engineer](../../skills/821deca7374f829d.md) | ComfyUI 与模型编排 | MCKRUZ/ComfyUI-Expert |
 | [comfyui-prompt-interview](../../skills/0c47b23079d94e2f.md) | ComfyUI 与模型编排 | MCKRUZ/ComfyUI-Expert |
-| [comfyui-research](../../skills/bd12787d74760038.md) | ComfyUI 与模型编排 | MCKRUZ/ComfyUI-Expert |
-| [comfyui-troubleshooter](../../skills/80e91f25b7bf0f6d.md) | ComfyUI 与模型编排 | MCKRUZ/ComfyUI-Expert |
-| [comfyui-video-pipeline](../../skills/ae17f8a3a7a9bac3.md) | ComfyUI 与模型编排 | MCKRUZ/ComfyUI-Expert |
-| [comfyui-video-production](../../skills/850c89af061debcb.md) | ComfyUI 与模型编排 | MCKRUZ/ComfyUI-Expert |
-| [comfyui-voice-pipeline](../../skills/109333340d12ce2d.md) | ComfyUI 与模型编排 | MCKRUZ/ComfyUI-Expert |
-| [comfyui-workflow-builder](../../skills/4d0aa17fb3f107e1.md) | ComfyUI 与模型编排 | MCKRUZ/ComfyUI-Expert |
-| [debug-render](../../skills/951df0175c39586c.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
-| [director](../../skills/6726eac8287fe50c.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
-| [ernie-image](../../skills/58e66a5ef0bdc2b0.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
-| [flux-txt2img](../../skills/5583e0e25123f040.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
-| [ideogram-ultra](../../skills/f98342c119a4f10d.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
-| [installer-packs](../../skills/9f87ba35c207fd86.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
-| [krea2-identity-edit](../../skills/d122fb451ebf3779.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
-| [krea2-txt2img](../../skills/ce5164426caff720.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
-| [local-llm-free](../../skills/550d9298370cf100.md) | ComfyUI 与模型编排 | artokun/comfyui-mcp |
 
-[Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md)
+[Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md)

@@ -4,6 +4,19 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [No. 42: Infographic / Edu Visual - Realistic Dodo Bird Illustration](../../prompts/ade28192a901cb2a.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 43: Infographic / Edu Visual - Point Nemo Infographic](../../prompts/52096bd242d8b2de.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 43: YouTube Thumbnail - 90s Action Heroine Noir Prompt](../../prompts/5c8e7e300317549f.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 44: Infographic / Edu Visual - Thermal Imaging Photo of Person](../../prompts/3f49b8589797400c.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 44: YouTube Thumbnail - Sci-Fi Movie Still with Reference Images](../../prompts/391489c2bd08187c.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 45: Infographic / Edu Visual - Tsing Hua Arts Festival Poster Design](../../prompts/cc94c5ce54bcc233.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 45: YouTube Thumbnail - Antarctic Expedition Historical Realism Comparison](../../prompts/b0bd1e34b4e46c71.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 46: Infographic / Edu Visual - Japanese Game Dev Banner](../../prompts/f2f906e344006304.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 46: YouTube Thumbnail - Hooded Assassin on Temple Rooftop Fantasy Art](../../prompts/bede8b2580f02a33.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 47: Infographic / Edu Visual - Cute Focus Desk Flat Lay and Kawaii Illustration](../../prompts/4c6ead7956418f58.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 47: YouTube Thumbnail - YouTube Thumbnail Design Prompt with Text Overlay](../../prompts/1489a072906ec234.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [No. 48: Infographic / Edu Visual - Manga Infographic: AI Prompt Engineering](../../prompts/4658d3cf417804bf.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
+| [No. 48: YouTube Thumbnail - Steam Locomotive Collapsing Bridge Storm](../../prompts/b8d337329bfa4df4.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 | [No. 49: Infographic / Edu Visual - Dark Fantasy Hell Hound Character Sheet](../../prompts/023fe578d96ab15f.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
 | [No. 49: YouTube Thumbnail - Cinematic Astronaut on Damaged Spacecraft](../../prompts/f5bd4ff042f250da.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 | [No. 4: E-commerce Live Stream UI Mockup](../../prompts/9d554d64b2194f6e.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
@@ -71,18 +84,5 @@
 | [No. 75: Comic / Storyboard - Debonair Man with Bowling Gear Prompt](../../prompts/27155897041682e5.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
 | [No. 75: Comic / Storyboard - Greek Yogurt Commercial Storyboard](../../prompts/e4e22ac7203e6707.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 | [No. 76: Comic / Storyboard - Cinematic 2D Anime Illustration](../../prompts/11e3d306a89e0396.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 76: Comic / Storyboard - Wireless Doorbell Camera Instructions Prompt](../../prompts/3f7180f0223bda81.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 77: Comic / Storyboard - Cinematic Rainy Night Car Portrait](../../prompts/9a8482a8b6e7446a.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 77: Comic / Storyboard - Cute Penguin Girl Comic Strip](../../prompts/8f2e074391daacde.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 78: Comic / Storyboard - Mad Crow Popping Yellow Balloon](../../prompts/cc483d8f690bdcfc.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 78: Comic / Storyboard - Premium Yogurt Commercial Storyboard](../../prompts/959bbc50a99cdbdd.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 79: Comic / Storyboard - Family Dinner Cinematic Contact Sheet](../../prompts/97b1c94ace554caf.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 79: Comic / Storyboard - Neo-Naive Style Character Fight Illustration Prompt](../../prompts/955acb4fb41b3569.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 7: Chalkboard-style AI news summary](../../prompts/bb06cbc78649d1e7.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 7: Profile / Avatar - ChatGPT Image 2 Autumn Outfit Prompt](../../prompts/edd1d859ad47cc3b.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 7: Profile / Avatar - Ultra-photorealistic corporate fashion portrait prompt](../../prompts/5afc1c8970827f9b.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 80: Comic / Storyboard - Opus 5.5 vs Wife GPT Comic Strip](../../prompts/9f56de9db3db2e75.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 80: Comic / Storyboard - The Lighthouse Keeper Storyboard](../../prompts/c63e9cf965544744.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 81: Comic / Storyboard - Chun-Li Kicks Giant Monster](../../prompts/a8ccff2eb7b10931.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

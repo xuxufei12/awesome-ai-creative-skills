@@ -6,101 +6,46 @@
 
 Open any card for its prompt, Skill or production method. Each page shows up to 24 previews.
 
+[精选专题 / Featured collections](featured.zh-CN.md) · [English](featured.md) · [最新项目 / Latest issue](../docs/new-2026-12-16-creative-3d-video.zh-CN.md)
+
 ## 创意图片 / Creative images · 756
 
-- [第 1 页 / Page 1 · 1–24](images-01.md)
-- [第 2 页 / Page 2 · 25–48](images-02.md)
-- [第 3 页 / Page 3 · 49–72](images-03.md)
-- [第 4 页 / Page 4 · 73–96](images-04.md)
-- [第 5 页 / Page 5 · 97–120](images-05.md)
-- [第 6 页 / Page 6 · 121–144](images-06.md)
-- [第 7 页 / Page 7 · 145–168](images-07.md)
-- [第 8 页 / Page 8 · 169–192](images-08.md)
-- [第 9 页 / Page 9 · 193–216](images-09.md)
-- [第 10 页 / Page 10 · 217–240](images-10.md)
-- [第 11 页 / Page 11 · 241–264](images-11.md)
-- [第 12 页 / Page 12 · 265–288](images-12.md)
-- [第 13 页 / Page 13 · 289–312](images-13.md)
-- [第 14 页 / Page 14 · 313–336](images-14.md)
-- [第 15 页 / Page 15 · 337–360](images-15.md)
-- [第 16 页 / Page 16 · 361–384](images-16.md)
-- [第 17 页 / Page 17 · 385–408](images-17.md)
-- [第 18 页 / Page 18 · 409–432](images-18.md)
-- [第 19 页 / Page 19 · 433–456](images-19.md)
-- [第 20 页 / Page 20 · 457–480](images-20.md)
-- [第 21 页 / Page 21 · 481–504](images-21.md)
-- [第 22 页 / Page 22 · 505–528](images-22.md)
-- [第 23 页 / Page 23 · 529–552](images-23.md)
-- [第 24 页 / Page 24 · 553–576](images-24.md)
-- [第 25 页 / Page 25 · 577–600](images-25.md)
-- [第 26 页 / Page 26 · 601–624](images-26.md)
-- [第 27 页 / Page 27 · 625–648](images-27.md)
-- [第 28 页 / Page 28 · 649–672](images-28.md)
-- [第 29 页 / Page 29 · 673–696](images-29.md)
-- [第 30 页 / Page 30 · 697–720](images-30.md)
-- [第 31 页 / Page 31 · 721–744](images-31.md)
-- [第 32 页 / Page 32 · 745–756](images-32.md)
+[1–24](images-01.md) · [25–48](images-02.md) · [49–72](images-03.md) · [73–96](images-04.md) · [97–120](images-05.md) · [121–144](images-06.md)
 
-## 视频与动画 / Videos & animation · 1016
+[145–168](images-07.md) · [169–192](images-08.md) · [193–216](images-09.md) · [217–240](images-10.md) · [241–264](images-11.md) · [265–288](images-12.md)
 
-- [第 1 页 / Page 1 · 1–24](films-01.md)
-- [第 2 页 / Page 2 · 25–48](films-02.md)
-- [第 3 页 / Page 3 · 49–72](films-03.md)
-- [第 4 页 / Page 4 · 73–96](films-04.md)
-- [第 5 页 / Page 5 · 97–120](films-05.md)
-- [第 6 页 / Page 6 · 121–144](films-06.md)
-- [第 7 页 / Page 7 · 145–168](films-07.md)
-- [第 8 页 / Page 8 · 169–192](films-08.md)
-- [第 9 页 / Page 9 · 193–216](films-09.md)
-- [第 10 页 / Page 10 · 217–240](films-10.md)
-- [第 11 页 / Page 11 · 241–264](films-11.md)
-- [第 12 页 / Page 12 · 265–288](films-12.md)
-- [第 13 页 / Page 13 · 289–312](films-13.md)
-- [第 14 页 / Page 14 · 313–336](films-14.md)
-- [第 15 页 / Page 15 · 337–360](films-15.md)
-- [第 16 页 / Page 16 · 361–384](films-16.md)
-- [第 17 页 / Page 17 · 385–408](films-17.md)
-- [第 18 页 / Page 18 · 409–432](films-18.md)
-- [第 19 页 / Page 19 · 433–456](films-19.md)
-- [第 20 页 / Page 20 · 457–480](films-20.md)
-- [第 21 页 / Page 21 · 481–504](films-21.md)
-- [第 22 页 / Page 22 · 505–528](films-22.md)
-- [第 23 页 / Page 23 · 529–552](films-23.md)
-- [第 24 页 / Page 24 · 553–576](films-24.md)
-- [第 25 页 / Page 25 · 577–600](films-25.md)
-- [第 26 页 / Page 26 · 601–624](films-26.md)
-- [第 27 页 / Page 27 · 625–648](films-27.md)
-- [第 28 页 / Page 28 · 649–672](films-28.md)
-- [第 29 页 / Page 29 · 673–696](films-29.md)
-- [第 30 页 / Page 30 · 697–720](films-30.md)
-- [第 31 页 / Page 31 · 721–744](films-31.md)
-- [第 32 页 / Page 32 · 745–768](films-32.md)
-- [第 33 页 / Page 33 · 769–792](films-33.md)
-- [第 34 页 / Page 34 · 793–816](films-34.md)
-- [第 35 页 / Page 35 · 817–840](films-35.md)
-- [第 36 页 / Page 36 · 841–864](films-36.md)
-- [第 37 页 / Page 37 · 865–888](films-37.md)
-- [第 38 页 / Page 38 · 889–912](films-38.md)
-- [第 39 页 / Page 39 · 913–936](films-39.md)
-- [第 40 页 / Page 40 · 937–960](films-40.md)
-- [第 41 页 / Page 41 · 961–984](films-41.md)
-- [第 42 页 / Page 42 · 985–1008](films-42.md)
-- [第 43 页 / Page 43 · 1009–1016](films-43.md)
+[289–312](images-13.md) · [313–336](images-14.md) · [337–360](images-15.md) · [361–384](images-16.md) · [385–408](images-17.md) · [409–432](images-18.md)
 
-## Skill 与工具效果 / Skill & tool demos · 337
+[433–456](images-19.md) · [457–480](images-20.md) · [481–504](images-21.md) · [505–528](images-22.md) · [529–552](images-23.md) · [553–576](images-24.md)
 
-- [第 1 页 / Page 1 · 1–24](tools-01.md)
-- [第 2 页 / Page 2 · 25–48](tools-02.md)
-- [第 3 页 / Page 3 · 49–72](tools-03.md)
-- [第 4 页 / Page 4 · 73–96](tools-04.md)
-- [第 5 页 / Page 5 · 97–120](tools-05.md)
-- [第 6 页 / Page 6 · 121–144](tools-06.md)
-- [第 7 页 / Page 7 · 145–168](tools-07.md)
-- [第 8 页 / Page 8 · 169–192](tools-08.md)
-- [第 9 页 / Page 9 · 193–216](tools-09.md)
-- [第 10 页 / Page 10 · 217–240](tools-10.md)
-- [第 11 页 / Page 11 · 241–264](tools-11.md)
-- [第 12 页 / Page 12 · 265–288](tools-12.md)
-- [第 13 页 / Page 13 · 289–312](tools-13.md)
-- [第 14 页 / Page 14 · 313–336](tools-14.md)
-- [第 15 页 / Page 15 · 337–337](tools-15.md)
+[577–600](images-25.md) · [601–624](images-26.md) · [625–648](images-27.md) · [649–672](images-28.md) · [673–696](images-29.md) · [697–720](images-30.md)
+
+[721–744](images-31.md) · [745–756](images-32.md)
+
+
+## 视频与动画 / Videos & animation · 1023
+
+[1–24](films-01.md) · [25–48](films-02.md) · [49–72](films-03.md) · [73–96](films-04.md) · [97–120](films-05.md) · [121–144](films-06.md)
+
+[145–168](films-07.md) · [169–192](films-08.md) · [193–216](films-09.md) · [217–240](films-10.md) · [241–264](films-11.md) · [265–288](films-12.md)
+
+[289–312](films-13.md) · [313–336](films-14.md) · [337–360](films-15.md) · [361–384](films-16.md) · [385–408](films-17.md) · [409–432](films-18.md)
+
+[433–456](films-19.md) · [457–480](films-20.md) · [481–504](films-21.md) · [505–528](films-22.md) · [529–552](films-23.md) · [553–576](films-24.md)
+
+[577–600](films-25.md) · [601–624](films-26.md) · [625–648](films-27.md) · [649–672](films-28.md) · [673–696](films-29.md) · [697–720](films-30.md)
+
+[721–744](films-31.md) · [745–768](films-32.md) · [769–792](films-33.md) · [793–816](films-34.md) · [817–840](films-35.md) · [841–864](films-36.md)
+
+[865–888](films-37.md) · [889–912](films-38.md) · [913–936](films-39.md) · [937–960](films-40.md) · [961–984](films-41.md) · [985–1008](films-42.md)
+
+[1009–1023](films-43.md)
+
+
+## Skill 与工具效果 / Skill & tool demos · 357
+
+[1–24](tools-01.md) · [25–48](tools-02.md) · [49–72](tools-03.md) · [73–96](tools-04.md) · [97–120](tools-05.md) · [121–144](tools-06.md)
+
+[145–168](tools-07.md) · [169–192](tools-08.md) · [193–216](tools-09.md) · [217–240](tools-10.md) · [241–264](tools-11.md) · [265–288](tools-12.md)
+
+[289–312](tools-13.md) · [313–336](tools-14.md) · [337–357](tools-15.md)

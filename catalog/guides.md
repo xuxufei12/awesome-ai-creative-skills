@@ -39,3 +39,8 @@
 - [人物传记：资料、转折与影像章节](../templates/biography-evidence-to-film.md)
 - [代码 MV：让每段歌词发生一件事](../templates/music-mv-lyric-story.md)
 - [AI 歌手 MV：先锁形象，再做演唱镜头](../templates/music-mv-generated-performer.md)
+- [一条街的三次转身 / One street, three views](../templates/studio-city.md)
+- [同一间房，两种光 / One room, two lighting setups](../templates/studio-light.md)
+- [从倒影进入山水 / Enter a landscape through its reflection](../templates/studio-landscape.md)
+- [让标题绕过商品 / Type in depth](../templates/studio-poster.md)
+- [一镜接一镜的产品短片 / A three-shot product film](../templates/studio-short.md)

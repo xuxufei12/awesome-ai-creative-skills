@@ -4,6 +4,19 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [例 17: 根据面部估算年龄（by @Samann_ai）](../../prompts/e3f94f8ba6821519.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 18: 历史报纸（by @TechieBySA）](../../prompts/58e7ebcce4b14e2d.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 18: 根据食材做菜（by @Gdgtify）](../../prompts/50b6e048def242d3.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 19: 数学题推理（by @Gorden Sun）](../../prompts/90447626bc06d639.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 19: 角色关系图（by @KanaWorks_AI）](../../prompts/75933641fca4f35c.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 1: 插画变手办（by @ZHO_ZHO_ZHO）](../../prompts/05d6347c722f3e78.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 1: 浮世绘闪卡（by @MANISH1027512）](../../prompts/02656caaa655f456.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 20: 少女游戏设定集（by @KanaWorks_AI）](../../prompts/9f2112bfd2e97e0b.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 20: 旧照片上色（by @GeminiApp）](../../prompts/35d94845a110ebdd.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 21: OOTD穿搭（by @302.AI）](../../prompts/76545ca8fdc2fab7.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 21: 角色等级进化（by @KanaWorks_AI）](../../prompts/319e3a6969766490.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 22: 人物换衣（by @skirano）](../../prompts/0d764973256e91ac.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
+| [例 22: 递归图像（by @goodside）](../../prompts/3c9dcd40db65a586.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 | [例 23: 多视图结果生成（by @Error_HTTP_404）](../../prompts/8ba2a9600d594d38.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 | [例 23: 多角色串场漫画（by @canghecode）](../../prompts/41972bcaf9c30013.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 | [例 24: 手办白模上色（by @op7418）](../../prompts/8658e76656251df4.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
@@ -71,18 +84,5 @@
 | [例 52: 时尚服装拼贴画（by @tetumemo）](../../prompts/6bfc2c640b4fc1a8.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 | [例 52: 睡眠报告海报（by @op7418）](../../prompts/496d1128b03279d5.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 | [例 53: 精致可爱的产品照片（by @azed_ai）](../../prompts/e6c23ecd2ad4cc1f.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 54: 动漫雕像放入现实（by @riddi0908）](../../prompts/9cb6eae656324f10.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 55: 痛车制作（by @riddi0908）](../../prompts/53c24b19ede5a734.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 57: 漫画风格转换（by @nobisiro_2023）](../../prompts/ee8deabc3cc22f71.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 58: 等距全息投影图（by @tetumemo）](../../prompts/0f3e0e58f03d9251.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 59: Minecraft 风格场景生成（by @tetumemo）](../../prompts/33c12f45a9b725a4.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 5: 不同时代自己的照片（by @AmirMushich）](../../prompts/bf2c8e1067685165.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 5: 根据文章制作PPT（by @op7418）](../../prompts/72d0c2c709e01bea.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 60: 材质球赋予材质（by @ZHO_ZHO_ZHO）](../../prompts/ea532c77f9b6a827.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 61: 平面图3D渲染（by @op7418）](../../prompts/20f42aa2518d1b99.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 62: 重置相机参数（by @hckinz）](../../prompts/fb1ff21e9c0f3086.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 63: 制作证件照（by @songguoxiansen）](../../prompts/d82ce65523cdda79.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 64: 场景 A6 折叠卡（by @Gdgtify）](../../prompts/be582a407b096da6.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
-| [例 65: 设计国际象棋（by @Gdgtify）](../../prompts/76d3a0251fa9b4bd.md) | 图像 | PicoTrex/Awesome-Nano-Banana-images |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

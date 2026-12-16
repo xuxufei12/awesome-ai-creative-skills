@@ -4,20 +4,33 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [AITuber 系统：直播与讲解原型](../../prompts/fbb222f1d4c8cba2.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
+| [复古电脑演示场景](../../prompts/047a47bbde999bc6.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
+| [夜色像素风音乐演示](../../prompts/10e750429b71db2b.md) | 像素与角色 | guanmo-ai/awesome-ai-motion |
+| [基于 Claude Code 的视频自动化剪辑指南(交付清单式指令)](../../prompts/19906e953784d3c7.md) | 剪辑字幕与数字人 | PDF / community |
+| [大气环流科普（带 TTS 旁白与双语字幕）](../../prompts/702d32c634e11fcd.md) | 剪辑字幕与数字人 | joeseesun/opus-video-prompts |
+| [AI 歌手、多镜头与逐字视觉设计 · 作者调用/方向示例](../../prompts/a48e68b19d811fb3.md) | 叙事动画与音乐视频 | obie/slopcore |
+| [caption-news](../../prompts/d2d98bb775f1ded5.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
+| [city-symphony](../../prompts/6a22542ef7e65065.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
 | [countdown](../../prompts/001acc34b17fbc9d.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
 | [kino-montage](../../prompts/5b6a2f2b57301ea2.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
 | [news-package](../../prompts/1e31455b7f91ce83.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
 | [newsreel](../../prompts/13762156918b1753.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
 | [telestrator](../../prompts/22ed500026640df7.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
 | [visual-investigation](../../prompts/4ac817305beec172.md) | 叙事动画与音乐视频 | lemomo-ai/lemo-opuscar |
+| [十秒微缩世界 / Ten-second miniature worlds](../../prompts/9588f149f33b2402.md) | 叙事动画与音乐视频 | JamesDimachkie/make-the-film |
+| [唱针落下，街区展开 / A tiny street on a record](../../prompts/37a2b3041ee17c90.md) | 叙事动画与音乐视频 | Rain-dust/paper-vinyl |
+| [墨滴在杯中化为山水 / An ink landscape in a teacup](../../prompts/e8ba8a04918f9028.md) | 叙事动画与音乐视频 | flowith-ai/awesome-gpt-6.3-astra |
 | [小说改 AI 短剧:改编大纲 + 分镜表提示词 · 1](../../prompts/a6c9fc8d08175c67.md) | 叙事动画与音乐视频 | PDF / community |
 | [小说改 AI 短剧:改编大纲 + 分镜表提示词 · 2](../../prompts/3a7fdabc5c530a4b.md) | 叙事动画与音乐视频 | PDF / community |
 | [带 RPG 对话框的像素 MV · 作者调用/方向示例](../../prompts/a319c807d0b788a3.md) | 叙事动画与音乐视频 | leeween/pixel-song-mv |
 | [整首手绘与动态图形 MV · 作者调用/方向示例](../../prompts/0ec03f75b6aee70b.md) | 叙事动画与音乐视频 | sagearbor/claude-music-video-skill |
+| [机械鸟振翅 / A mechanical bird takes flight](../../prompts/59f245cf3ce724d8.md) | 叙事动画与音乐视频 | flowith-ai/awesome-gpt-6.3-astra |
 | [歌曲与参考图交给云端制作 · 作者调用/方向示例](../../prompts/f9d91c602acbf49e.md) | 叙事动画与音乐视频 | BizMuse-AI/skills |
 | [歌曲加素材，剪成卡点 MV · 作者调用/方向示例](../../prompts/394650c305bc7f05.md) | 叙事动画与音乐视频 | guigulaoshi/music-video-director-skill |
 | [歌词驱动的像素与贴纸故事 · 作者调用/方向示例](../../prompts/57c463ceb70019f4.md) | 叙事动画与音乐视频 | qspang/music-mv |
 | [水彩乐队与卡点骑马舞 · 作者调用/方向示例](../../prompts/8c45cf08e0370bfe.md) | 叙事动画与音乐视频 | am-will/music-video-reimagined |
+| [跨镜头维持人物与声音 / Keep voice and character consistent](../../prompts/c13be7a6bde6a943.md) | 叙事动画与音乐视频 | realyoking/Better-Muse-Video-Generate-Skill |
 | [一句话讲 Anthropic 的发家史](../../prompts/a47a0868f17196b4.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
 | [一滴雨的故事动画](../../prompts/b4593c89318e35d6.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
 | [不想被修好的程序错误](../../prompts/3b496c6832667b84.md) | 叙事短片 | guanmo-ai/awesome-ai-motion |
@@ -71,18 +84,5 @@
 | [No. 117: E-commerce Main Image - GPT Image 2 Prompt: Woman in Red Dress at Bar](../../prompts/738608644d7b6964.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
 | [No. 117: Game Asset - Woodpunk Kinetic Sculpture Automaton](../../prompts/153a40052bdc0c14.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 | [No. 118: E-commerce Main Image - GPT Image 2 Prompt: Vintage Pink Blender](../../prompts/421799cd1c5f4cf7.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 118: Game Asset - Manga Desktop Diorama Model Kit](../../prompts/060ee2b98a81cedc.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 119: E-commerce Main Image - Rhode Lip Treatment Comparison Ad](../../prompts/486cce7e89490b78.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 119: Game Asset - Ethereal Floral Portrait](../../prompts/2b42f7ef3e1ce86f.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 11: Profile / Avatar - Purple Blouse and Black Shorts Outfit Prompt](../../prompts/95bf65b4e9f785d4.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 11: Profile / Avatar - Studio portrait identity preservation](../../prompts/8fa09b0914e3ed11.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 120: E-commerce Main Image - Realistic Room Promotion Render from Sketch](../../prompts/b604828909fdef24.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 120: Game Asset - Punk Style Split-Dye Anime Woman](../../prompts/cda12c682082a617.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 12: Profile / Avatar - Escalator Dreaming Bride in Osaka Station](../../prompts/6b9e83278da05a9c.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 12: Profile / Avatar - Retro Japanese Swimsuit Portrait](../../prompts/9e0f137b3b116744.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 13: Profile / Avatar - Halloween Spiderweb Lace Dress Prompt](../../prompts/b64f507912be4585.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 13: Profile / Avatar - Identity-Preserving Satin Dress Portrait](../../prompts/0b018065f7c01845.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
-| [No. 14: Profile / Avatar - Japanese Magazine Style Portrait with Foggy Purple Grey Tone](../../prompts/11389cdd80fd7af2.md) | 图像 | YouMind-OpenLab/awesome-gpt-image-2 |
-| [No. 14: Profile / Avatar - Photorealistic Sunset Portrait with Reference Face](../../prompts/6728747c3c3200bb.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

@@ -4,6 +4,13 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Stuff 15 秒宣传片](../../cases/461ccfd0aa5168eb.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
+| [The Modern Shrine 品牌短片](../../cases/382d606de065655d.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
+| [Truvad 创业项目广告片](../../cases/280294479206e5e6.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
+| [Twitter主题宣传视频](../../cases/aca42e548a2cc9d9.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
+| [Tycho 功能动态图形介绍片](../../cases/fd46e8c23a8f791a.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
+| [Ultracode 产品介绍片](../../cases/ba964656bae6c5a0.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
+| [Weddy 功能动态图形片](../../cases/64a17e94a8e800fb.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
 | [Wordfeel 美剧学英语宣传片](../../cases/5cc48ad3827299e3.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
 | [X 个人主页动态预告片](../../cases/b018fc0d289e98d3.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
 | [Xomarket 30 秒动效宣传片](../../cases/a8bdda6e5dc4ed2f.md) | 品牌与产品 | chuspeeism/awesome-opus-5-5-videos |
@@ -44,6 +51,7 @@
 | [15 秒产品需求单模板(通用,模型无关)](../../cases/376c08be2bba66ff.md) | 广告与产品演示 | PDF / community |
 | [reFresh 酸奶 20 秒卡点广告(完整工程级提示词)](../../cases/a8dba386f43a82c6.md) | 广告与产品演示 | PDF / community |
 | [变体:给自家 SaaS 做 15 秒宣传](../../cases/8d7441336a32190c.md) | 广告与产品演示 | PDF / community |
+| [杭州城市宣传片 / A portrait of Hangzhou](../../cases/d8800f48735cd795.md) | 广告与产品演示 | flowith-ai/awesome-gpt-6.3-astra |
 | [8 个可直接复制的提示词(&#91; &#93; 换成你的内容)](../../cases/68a9354baa9e51da.md) | 提示词与导演方法 | PDF / community |
 | [AI 猫咪短片全套提示词(选题 → 角色卡 → 分镜 → 图片提示词 → 图生视频提示词 → 声音 → 发布)](../../cases/36c7ac2ba16fb60a.md) | 提示词与导演方法 | PDF / community |
 | [DeepSeek 1017 一条提示词出 7 个机位 → 8 镜分镜 → 渲染](../../cases/7794b6f2bb1c5124.md) | 提示词与导演方法 | PDF / community |
@@ -76,13 +84,5 @@
 | [代币数据解说视频](../../cases/27d66b780be42633.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
 | [以太坊历史视频](../../cases/13893c1efb194d08.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
 | [像素风神经网络训练动画](../../cases/dc36cffb386feaf1.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
-| [台日手游趋势数据视频](../../cases/8b979c3b0da4f093.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
-| [崂山道士三维讲解片](../../cases/84ffced10542eea0.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
-| [幕府主题历史视频](../../cases/7758c204e6f13d5c.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
-| [恐龙到绳文时代教育动态图形](../../cases/4136424535b56a20.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
-| [扩散模型原理图动画](../../cases/e040ead329bdd34f.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
-| [搜索历史主题视频](../../cases/5af652f3d823cf8b.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
-| [旋转轴工程史动画](../../cases/4b07183e13724d87.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
-| [根据 note 文章制作的动画](../../cases/4d80f387e3c9870d.md) | 知识与教学 | chuspeeism/awesome-opus-5-5-videos |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md) · [Page 25](page-25.md) · [Page 26](page-26.md) · [Page 27](page-27.md) · [Page 28](page-28.md)

@@ -4,6 +4,23 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [多参考图编辑提示词 · 帮我写一个16:9写实摄影文生图提示词，中文，只给完整](../../prompts/6ad2401e97382d4f.md) | 图像生成与商业视觉 | AI-KSK/minimax-h3-image-prompts |
+| [15 秒产品需求单模板(通用,模型无关)](../../prompts/3d5495da649fcfec.md) | 广告与产品演示 | PDF / community |
+| [SaaS 发布片（抓真实素材）](../../prompts/d048e257764448e0.md) | 广告与产品演示 | joeseesun/opus-video-prompts |
+| [reFresh 酸奶 20 秒卡点广告(完整工程级提示词)](../../prompts/29db43fdef3fe1a4.md) | 广告与产品演示 | PDF / community |
+| [一个 30 秒的 Opus 5 广告（致敬苹果《1984》）](../../prompts/a1e8fe068e3260aa.md) | 广告与产品演示 | joeseesun/opus-video-prompts |
+| [三段实拍剪一支咖啡广告 / A coffee spot from three clips](../../prompts/a99d8755e06b9660.md) | 广告与产品演示 | Fangx-AI/fx-promo |
+| [从创意简报到粗剪 / From brief to first cut](../../prompts/b79d87085e6d93c3.md) | 广告与产品演示 | alucardiox/astra-motion-studio |
+| [变体:给自家 SaaS 做 15 秒宣传](../../prompts/9686b6af412b0ee8.md) | 广告与产品演示 | PDF / community |
+| [把网站剪成发布片 / A product launch from a URL](../../prompts/c3c6fadaf4c55e02.md) | 广告与产品演示 | 51bodila/chatgpt-launch-video |
+| [高端极简产品片（1920×1080，接入真实素材）](../../prompts/4e81edf8c2eb8938.md) | 广告与产品演示 | joeseesun/opus-video-prompts |
+| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 1](../../prompts/dcda502f2bcca1ed.md) | 提示词与导演方法 | PDF / community |
+| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 2](../../prompts/4129f71858488ba2.md) | 提示词与导演方法 | PDF / community |
+| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 3](../../prompts/836294356ada42c0.md) | 提示词与导演方法 | PDF / community |
+| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 4](../../prompts/2d265ffa3642bea2.md) | 提示词与导演方法 | PDF / community |
+| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 5](../../prompts/86a16f1df2144897.md) | 提示词与导演方法 | PDF / community |
+| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 6](../../prompts/e60e4168c22c56f4.md) | 提示词与导演方法 | PDF / community |
+| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 7](../../prompts/0a85cf7b594d4c3c.md) | 提示词与导演方法 | PDF / community |
 | [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 8](../../prompts/03d35e7ffc291479.md) | 提示词与导演方法 | PDF / community |
 | [AI 猫咪短片全套提示词(选题 → 角色卡 → 分镜 → 图片提示词 → 图生视频提示词 → 声音 → 发布)](../../prompts/b95029a06e7d3f9a.md) | 提示词与导演方法 | PDF / community |
 | [Make a style your own / 创建并保存个人风格](../../prompts/f84d2595fed3fce8.md) | 提示词与导演方法 | lemomo-ai/lemo-opuscar |
@@ -67,22 +84,5 @@
 | [explainer · @AylmerTH · 356252](../../prompts/63080758447aa85d.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @FalconG_J · 277506](../../prompts/f53bcc0569983e46.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 | [explainer · @HenriToivar · 445215](../../prompts/b8d90d61410d77e6.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @LinearUncle · 971663](../../prompts/b292b91e4a7841cf.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @Miguel07Code · 091611](../../prompts/6dfb43090e9b4cc2.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @NathanWilbanks_ · 981110](../../prompts/9403d9dae6d74686.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @ParkerRex · 701462](../../prompts/6e252381a097dee8.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @Rakhsh_Tech · 544921](../../prompts/4ea25de241ddc215.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @RetropunkAI · 277590](../../prompts/1157ece32eb9f095.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @StefanoStraus · 971191](../../prompts/03be21dd4417b75e.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @StephanFerraro · 224281](../../prompts/9579b9d1a4db7355.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @TimGuignard · 623571](../../prompts/398143da388dad4e.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @TomAndrieu96707 · 875264](../../prompts/e2276514f3c82d57.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @Voxyz_ai · 345550](../../prompts/c41bc19a18d001f9.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @_Tony_TT_ · 872147](../../prompts/0fc9d84bcf60efbc.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @_nikolajankovic · 616097](../../prompts/36af1b0ac7b8dfdf.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @aichrislee · 378670](../../prompts/2b92f542a3a9ed3a.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @aichrislee · 408244](../../prompts/fed636750e5417d7.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @ajith_io · 562538](../../prompts/8128210eb2553ee1.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
-| [explainer · @arthurkatcher · 604161](../../prompts/80de6b4070898308.md) | 教学科普与手绘 | yihui-dev/awesome-opus5-5-videos |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

@@ -15,11 +15,9 @@ Add interesting, actionable creative Skills, prompts, workflows and examples. Vi
 
 ## Edit & validate / 修改与检查
 
-The source of truth is `data/catalog.json`. Add or update a record there, then regenerate the Markdown:
+Edit [the catalogue](data/catalog.json) and [featured cards](data/featured-gallery.json), then rebuild both languages. Each card links an existing project or prompt to a matching upstream result. [The showcase renderer](scripts/showcase.py) pairs the first six cards from the featured issue with six gallery picks. Use similar aspect ratios within each pair. Topic pages keep the complete selection.
 
-For the visual homepage, curate `data/featured-gallery.json`. Each card references an existing prompt or project ID; a project card may select one of that project's source GIFs. Preserve the relationship between the example, its source and the actual Skill or prompt. The full paginated `gallery/` is generated from records that have images.
-
-首页案例在 `data/featured-gallery.json` 中选取，引用已有的提示词或项目 ID。项目卡片可指定同一项目的来源动图。保持示例、出处和实际 Skill／提示词的对应关系；分页视觉目录由带图片的资料自动生成。
+在[目录数据](data/catalog.json)和[精选卡片](data/featured-gallery.json)里更新项目。卡片用项目或提示词 ID 关联对应的上游作品。[首页生成脚本](scripts/showcase.py)选取本期前六张卡片和六张往期精选，同一行尽量选择宽高比接近的画面。各专题页保留完整选集。
 
 ```sh
 python scripts/build.py

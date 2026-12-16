@@ -4,6 +4,19 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [案例 32：折叠式纸雕立体绘本 (by @dotey)](../../prompts/fb71a8cf7f8bcd9b.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 33：全家福婚纱照 (by @balconychy)](../../prompts/4f3d2c45b527d948.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 34：手绘信息图卡片 (by @dotey)](../../prompts/c8da7deaa4ee7de6.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 35：毛茸茸南瓜灯 (by gizakdag)](../../prompts/e0c4a57c65c183fc.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 37：柔和风格3D广告 (by @aziz4ai)](../../prompts/4b3740ae3a9719af.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 38：手绘信息图卡片 (by @dotey)](../../prompts/8d5d4ca9e746d6dd.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 39：奇幻卡通插画 (by @dotey)](../../prompts/d544b160b89dbea6.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 3：复古宣传海报 (by @dotey)](../../prompts/957a855e687d419c.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 40：日系双格漫画 (少女总统红温了) (by @hellokaton)](../../prompts/7b75050e8a80d425.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 41：微型立体场景 (孙悟空三打白骨精) (by @dotey)](../../prompts/529507b791d18d17.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 42：3D Q版情侣水晶球 (by @balconychy)](../../prompts/16699b0783a97978.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 43：Q版可爱俄罗斯套娃 (戴珍珠耳环的少女) (by @ZHO_ZHO_ZHO)](../../prompts/ff19285c948cd649.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
+| [案例 44：RPG 风格角色卡片制作 (by @berryxia_ai)](../../prompts/520bb5fdecef80a8.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
 | [案例 45：3D Q版大学拟人化形象 (by @dotey)](../../prompts/21df93ab78fbda06.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
 | [案例 46：快乐胶囊制作 (by @ZHO_ZHO_ZHO)](../../prompts/fa67806ecc661b81.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
 | [案例 47：键盘ESC 键帽微型立体模型 (by @egeberkina)](../../prompts/96acd0fac64cf169.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
@@ -66,23 +79,10 @@
 | [案例 99：黑白肖像艺术 (by @ZHO_ZHO_ZHO)](../../prompts/fa42cf2327054b46.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
 | [案例 9：极简未来主义海报 (by @ZHO_ZHO_ZHO)](../../prompts/29bd27f3312fe9f8.md) | 图像 | jamez-bondos/awesome-gpt4o-images |
 | [🚀 Raycast Integration](../../prompts/c57077245120346d.md) | 图像 | YouMind-OpenLab/awesome-nano-banana-pro-prompts |
+| [一张照片做空间海报 / A layered motion poster](../../prompts/fc186ffa941018e7.md) | 图像生成与商业视觉 | maobao-ai/banana3-3d-poster |
 | [同一画风的文章插图 · 给这篇文章做一张封面和三张插图。 沿用刚才选定的画风与](../../prompts/ad3f71ad14293ff7.md) | 图像生成与商业视觉 | sanshengai/sansheng-image |
 | [同一角色的旗袍婚纱变体 · 作者调用示例](../../prompts/9f630ef9f43f1006.md) | 图像生成与商业视觉 | kers701/bride-series-skill |
 | [多参考图编辑提示词 · 只删除图片1右下角地面的红桶，补全原位置，其他内容保持](../../prompts/742724bee65415b4.md) | 图像生成与商业视觉 | AI-KSK/minimax-h3-image-prompts |
 | [多参考图编辑提示词 · 图片1提供人物身份，图片2提供服装，图片3只参考姿势。](../../prompts/2ad8a593f3238709.md) | 图像生成与商业视觉 | AI-KSK/minimax-h3-image-prompts |
-| [多参考图编辑提示词 · 帮我写一个16:9写实摄影文生图提示词，中文，只给完整](../../prompts/6ad2401e97382d4f.md) | 图像生成与商业视觉 | AI-KSK/minimax-h3-image-prompts |
-| [15 秒产品需求单模板(通用,模型无关)](../../prompts/3d5495da649fcfec.md) | 广告与产品演示 | PDF / community |
-| [SaaS 发布片（抓真实素材）](../../prompts/d048e257764448e0.md) | 广告与产品演示 | joeseesun/opus-video-prompts |
-| [reFresh 酸奶 20 秒卡点广告(完整工程级提示词)](../../prompts/29db43fdef3fe1a4.md) | 广告与产品演示 | PDF / community |
-| [一个 30 秒的 Opus 5 广告（致敬苹果《1984》）](../../prompts/a1e8fe068e3260aa.md) | 广告与产品演示 | joeseesun/opus-video-prompts |
-| [变体:给自家 SaaS 做 15 秒宣传](../../prompts/9686b6af412b0ee8.md) | 广告与产品演示 | PDF / community |
-| [高端极简产品片（1920×1080，接入真实素材）](../../prompts/4e81edf8c2eb8938.md) | 广告与产品演示 | joeseesun/opus-video-prompts |
-| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 1](../../prompts/dcda502f2bcca1ed.md) | 提示词与导演方法 | PDF / community |
-| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 2](../../prompts/4129f71858488ba2.md) | 提示词与导演方法 | PDF / community |
-| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 3](../../prompts/836294356ada42c0.md) | 提示词与导演方法 | PDF / community |
-| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 4](../../prompts/2d265ffa3642bea2.md) | 提示词与导演方法 | PDF / community |
-| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 5](../../prompts/86a16f1df2144897.md) | 提示词与导演方法 | PDF / community |
-| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 6](../../prompts/e60e4168c22c56f4.md) | 提示词与导演方法 | PDF / community |
-| [8 个可直接复制的提示词(&#91; &#93; 换成你的内容) · 7](../../prompts/0a85cf7b594d4c3c.md) | 提示词与导演方法 | PDF / community |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

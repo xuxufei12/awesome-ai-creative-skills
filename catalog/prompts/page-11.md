@@ -4,6 +4,14 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [Sabrina Carpenter in Radiant Portrait](../../prompts/12126755196b5bd5.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Sabrina Carpenter in a Bunny Night](../../prompts/2012090443aef1c9.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Sabrina Carpenter in a Room of Stories](../../prompts/52f8f31c17b4b95e.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Sabrina Carpenter in a Sun-Drenched Garden](../../prompts/7e2d9a0bc8dd427b.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Sabrina Carpenter's Crystal Blue Gaze](../../prompts/c422aafb703d5749.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Sadie Sink with Disco Ball in Pink](../../prompts/057c6149a6475eff.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Seated Portrait with Foreground Emphasis](../../prompts/1f1126cd9a552062.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Serene Fashion Editorial with Coffee and Phone](../../prompts/396854289c1dd970.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 | [Sleepy Morning Light Through the Window](../../prompts/118e72d5f9526519.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 | [Soaking in the Saturday Sunshine](../../prompts/3f63da42cc38d40e.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 | [Soft Floral Selfie in Natural Light](../../prompts/2cf206f9c556b68f.md) | portrait | ych-chen/awesome-nano-banana-prompts |
@@ -76,13 +84,5 @@
 | [Modern Staircase in Minimalist Space](../../prompts/15d9f819d1f5854d.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
 | [Morning Cafe with Foggy San Francisco View](../../prompts/1d806b680efa7790.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
 | [Prompt Engineering Exam Paper, July 2026](../../prompts/648e738b6251e038.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
-| [Rooftop Sunset with Tom and Jerry](../../prompts/a6e286cc1a7a63cb.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
-| [Sci-Fi UFO Invasion Theme Park Selfie Portrait](../../prompts/9866045bfb646187.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
-| [Snow Leopard in Melting Spring Landscape](../../prompts/f73c3cd6c22473e3.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
-| [Stranded on a Desert Highway](../../prompts/2169fa5d6ec7e168.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
-| [Subtle Gradient Wallpaper with Natural Negative Space](../../prompts/6f41cf1fb2b2b69c.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
-| [Supercar on the Moon](../../prompts/31417ded743b4be3.md) | scene-space | ych-chen/awesome-nano-banana-prompts |
-| [30 秒产品动效简报](../../prompts/901176172bc6b3a0.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
-| [Claude 帮助小镇居民的发布动画](../../prompts/f4f2fdf6976ec400.md) | 产品宣传 | guanmo-ai/awesome-ai-motion |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)

@@ -4,6 +4,14 @@
 
 | Entry / 条目 | Category / 分类 | Source / 来源 |
 |---|---|---|
+| [1990s Indie Bedroom Film Portrait](../../prompts/a76c74748e64791d.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [A K-pop idol awaits a special gift](../../prompts/c679d0f6b7dacbdf.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [After Shower Glow with Water Droplets](../../prompts/5e40acfc0006035a.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Alice in Wonderland Fashion Portrait](../../prompts/8efc5d40098084f7.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Alt Girl Portrait with Celebrity Inspiration](../../prompts/4331e7be46ab918d.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Angelic Gaze: Sadie Sink in Icy Blue](../../prompts/48b5277ee5c028cc.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Architectural Ink Dissolution Portrait](../../prompts/780fc00ab01636be.md) | portrait | ych-chen/awesome-nano-banana-prompts |
+| [Atelier-Style Digital Oil Portrait](../../prompts/e4f05760c54b897a.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 | [Athletic Woman With Energy Drink at Sunlit Track](../../prompts/30c28609469bbc5a.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 | [Billie Eilish Amidst Crimson Roses](../../prompts/f1ac7621ba181e98.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 | [Billie Eilish's Ethereal Blue-Gray Gaze](../../prompts/af1aae4635de5d44.md) | portrait | ych-chen/awesome-nano-banana-prompts |
@@ -76,13 +84,5 @@
 | [Sabrina Carpenter Lookalike in Pink Coquette Dress](../../prompts/d6263866beb8ebac.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 | [Sabrina Carpenter at the Pool Table](../../prompts/8d80df3073b9e1a9.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 | [Sabrina Carpenter in Elegant Black Dress](../../prompts/d19e4179e8c8892f.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Sabrina Carpenter in Radiant Portrait](../../prompts/12126755196b5bd5.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Sabrina Carpenter in a Bunny Night](../../prompts/2012090443aef1c9.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Sabrina Carpenter in a Room of Stories](../../prompts/52f8f31c17b4b95e.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Sabrina Carpenter in a Sun-Drenched Garden](../../prompts/7e2d9a0bc8dd427b.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Sabrina Carpenter's Crystal Blue Gaze](../../prompts/c422aafb703d5749.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Sadie Sink with Disco Ball in Pink](../../prompts/057c6149a6475eff.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Seated Portrait with Foreground Emphasis](../../prompts/1f1126cd9a552062.md) | portrait | ych-chen/awesome-nano-banana-prompts |
-| [Serene Fashion Editorial with Coffee and Phone](../../prompts/396854289c1dd970.md) | portrait | ych-chen/awesome-nano-banana-prompts |
 
 [Page 1](page-01.md) · [Page 2](page-02.md) · [Page 3](page-03.md) · [Page 4](page-04.md) · [Page 5](page-05.md) · [Page 6](page-06.md) · [Page 7](page-07.md) · [Page 8](page-08.md) · [Page 9](page-09.md) · [Page 10](page-10.md) · [Page 11](page-11.md) · [Page 12](page-12.md) · [Page 13](page-13.md) · [Page 14](page-14.md) · [Page 15](page-15.md) · [Page 16](page-16.md) · [Page 17](page-17.md) · [Page 18](page-18.md) · [Page 19](page-19.md) · [Page 20](page-20.md) · [Page 21](page-21.md) · [Page 22](page-22.md) · [Page 23](page-23.md) · [Page 24](page-24.md)
